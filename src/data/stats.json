@@ -1,7 +1,7 @@
 {
-  "translationsCount": "50+",
-  "translationLanguagesCount": "25",
-  "recitationsCount": "20+",
+  "translationsCount": "60+",
+  "translationLanguagesCount": "29+",
+  "recitationsCount": "22+",
   "surahsCount": "114",
   "devMonths": "10",
   "license": "GPL v3.0",
@@ -9,7 +9,7 @@
   "privacyUpdatedIso": "2023-02-13",
   "ratingValue": 5,
   "bestRating": 5,
-  "ratingCount": 204,
+  "ratingCount": 285,
   "baseUrl": "https://quran.alfaazplus.com",
   "links": {
     "playStore": "https://play.google.com/store/apps/details?id=com.quranapp.android",
