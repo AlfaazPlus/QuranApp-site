@@ -14,7 +14,7 @@
     "url": "git+https://github.com/AlfaazPlus/QuranApp-site.git"
   },
   "keywords": [],
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/AlfaazPlus/QuranApp-site/issues"
   },
