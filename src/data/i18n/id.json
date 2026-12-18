@@ -1,0 +1,638 @@
+{
+  "meta": {
+    "code": "id",
+    "dir": "ltr",
+    "ogLocale": "id_ID",
+    "label": "Bahasa Indonesia",
+    "title": "QuranApp – Aplikasi Al-Qur'an Gratis, Open Source & Tanpa Iklan",
+    "description": "Aplikasi Al-Qur'an gratis dan open source dari AlfaazPlus tanpa iklan atau pelacakan. {translations} terjemahan dalam {translationLanguages} bahasa, {recitations} murottal, tafsir, dan mode offline.",
+    "keywords": "aplikasi al quran, quran tanpa iklan, open source quran, AlfaazPlus, tafsir, android quran, offline",
+    "ogImageAlt": "QuranApp — aplikasi Al-Qur'an gratis, open source, dan ramah privasi untuk Android",
+    "canonicalPath": "/id/"
+  },
+  "ui": {
+    "toggleTheme": "Ubah mode gelap",
+    "toggleMenu": "Buka menu",
+    "ratingBadge": "★ {ratingValue}/{bestRating} · {ratingCount} ulasan Google Play",
+    "openInGithub": "GitHub",
+    "faqHeading": "Pertanyaan yang Sering Diajukan",
+    "learnMore": "Panduan Spesifik",
+    "allDownloadOptions": "Semua Opsi Unduhan",
+    "viewScreenshots": "Lihat Tangkapan Layar",
+    "downloadCta": "Unduh QuranApp",
+    "downloadApkCta": "Unduh APK / Play Store",
+    "yes": "Ya",
+    "no": "Tidak",
+    "manual": "Manual",
+    "yesFdroid": "Ya (via F-Droid)",
+    "skipToContent": "Langsung ke konten utama"
+  },
+  "nav": {
+    "home": "Beranda",
+    "features": "Fitur",
+    "screenshots": "Tangkapan Layar",
+    "support": "Dukungan",
+    "privacy": "Privasi",
+    "about": "Tentang",
+    "download": "Unduh",
+    "faq": "FAQ",
+    "donate": "Donasi",
+    "tagline": "Baca & pelajari"
+  },
+  "hero": {
+    "h1Start": "QuranApp – Baca, Dengarkan, dan Pahami ",
+    "h1Quran": "Al-Qur'an",
+    "h1End": " Secara Privat.",
+    "subtitle": "Aplikasi gratis, open source, dan ramah privasi oleh AlfaazPlus tanpa iklan atau pelacakan. Dilengkapi {translations} terjemahan dalam {translationLanguages} bahasa dan {recitations} murottal.",
+    "play": "Google Play",
+    "izzy": "IzzyOnDroid",
+    "apk": "Unduh APK",
+    "explore": "Jelajahi Fitur",
+    "previewAlt": "Layar utama QuranApp menampilkan daftar Surah dan ayat harian"
+  },
+  "features": {
+    "title": "Fitur",
+    "subtitle": "Baca, dengarkan, dan pelajari Al-Qur'an dengan alat lengkap di QuranApp.",
+    "items": [
+      {
+        "title": "Terjemahan",
+        "desc": "{translations} terjemahan dalam {translationLanguages} bahasa. Bandingkan beberapa terjemahan sekaligus."
+      },
+      {
+        "title": "Murottal & Audio",
+        "desc": "{recitations} qari dengan sorotan per ayat, opsi pengulangan, dan pemutaran offline."
+      },
+      {
+        "title": "Tafsir",
+        "desc": "Berbagai kitab tafsir untuk pendalaman makna ayat, tersedia offline setelah diunduh."
+      },
+      {
+        "title": "Terjemahan Per Kata",
+        "desc": "Lihat arti dan transliterasi kata demi kata, atau ketuk kata untuk mendengar pelafalannya."
+      },
+      {
+        "title": "Tampilan Baca",
+        "desc": "Pilih khat Arab, atur ukuran teks, ganti tema terang/gelap, atau gunakan mode layar penuh."
+      },
+      {
+        "title": "Pencarian & Bookmark",
+        "desc": "Cari ayat dengan cepat, simpan bookmark beserta catatan, dan buat koleksi ayat."
+      }
+    ]
+  },
+  "screenshots": {
+    "title": "Tangkapan Layar",
+    "subtitle": "Antarmuka bersih dan intuitif untuk pengalaman membaca Al-Qur'an terbaik.",
+    "alts": [
+      "Layar utama QuranApp dengan daftar Surah dan ayat harian",
+      "Tampilan baca Al-Qur'an dengan teks Arab dan terjemahan",
+      "Tampilan studi ayat dengan terjemahan per kata dan tafsir",
+      "Mode gelap QuranApp untuk kenyamanan membaca di malam hari",
+      "Tampilan jelajah mudah di QuranApp dengan tab Surah, Juz, Hizb, dan Favorit",
+      "Bagian panduan hidup QuranApp berisi doa, solusi, etika, dan pemutar audio",
+      "Pencarian global cepat di QuranApp dengan sorotan kata di terjemahan",
+      "Mode sorotan QuranApp menampilkan satu ayat tanpa gangguan",
+      "Pengaturan tema QuranApp dengan warna dinamis dan pilihan palet warna"
+    ],
+    "captions": [
+      "Layar utama dengan navigasi Surah & Juz serta ayat harian",
+      "Tampilan baca dengan teks Arab dan terjemahan paralel",
+      "Arti per kata, catatan kaki, dan tafsir",
+      "Mode gelap untuk membaca dengan nyaman di malam hari",
+      "Jelajah mudah per Surah, Juz, Hizb, dan Favorit",
+      "Panduan hidup dengan doa, solusi, dan pemutar audio",
+      "Pencarian global cepat dengan sorotan kata",
+      "Mode sorotan untuk fokus membaca satu ayat",
+      "Tema kustom dan warna sistem dinamis"
+    ]
+  },
+  "support": {
+    "title": "Dukungan",
+    "subtitle": "Temukan jawaban atas pertanyaan umum atau hubungi kami.",
+    "faqTitle": "Pertanyaan yang Sering Diajukan (FAQ)",
+    "faqs": [
+      {
+        "q": "Apakah QuranApp sepenuhnya gratis?",
+        "a": "Ya, QuranApp 100% gratis dan open source tanpa pembelian dalam aplikasi.",
+        "linkPrefix": "Jika QuranApp bermanfaat, pertimbangkan untuk ",
+        "linkText": "mendukung kami dengan donasi",
+        "linkKey": "donate"
+      },
+      {
+        "q": "Apakah QuranApp menampilkan iklan atau mengumpulkan data?",
+        "a": "Tidak. Bebas iklan, tanpa analitik, dan tanpa pelacakan."
+      },
+      {
+        "q": "Apakah QuranApp bisa digunakan offline?",
+        "a": "Ya, setelah mengunduh terjemahan dan murottal yang diinginkan."
+      },
+      {
+        "q": "Apakah saya perlu membuat akun?",
+        "a": "Tidak. Semua bookmark dan pengaturan tersimpan lokal di perangkat Anda."
+      },
+      {
+        "q": "Apakah aplikasi tersedia untuk iOS?",
+        "a": "Belum. Saat ini hanya Android. Untuk membantu pengembangan iOS, silakan ",
+        "linkText": "berdonasi",
+        "linkKey": "donate"
+      },
+      {
+        "q": "Bagaimana cara berkontribusi?",
+        "a": "Laporkan bug atau kirim kode melalui ",
+        "linkText": "repositori GitHub kami",
+        "linkKey": "github"
+      }
+    ],
+    "guideTitle": "Panduan Pengaturan",
+    "guideSubtitle": "Pelajari cara menyesuaikan QuranApp langkah demi langkah.",
+    "guides": [
+      {
+        "title": "Bahasa Aplikasi",
+        "steps": [
+          "Ketuk ikon menu di pojok kanan atas.",
+          "Ketuk Pengaturan.",
+          "Di bawah Pengaturan Aplikasi, ketuk Bahasa Aplikasi.",
+          "Ketuk bahasa yang Anda inginkan. Perubahan langsung diterapkan.",
+          "Jika gaya angka ditampilkan, pilih gaya yang Anda inginkan."
+        ]
+      },
+      {
+        "title": "Tema",
+        "steps": [
+          "Ketuk ikon menu di pojok kanan atas.",
+          "Ketuk Pengaturan.",
+          "Di bawah Pengaturan Aplikasi, ketuk Tema.",
+          "Ketuk Mode Tema dan pilih Default Sistem, Terang, atau Gelap.",
+          "Pilih warna tema, atau aktifkan warna dinamis untuk mengikuti warna sistem Anda."
+        ]
+      },
+      {
+        "title": "Ayat Hari Ini",
+        "steps": [
+          "Ketuk ikon menu di pojok kanan atas.",
+          "Ketuk Pengaturan.",
+          "Di bawah Pengaturan Aplikasi, ketuk Ayat Hari Ini.",
+          "Pilih Aktif atau Nonaktif.",
+          "Mengaktifkannya mungkin meminta izin notifikasi."
+        ]
+      },
+      {
+        "title": "Terjemahan",
+        "steps": [
+          "Ketuk ikon menu di pojok kanan atas.",
+          "Ketuk Pengaturan.",
+          "Di bawah Pengaturan Pembaca, ketuk Terjemahan.",
+          "Pilih terjemahan yang ingin Anda baca.",
+          "Ketuk Unduh untuk mendapatkan lainnya. Terjemahan yang diunduh dapat digunakan secara offline."
+        ]
+      },
+      {
+        "title": "Tafsir",
+        "steps": [
+          "Ketuk ikon menu di pojok kanan atas.",
+          "Ketuk Pengaturan.",
+          "Di bawah Pengaturan Pembaca, ketuk Tafsir.",
+          "Pilih tafsir. Unduh terlebih dahulu jika belum tersedia di perangkat."
+        ]
+      },
+      {
+        "title": "Khat / Skrip",
+        "steps": [
+          "Ketuk ikon menu di pojok kanan atas.",
+          "Ketuk Pengaturan.",
+          "Di bawah Pengaturan Pembaca, ketuk Jenis Huruf (Script).",
+          "Pilih jenis huruf. Beberapa jenis huruf perlu mengunduh font terlebih dahulu."
+        ]
+      },
+      {
+        "title": "Kata Per Kata",
+        "steps": [
+          "Ketuk ikon menu di pojok kanan atas.",
+          "Ketuk Pengaturan.",
+          "Di bawah Pengaturan Pembaca, ketuk Kata per Kata.",
+          "Pilih bahasa, lalu aktifkan atau nonaktifkan terjemahan, transliterasi, atau audio kata."
+        ]
+      },
+      {
+        "title": "Murottal",
+        "steps": [
+          "Ketuk ikon menu di pojok kanan atas.",
+          "Ketuk Pengaturan.",
+          "Di bawah Pengaturan Lainnya, ketuk Unduh Murottal.",
+          "Pilih qari dan unduh audio yang ingin disimpan untuk diputar offline."
+        ]
+      }
+    ],
+    "helpTitle": "Butuh Bantuan Lebih Lanjut?",
+    "helpSubtitle": "Hubungi kami melalui saluran berikut:",
+    "reportTitle": "Laporkan Masalah",
+    "reportDesc": "Menemukan bug? Beri tahu kami.",
+    "reportBtn": "Kirim Laporan Bug",
+    "githubTitle": "Repositori GitHub",
+    "githubDesc": "Lihat kode sumber atau ikut berkontribusi.",
+    "githubBtn": "Kunjungi GitHub"
+  },
+  "privacy": {
+    "title": "Kebijakan Privasi",
+    "updated": "Terakhir diperbarui: 13 Februari 2023",
+    "permissionsTitle": "Izin Aplikasi",
+    "permissionsDesc": "Kami tidak meminta izin khusus seperti GPS, kamera, kontak, atau penyimpanan.",
+    "safetyTitle": "Keamanan Data",
+    "safetyDesc": "Kami tidak mengumpulkan atau membagikan informasi pribadi Anda.",
+    "notCollectTitle": "Yang Tidak Kami Kumpulkan",
+    "notCollectItems": [
+      "Tidak melacak aktivitas",
+      "Tidak mengumpulkan lokasi",
+      "Tidak mengakses kontak",
+      "Tidak menulis penyimpanan tanpa izin",
+      "Tidak memakai cookie pelacakan",
+      "Tidak berbagi data dengan pengiklan"
+    ],
+    "thirdPartyTitle": "Layanan Pihak Ketiga",
+    "thirdPartyDesc": "QuranApp tidak menyertakan SDK analitik, pelacakan, atau iklan.",
+    "contactTitle": "Hubungi Kami",
+    "contactPrefix": "Hubungi ",
+    "contactOr": " atau buat laporan di ",
+    "contactSuffix": "."
+  },
+  "about": {
+    "title": "Tentang",
+    "subtitle": "Pelajari misi kami dan tim di balik QuranApp.",
+    "quranTitle": "Tentang Al-Qur'an",
+    "quranP1": "Al-Qur'an adalah kitab suci umat Islam dan petunjuk bagi seluruh umat manusia.",
+    "quranP2": "Terdiri dari {surahs} surah dan ribuan ayat dalam bahasa Arab klasik.",
+    "appTitle": "Tentang QuranApp",
+    "appP1": "Aplikasi Al-Qur'an bebas iklan dan ramah privasi untuk membaca setiap hari.",
+    "appP2Prefix": "Dilisensikan di bawah ",
+    "appP2Link": "{license}",
+    "creditsTitle": "Kredit",
+    "creditsP1": "Dikembangkan selama sekitar {devMonths} bulan sebelum peluncuran awal.",
+    "creditsP2Prefix": "Sumber data meliputi ",
+    "creditsP2Suffix": " dan proyek Al-Qur'an terverifikasi lainnya.",
+    "creditsP3Prefix": "Open source sejak 26 Januari 2023. Lihat kontributor di ",
+    "creditsP3Link": "halaman ini",
+    "contribTitle": "Kontribusi",
+    "contribP1Prefix": "Baca ",
+    "contribP1Link": "panduan kontribusi",
+    "contribP1Suffix": " di GitHub.",
+    "contribP2Prefix": "Untuk melaporkan bug, kunjungi ",
+    "contribP2Link": "halaman issues",
+    "contribP3Prefix": "Untuk kesalahan terjemahan, gunakan ",
+    "contribP3Link": "Verse Report",
+    "contribP3Suffix": " di GitHub."
+  },
+  "footer": {
+    "tagline": "Aplikasi Al-Qur'an yang mengutamakan privasi",
+    "downloadApk": "Unduh & APK",
+    "features": "Fitur",
+    "screenshots": "Tangkapan Layar",
+    "faq": "FAQ",
+    "adFree": "Tanpa Iklan",
+    "openSource": "Open Source",
+    "offline": "Offline",
+    "languagesLabel": "Bahasa:",
+    "copyright": "QuranApp oleh AlfaazPlus. Hak cipta dilindungi.",
+    "privacy": "Kebijakan Privasi",
+    "support": "Dukungan",
+    "wordByWord": "Kata per Kata",
+    "memorization": "Hafalan (Hifz)"
+  },
+  "pages": {
+    "download": {
+      "title": "Unduh QuranApp – APK Android, Google Play & IzzyOnDroid",
+      "description": "Unduh QuranApp untuk Android melalui Google Play, IzzyOnDroid (F-Droid), atau APK GitHub. Gratis, open source ({license}), dan tanpa iklan.",
+      "breadcrumb": "Unduh",
+      "h1": "Unduh QuranApp untuk Android (APK, Google Play & F-Droid)",
+      "intro": "QuranApp 100% gratis, open source ({license}), dan tanpa iklan. Pilih sumber unduhan pilihan Anda.",
+      "playDesc": "Direkomendasikan untuk pembaruan otomatis di Android.",
+      "playBtn": "Pasang dari Play Store",
+      "izzyDesc": "Build open source terverifikasi untuk pengguna F-Droid.",
+      "izzyBtn": "Dapatkan di IzzyOnDroid",
+      "apkDesc": "Unduh APK bertanda tangan terbaru langsung dari GitHub Releases.",
+      "apkBtn": "Unduh APK Terbaru",
+      "tableTitle": "Pilihan Unduhan Mana yang Cocok?",
+      "colSource": "Sumber",
+      "colUpdates": "Update Otomatis",
+      "colNoGms": "Tanpa Google Play",
+      "colBestFor": "Terbaik Untuk",
+      "bestPlay": "Sebagian besar pengguna",
+      "bestIzzy": "Pengguna F-Droid",
+      "bestApk": "Instal langsung tanpa toko aplikasi",
+      "backupTitle": "Ganti HP? (Cadangan Lokal)",
+      "backupDesc": "Ekspor bookmark dan catatan ke file dari pengaturan lalu impor di perangkat baru Anda.",
+      "iosTitle": "Ketersediaan iOS",
+      "iosDesc": "Saat ini tersedia untuk Android. Versi iOS direncanakan ke depan.",
+      "iosDonate": "Dukung Pengembangan iOS",
+      "sunnahNote": "Mencari Hadits? Cek aplikasi pendamping kami ",
+      "keywords": "unduh QuranApp, APK Quran Android, Google Play Quran, IzzyOnDroid, F-Droid Quran"
+    },
+    "features": {
+      "title": "Fitur QuranApp – {translations} Terjemahan, Tafsir & Mode Offline",
+      "description": "Jelajahi fitur QuranApp: {translations} terjemahan dalam {translationLanguages} bahasa, {recitations} murottal, tafsir, mode gelap, offline, dan tanpa iklan.",
+      "breadcrumb": "Fitur",
+      "h1": "Fitur QuranApp – Offline, Tanpa Iklan & Open Source",
+      "intro": "Semua yang Anda butuhkan untuk membaca, mendengarkan, dan mempelajari Al-Qur'an dengan privat.",
+      "cards": [
+        {
+          "href": "/ad-free-quran-app/",
+          "title": "Tanpa Iklan & Privat →",
+          "desc": "Nol iklan, nol pelacak, dan tabel perbandingan."
+        },
+        {
+          "href": "/open-source-quran-app/",
+          "title": "Open Source ({license}) →",
+          "desc": "Kode GitHub, F-Droid, dan sumber data."
+        },
+        {
+          "href": "/offline-quran-app/",
+          "title": "Panduan Offline →",
+          "desc": "Cara mengunduh terjemahan, tafsir, dan audio."
+        },
+        {
+          "href": "/word-by-word-quran/",
+          "title": "Kata per Kata & Tafsir →",
+          "desc": "Arti kata bahasa Arab, transliterasi, dan pelafalan."
+        },
+        {
+          "href": "/quran-memorization/",
+          "title": "Hafalan (Hifz) →",
+          "desc": "Ulang ayat, sorotan tilawah, dan mode fokus."
+        },
+        {
+          "href": "/download/",
+          "title": "Unduh & APK →",
+          "desc": "Google Play, IzzyOnDroid (F-Droid), dan APK langsung."
+        }
+      ],
+      "keywords": "fitur QuranApp, terjemahan Quran, tafsir, Quran offline, mode gelap"
+    },
+    "screenshots": {
+      "title": "Tangkapan Layar QuranApp – UI Android & Mode Gelap",
+      "description": "Pratinjau QuranApp: layar utama, tampilan baca, terjemahan per kata, tafsir, dan mode gelap.",
+      "breadcrumb": "Tangkapan Layar",
+      "h1": "Tangkapan Layar & Pratinjau QuranApp",
+      "intro": "Lihat tampilan QuranApp di Android.",
+      "keywords": "tangkapan layar QuranApp, antarmuka aplikasi Quran, tampilan baca, mode gelap",
+      "highlights": [
+        {
+          "title": "Bacaan Mushaf Nyaman",
+          "desc": "Baca dengan skrip Uthmani atau IndoPak, ukuran huruf fleksibel, dan mode layar penuh."
+        },
+        {
+          "title": "Belajar & Cari Cepat",
+          "desc": "Buka arti kata per kata, tafsir, catatan kaki, dan hasil pencarian global di satu layar."
+        },
+        {
+          "title": "Tema Sesuai Selera",
+          "desc": "Pilih mode terang, gelap, warna sistem dinamis, dan palet kustom tanpa iklan."
+        }
+      ]
+    },
+    "faq": {
+      "title": "FAQ QuranApp – Offline, Privasi, Unduh APK & Status iOS",
+      "description": "Jawaban seputar QuranApp: mode offline, bebas iklan, APK, dan rencana iOS.",
+      "breadcrumb": "FAQ",
+      "h1": "Pertanyaan Umum tentang QuranApp",
+      "intro": "Jawaban mengenai penggunaan offline, privasi, APK, dan dukungan platform.",
+      "keywords": "FAQ QuranApp, Quran offline, privasi tanpa iklan, status iOS, unduh APK",
+      "linksTitle": "Jelajahi Panduan Lainnya",
+      "linksDesc": "Mencari panduan lengkap? Pilih topik langsung di bawah ini."
+    },
+    "adFree": {
+      "title": "Aplikasi Al-Qur'an Tanpa Iklan untuk Android | QuranApp",
+      "description": "Aplikasi Al-Qur'an tanpa iklan dan tanpa pelacakan dengan {translations} terjemahan dan mode offline.",
+      "keywords": "aplikasi quran tanpa iklan, quran bebas iklan android, quran gratis tanpa iklan",
+      "breadcrumb": "Tanpa Iklan",
+      "h1": "Aplikasi Al-Qur'an Tanpa Iklan, Tanpa Pelacakan, dan Tanpa Langganan",
+      "intro": "QuranApp dibangun agar 100% bebas iklan, open source, dan fokus penuh pada membaca Al-Qur'an.",
+      "highlights": [
+        {
+          "title": "Nol Iklan & Nol Paywall",
+          "desc": "{translations} terjemahan, {recitations} murottal, tafsir, dan per kata gratis sepenuhnya."
+        },
+        {
+          "title": "Tanpa Analitik & Akun",
+          "desc": "Tidak ada SDK iklan atau login. Data tetap di perangkat Anda."
+        }
+      ],
+      "tableTitle": "QuranApp vs. Aplikasi Al-Qur'an Beriklan",
+      "colFeature": "Fitur",
+      "colApp": "QuranApp",
+      "colOther": "Aplikasi Gratis Umum",
+      "rows": [
+        [
+          "Iklan banner/video",
+          "Tidak ada (100% bebas iklan)",
+          "Sering muncul iklan"
+        ],
+        [
+          "Pelacak & analitik",
+          "Nol pelacak",
+          "Jaringan iklan"
+        ],
+        [
+          "Wajib akun",
+          "Tidak perlu",
+          "Sering diwajibkan"
+        ],
+        [
+          "Kode sumber",
+          "Open source ({license})",
+          "Tertutup"
+        ],
+        [
+          "Offline",
+          "Dukungan penuh",
+          "Sering berbayar"
+        ]
+      ],
+      "permTitle": "Izin Minimal",
+      "permDesc": "Tidak meminta GPS, kamera, mikrofon, atau kontak.",
+      "faqs": [
+        {
+          "q": "Mengapa QuranApp bebas iklan?",
+          "a": "Proyek open source ({license}) yang didukung donasi sukarela."
+        },
+        {
+          "q": "Apakah ada analitik?",
+          "a": "Tidak."
+        },
+        {
+          "q": "Bagaimana mendukung proyek ini?",
+          "a": "Melalui kontribusi kode, terjemahan, atau donasi."
+        }
+      ]
+    },
+    "openSource": {
+      "title": "Aplikasi Al-Qur'an Open Source ({license} & GitHub) | QuranApp",
+      "description": "QuranApp bersifat open source ({license}). Periksa kode di GitHub atau pasang via IzzyOnDroid.",
+      "keywords": "quran open source, aplikasi quran github, quran fdroid",
+      "breadcrumb": "Open Source",
+      "h1": "Aplikasi Al-Qur'an Open Source untuk Android ({license})",
+      "intro": "Open source di GitHub sejak 26 Januari 2023. Transparan dan dapat diaudit.",
+      "highlights": [
+        {
+          "title": "Transparan & Dapat Diaudit",
+          "desc": "Lisensi {license} tanpa SDK tersembunyi."
+        },
+        {
+          "title": "F-Droid & APK GitHub",
+          "desc": "Tersedia di IzzyOnDroid dan GitHub Releases."
+        }
+      ],
+      "sourcesTitle": "Sumber Data Terverifikasi",
+      "sourcesDesc": "Menggunakan QuranEnc, Tanzil, quran.com, dan qurandb.com.",
+      "contribTitle": "Cara Berkontribusi",
+      "contribItems": [
+        "Pull request dan perbaikan bug di GitHub.",
+        "Terjemahan antarmuka aplikasi.",
+        "Laporan terjemahan melalui Verse Report."
+      ],
+      "githubBtn": "Lihat di GitHub",
+      "izzyBtn": "Dapatkan di IzzyOnDroid",
+      "faqs": [
+        {
+          "q": "Lisensi apa yang digunakan?",
+          "a": "{license}."
+        },
+        {
+          "q": "Bisa dipasang tanpa Google Play?",
+          "a": "Ya, melalui IzzyOnDroid atau APK GitHub."
+        },
+        {
+          "q": "Bagaimana melaporkan kesalahan ayat?",
+          "a": "Gunakan template Verse Report di GitHub."
+        }
+      ]
+    },
+    "offline": {
+      "title": "Aplikasi Al-Qur'an Offline Android – Audio & Tafsir | QuranApp",
+      "description": "Baca dan dengarkan Al-Qur'an offline dengan {translations} terjemahan dan {recitations} murottal.",
+      "keywords": "quran offline android, baca quran tanpa internet, aplikasi quran offline",
+      "breadcrumb": "Al-Qur'an Offline",
+      "h1": "Aplikasi Baca & Audio Al-Qur'an Offline",
+      "intro": "Unduh terjemahan, tafsir, dan murottal sekali lalu gunakan sepenuhnya tanpa internet.",
+      "highlights": [
+        {
+          "title": "Terjemahan & Tafsir",
+          "desc": "Pilih dari {translations} terjemahan dalam {translationLanguages} bahasa."
+        },
+        {
+          "title": "Audio Offline",
+          "desc": "{recitations} qari dengan sorotan ayat dan pengulangan."
+        },
+        {
+          "title": "Cadangan Lokal",
+          "desc": "Ekspor bookmark ke file lokal kapan saja."
+        }
+      ],
+      "stepsTitle": "Langkah Pengaturan Mode Offline",
+      "steps": [
+        "Pengaturan > Pembaca > Terjemahan > Unduh.",
+        "Pengaturan > Pembaca > Tafsir.",
+        "Pengaturan > Pembaca > Skrip.",
+        "Pengaturan > Lainnya > Unduh Murottal."
+      ],
+      "faqs": [
+        {
+          "q": "Apakah teks Arab bisa offline langsung?",
+          "a": "Ya."
+        },
+        {
+          "q": "Bisa mengunduh surah tertentu saja?",
+          "a": "Ya, selektif sesuai kebutuhan."
+        },
+        {
+          "q": "Apakah bookmark tersimpan offline?",
+          "a": "Ya, lokal di perangkat."
+        }
+      ]
+    },
+    "wordByWord": {
+      "title": "Al-Qur’an Kata per Kata & Tafsir | QuranApp",
+      "description": "Pahami Al-Qur’an kata per kata di Android dengan terjemahan, transliterasi, audio, dan tafsir offline. Gratis tanpa iklan.",
+      "keywords": "quran kata per kata, aplikasi tafsir android, transliterasi quran, belajar kata arab quran",
+      "breadcrumb": "Kata per Kata",
+      "h1": "Terjemahan Al-Qur’an Kata per Kata, Audio & Tafsir",
+      "intro": "Pelajari makna setiap kata dalam ayat Al-Qur’an lengkap dengan transliterasi, audio pelafalan, dan tafsir yang bisa diakses offline.",
+      "highlights": [
+        {
+          "title": "Audio per Kata",
+          "desc": "Ketuk kata bahasa Arab untuk mendengar pelafalannya secara langsung."
+        },
+        {
+          "title": "Transliterasi Fleksibel",
+          "desc": "Atur tampilan terjemahan dan transliterasi sesuai kebutuhan belajar."
+        },
+        {
+          "title": "Terjemahan & Tafsir",
+          "desc": "Akses {translations} terjemahan dalam {translationLanguages} bahasa beserta catatan kaki."
+        }
+      ],
+      "stepsTitle": "Cara Mengaktifkan Mode Kata per Kata",
+      "steps": [
+        "Buka menu kanan atas lalu ketuk Pengaturan.",
+        "Di bawah Pengaturan Pembaca, ketuk Kata per Kata.",
+        "Pilih bahasa yang diinginkan.",
+        "Aktifkan atau nonaktifkan terjemahan, transliterasi, atau audio kata."
+      ],
+      "faqs": [
+        {
+          "q": "Apakah mode kata per kata bisa offline?",
+          "a": "Ya, setelah data dan tafsir diunduh, semuanya dapat digunakan tanpa internet."
+        },
+        {
+          "q": "Bisakah mendengar pelafalan satu kata?",
+          "a": "Ya, aktifkan audio kata lalu ketuk kata mana pun saat membaca."
+        },
+        {
+          "q": "Apakah mendukung tulisan Uthmani dan IndoPak?",
+          "a": "Ya, pilih jenis huruf melalui Pengaturan Pembaca → Script."
+        }
+      ]
+    },
+    "memorization": {
+      "title": "Aplikasi Hafalan Al-Qur’an (Hifz) | QuranApp",
+      "description": "Hafalkan Al-Qur’an tanpa gangguan dengan fitur ulang ayat, sorotan tilawah, mode sorotan, dan audio offline. Gratis tanpa iklan.",
+      "keywords": "aplikasi hafalan quran, hifz android, murottal ulang ayat, menghafal quran offline",
+      "breadcrumb": "Hafalan (Hifz)",
+      "h1": "Hafalan Al-Qur’an (Hifz) Tanpa Gangguan",
+      "intro": "Jaga fokus saat menghafal dan muraja’ah dengan ulang ayat, sorotan tilawah per ayat, mode fokus, bookmark khusus, dan audio offline dari {recitations} qari.",
+      "highlights": [
+        {
+          "title": "Ulang & Sorotan Ayat",
+          "desc": "Ulangi ayat bersama {recitations} qari dengan sorotan yang sinkron."
+        },
+        {
+          "title": "Mode Sorotan",
+          "desc": "Tampilkan satu ayat secara fokus untuk memudahkan hafalan."
+        },
+        {
+          "title": "Bookmark & Koleksi",
+          "desc": "Atur daftar muraja’ah lengkap dengan catatan dan cadangan lokal."
+        }
+      ],
+      "stepsTitle": "Alur Hafalan yang Disarankan",
+      "steps": [
+        "Unduh qari pilihan melalui Pengaturan → Unduh Murottal.",
+        "Pilih jenis huruf (Uthmani/IndoPak) dan ukuran teks yang nyaman.",
+        "Gunakan ulang audio dan sorotan ayat untuk menguatkan hafalan.",
+        "Simpan ayat yang perlu diulang ke dalam koleksi khusus beserta catatan."
+      ],
+      "faqs": [
+        {
+          "q": "Apakah audio bisa diputar offline saat menghafal?",
+          "a": "Ya, unduh surah yang diinginkan sekali saja untuk diputar tanpa internet."
+        },
+        {
+          "q": "Apakah ada iklan saat sesi hafalan?",
+          "a": "Tidak pernah. QuranApp bebas iklan 100%."
+        },
+        {
+          "q": "Perlukah akun untuk menyimpan bookmark?",
+          "a": "Tidak. Semua tersimpan di perangkat dengan ekspor dan cadangan file lokal."
+        }
+      ]
+    }
+  }
+}

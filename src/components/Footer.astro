@@ -1,0 +1,102 @@
+---
+import {
+  defaultLocale,
+  localePath,
+  siteStats,
+  type LocaleData,
+} from "../data/i18n";
+
+interface Props {
+  t?: LocaleData;
+  currentLang?: string;
+  canonicalPath?: string;
+}
+
+const {
+  t = defaultLocale,
+  currentLang = t.meta.code,
+} = Astro.props;
+
+const homeHref = localePath(currentLang, "/");
+const privacyHref = `${homeHref}#privacy`;
+const supportHref = `${homeHref}#support`;
+---
+
+<footer class="bg-gray-50 dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <!-- Brand Column -->
+      <div class="sm:col-span-2 lg:col-span-1">
+        <a href={homeHref} class="inline-flex items-center gap-2.5 mb-3">
+          <img src="/images/siteicons/icon.svg" alt="QuranApp" width="32" height="32" class="h-8 w-8 shrink-0" />
+          <span class="text-quran dark:text-quran-300 font-bold text-2xl font-amiri">QuranApp</span>
+        </a>
+        <p class="text-sm text-gray-600 dark:text-gray-400 leading-relaxed max-w-xs mb-5">
+          {t.footer.tagline}
+        </p>
+        <div class="flex items-center gap-3">
+          <a
+            target="_blank"
+            rel="noopener"
+            href={siteStats.links.github}
+            class="p-2 rounded-lg border border-gray-200 dark:border-gray-700 text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300 hover:border-quran/40 transition-colors"
+            aria-label={t.ui.openInGithub}
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+          </a>
+          <a
+            target="_blank"
+            rel="noopener"
+            href={siteStats.links.playStore}
+            class="inline-flex items-center px-3 py-2 rounded-lg border border-gray-200 dark:border-gray-700 text-xs font-medium text-gray-700 dark:text-gray-300 hover:text-quran dark:hover:text-quran-300 hover:border-quran/40 transition-colors"
+          >
+            {t.hero.play}
+          </a>
+        </div>
+      </div>
+
+      <!-- App Column -->
+      <div>
+        <h3 class="text-sm font-semibold text-gray-900 dark:text-white mb-4">QuranApp</h3>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href={localePath(currentLang, "/download/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300 transition-colors">{t.footer.downloadApk}</a></li>
+          <li><a href={localePath(currentLang, "/features/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300 transition-colors">{t.footer.features}</a></li>
+          <li><a href={localePath(currentLang, "/screenshots/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300 transition-colors">{t.footer.screenshots}</a></li>
+          <li><a href={localePath(currentLang, "/faq/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300 transition-colors">{t.footer.faq}</a></li>
+        </ul>
+      </div>
+
+      <!-- Guides Column -->
+      <div>
+        <h3 class="text-sm font-semibold text-gray-900 dark:text-white mb-4">{t.ui.learnMore}</h3>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href={localePath(currentLang, "/ad-free-quran-app/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300 transition-colors">{t.footer.adFree}</a></li>
+          <li><a href={localePath(currentLang, "/open-source-quran-app/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300 transition-colors">{t.footer.openSource}</a></li>
+          <li><a href={localePath(currentLang, "/offline-quran-app/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300 transition-colors">{t.footer.offline}</a></li>
+          <li><a href={localePath(currentLang, "/word-by-word-quran/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300 transition-colors">{t.footer.wordByWord}</a></li>
+          <li><a href={localePath(currentLang, "/quran-memorization/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300 transition-colors">{t.footer.memorization}</a></li>
+        </ul>
+      </div>
+
+      <!-- AlfaazPlus & Support Column -->
+      <div>
+        <h3 class="text-sm font-semibold text-gray-900 dark:text-white mb-4">AlfaazPlus</h3>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href={siteStats.links.alfaazplus} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300 transition-colors">AlfaazPlus</a></li>
+          <li><a href={siteStats.links.sunnahapp} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300 transition-colors">SunnahApp</a></li>
+          <li><a href={supportHref} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300 transition-colors">{t.footer.support}</a></li>
+          <li><a href={privacyHref} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300 transition-colors">{t.footer.privacy}</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-10 pt-6 border-t border-gray-200 dark:border-gray-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-500 dark:text-gray-400">
+      <p>© <span id="current-year">{new Date().getFullYear()}</span> {t.footer.copyright}</p>
+      <a href={siteStats.links.donate} target="_blank" rel="noopener" class="text-quran dark:text-quran-300 hover:underline font-medium">
+        {t.nav.donate}
+      </a>
+    </div>
+  </div>
+</footer>

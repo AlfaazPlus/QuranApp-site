@@ -1,0 +1,25 @@
+---
+import { localePath, type LocaleData } from "../data/i18n";
+
+interface Props {
+  t: LocaleData;
+  currentLabel: string;
+}
+
+const { t, currentLabel } = Astro.props;
+const lang = t.meta.code;
+---
+
+<nav aria-label="Breadcrumb" class="mb-6 text-sm text-gray-500 dark:text-gray-400">
+  <ol class="flex flex-wrap items-center gap-2">
+    <li>
+      <a href={localePath(lang, "/")} class="hover:text-quran dark:hover:text-quran-300 transition-colors">
+        {t.nav.home}
+      </a>
+    </li>
+    <li aria-hidden="true" class="select-none">/</li>
+    <li aria-current="page" class="text-gray-800 dark:text-gray-200 font-medium">
+      {currentLabel}
+    </li>
+  </ol>
+</nav>

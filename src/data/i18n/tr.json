@@ -1,0 +1,638 @@
+{
+  "meta": {
+    "code": "tr",
+    "dir": "ltr",
+    "ogLocale": "tr_TR",
+    "label": "Türkçe",
+    "title": "QuranApp – Ücretsiz, Açık Kaynaklı ve Reklamsız Kur'an Uygulaması",
+    "description": "AlfaazPlus'tan reklamsız ve takip içermeyen ücretsiz açık kaynaklı Kur'an uygulaması. {translationLanguages} dilde {translations} meal, {recitations} tilavet, tefsir ve çevrimdışı kullanım.",
+    "keywords": "kuran uygulaması, reklamsız kuran, açık kaynak kuran, AlfaazPlus, tefsir, android kuran, çevrimdışı",
+    "ogImageAlt": "QuranApp — Android için ücretsiz, açık kaynaklı ve reklamsız Kur'an okuyucu",
+    "canonicalPath": "/tr/"
+  },
+  "ui": {
+    "toggleTheme": "Karanlık modu değiştir",
+    "toggleMenu": "Menüyü aç",
+    "ratingBadge": "★ {ratingValue}/{bestRating} · {ratingCount} Google Play değerlendirmesi",
+    "openInGithub": "GitHub",
+    "faqHeading": "Sık Sorulan Sorular",
+    "learnMore": "Özel Rehberler",
+    "allDownloadOptions": "Tüm İndirme Seçenekleri",
+    "viewScreenshots": "Ekran Görüntüleri",
+    "downloadCta": "QuranApp İndir",
+    "downloadApkCta": "APK / Play Store İndir",
+    "yes": "Evet",
+    "no": "Hayır",
+    "manual": "Manuel",
+    "yesFdroid": "Evet (F-Droid ile)",
+    "skipToContent": "Ana içeriğe geç"
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "features": "Özellikler",
+    "screenshots": "Ekran Görüntüleri",
+    "support": "Destek",
+    "privacy": "Gizlilik",
+    "about": "Hakkında",
+    "download": "İndir",
+    "faq": "SSS",
+    "donate": "Bağış",
+    "tagline": "Oku & keşfet"
+  },
+  "hero": {
+    "h1Start": "QuranApp – ",
+    "h1Quran": "Kur'an-ı Kerim",
+    "h1End": "'i Gizlilikle Okuyun, Dinleyin ve Anlayın.",
+    "subtitle": "AlfaazPlus tarafından geliştirilen ücretsiz, açık kaynaklı ve reklamsız uygulama; {translationLanguages} dilde {translations} meal ve {recitations} tilavet sunar.",
+    "play": "Google Play",
+    "izzy": "IzzyOnDroid",
+    "apk": "Doğrudan APK",
+    "explore": "Özellikleri Keşfet",
+    "previewAlt": "Sure listesini ve günün ayetini gösteren QuranApp ana ekranı"
+  },
+  "features": {
+    "title": "Özellikler",
+    "subtitle": "QuranApp içindeki araçlarla okuyun, dinleyin ve inceleyin.",
+    "items": [
+      {
+        "title": "Mealler",
+        "desc": "{translationLanguages} dilde {translations} meal. Birden fazla meali yan yana okuyun."
+      },
+      {
+        "title": "Tilavetler",
+        "desc": "{recitations} okuyucu, ayet takibi, tekrar seçenekleri ve çevrimdışı dinleme."
+      },
+      {
+        "title": "Tefsir",
+        "desc": "Ayetleri derinlemesine anlamak için indirilebilir çevrimdışı tefsirler."
+      },
+      {
+        "title": "Kelime Kelime",
+        "desc": "Kelime anlamı ve okunuşunu görün, telaffuzu dinlemek için dokunun."
+      },
+      {
+        "title": "Okuma Düzeni",
+        "desc": "Arapça hattı seçin, yazı boyutunu ayarlayın, açık/koyu tema kullanın."
+      },
+      {
+        "title": "Arama & Yer İmleri",
+        "desc": "Ayetleri hızla bulun, notlarla yer imleri ve koleksiyonlar kaydedin."
+      }
+    ]
+  },
+  "screenshots": {
+    "title": "Ekran Görüntüleri",
+    "subtitle": "En iyi Kur'an okuma deneyimi için sade ve sezgisel arayüz.",
+    "alts": [
+      "Sure listesi ve günün ayeti ile QuranApp ana ekranı",
+      "Arapça metin ve mealli QuranApp okuma görünümü",
+      "Kelime anlamı ve tefsirli ayet inceleme görünümü",
+      "Gece okuması için QuranApp karanlık mod arayüzü",
+      "QuranApp’te sure, cüz, hizb ve favoriler sekmeleriyle kolay gezinme",
+      "QuranApp’te dualar, çözümler ve mini ses oynatıcılı rehber bölümü",
+      "QuranApp’te meallerde vurgulu sonuçlar gösteren hızlı genel arama",
+      "QuranApp odak modunda tek ayeti dikkatsiz okuma ekranı",
+      "QuranApp dinamik renk ve özel paletli tema ayarları"
+    ],
+    "captions": [
+      "Sure ve cüz navigasyonu ile ana ekran",
+      "Arapça metin ve paralel meal görünümü",
+      "Kelime anlamı, dipnotlar ve tefsir",
+      "Gece okuması için karanlık mod",
+      "Sure, cüz, hizb ve favorilere göre kolay gezinme",
+      "Dualar, çözümler ve ses oynatıcı",
+      "Meallerde vurgulu hızlı genel arama",
+      "Tek ayete odaklanmak için odak modu",
+      "Özel temalar ve dinamik sistem renkleri"
+    ]
+  },
+  "support": {
+    "title": "Destek",
+    "subtitle": "Sık sorulan soruların yanıtlarını bulun veya yardım için ulaşın.",
+    "faqTitle": "Sık Sorulan Sorular",
+    "faqs": [
+      {
+        "q": "QuranApp tamamen ücretsiz mi?",
+        "a": "Evet, %100 ücretsiz ve açık kaynaklıdır.",
+        "linkPrefix": "Faydalı olduysa ",
+        "linkText": "bağış yaparak destek olabilirsiniz",
+        "linkKey": "donate"
+      },
+      {
+        "q": "Reklam veya veri toplama var mı?",
+        "a": "Hayır. Reklam, takip veya analiz yoktur."
+      },
+      {
+        "q": "İnternet olmadan çalışır mı?",
+        "a": "Evet, indirme sonrası tamamen çevrimdışı çalışır."
+      },
+      {
+        "q": "Hesap gerekiyor mu?",
+        "a": "Hayır. Verileriniz cihazınızda kalır."
+      },
+      {
+        "q": "iOS sürümü var mı?",
+        "a": "Henüz yok. Geliştirmeye destek için ",
+        "linkText": "bağış yapabilirsiniz",
+        "linkKey": "donate"
+      },
+      {
+        "q": "Nasıl katkıda bulunabilirim?",
+        "a": "Katkılarınız için ",
+        "linkText": "GitHub depomuz",
+        "linkKey": "github"
+      }
+    ],
+    "guideTitle": "Ayarlar Rehberi",
+    "guideSubtitle": "QuranApp'i adım adım özelleştirin.",
+    "guides": [
+      {
+        "title": "Uygulama Dili",
+        "steps": [
+          "Sağ üst köşedeki menü simgesine dokunun.",
+          "Ayarlar seçeneğine dokunun.",
+          "Uygulama Ayarları altında Uygulama Dili seçeneğine dokunun.",
+          "İstediğiniz dile dokunun. Değişiklik hemen uygulanır.",
+          "Rakam stilleri gösterilirse tercih ettiğiniz stili seçin."
+        ]
+      },
+      {
+        "title": "Tema",
+        "steps": [
+          "Sağ üst köşedeki menü simgesine dokunun.",
+          "Ayarlar seçeneğine dokunun.",
+          "Uygulama Ayarları altında Tema seçeneğine dokunun.",
+          "Tema Modu seçeneğine dokunarak Sistem Varsayılanı, Açık veya Koyu seçin.",
+          "Bir tema rengi seçin veya sistem renklerini izlemek için Dinamik rengi açın."
+        ]
+      },
+      {
+        "title": "Günün Ayeti",
+        "steps": [
+          "Sağ üst köşedeki menü simgesine dokunun.",
+          "Ayarlar seçeneğine dokunun.",
+          "Uygulama Ayarları altında Günün Ayeti seçeneğine dokunun.",
+          "Açık veya Kapalı seçin.",
+          "Etkinleştirmek bildirim izni isteyebilir."
+        ]
+      },
+      {
+        "title": "Mealler",
+        "steps": [
+          "Sağ üst köşedeki menü simgesine dokunun.",
+          "Ayarlar seçeneğine dokunun.",
+          "Okuyucu Ayarları altında Mealler (Translations) seçeneğine dokunun.",
+          "Okumak istediğiniz mealleri seçin.",
+          "Daha fazlası için İndir’e dokunun. İndirilen mealler çevrimdışı çalışır."
+        ]
+      },
+      {
+        "title": "Tefsir",
+        "steps": [
+          "Sağ üst köşedeki menü simgesine dokunun.",
+          "Ayarlar seçeneğine dokunun.",
+          "Okuyucu Ayarları altında Tefsir seçeneğine dokunun.",
+          "Bir tefsir seçin. Cihazda yoksa önce indirin."
+        ]
+      },
+      {
+        "title": "Hatlar",
+        "steps": [
+          "Sağ üst köşedeki menü simgesine dokunun.",
+          "Ayarlar seçeneğine dokunun.",
+          "Okuyucu Ayarları altında Yazı Tipleri (Scripts) seçeneğine dokunun.",
+          "Bir yazı tipi seçin. Bazı yazı tipleri kullanılmadan önce fontunu indirir."
+        ]
+      },
+      {
+        "title": "Kelime Kelime",
+        "steps": [
+          "Sağ üst köşedeki menü simgesine dokunun.",
+          "Ayarlar seçeneğine dokunun.",
+          "Okuyucu Ayarları altında Kelime Kelime seçeneğine dokunun.",
+          "Bir dil seçin, ardından meal, okunuş veya kelime sesini açıp kapatın."
+        ]
+      },
+      {
+        "title": "Tilavetler",
+        "steps": [
+          "Sağ üst köşedeki menü simgesine dokunun.",
+          "Ayarlar seçeneğine dokunun.",
+          "Diğer Ayarlar altında Tilavetleri İndir seçeneğine dokunun.",
+          "Bir hafız seçin ve çevrimdışı dinlemek için ses dosyalarını indirin."
+        ]
+      }
+    ],
+    "helpTitle": "Daha Fazla Yardım?",
+    "helpSubtitle": "Bize ulaşın:",
+    "reportTitle": "Sorun Bildir",
+    "reportDesc": "Bir hata mı buldunuz?",
+    "reportBtn": "Hata Bildir",
+    "githubTitle": "GitHub Deposu",
+    "githubDesc": "Kaynak kodu inceleyin.",
+    "githubBtn": "GitHub'ı Ziyaret Et"
+  },
+  "privacy": {
+    "title": "Gizlilik Politikası",
+    "updated": "Son güncelleme: 13 Şubat 2023",
+    "permissionsTitle": "İzinler",
+    "permissionsDesc": "GPS, kamera, rehber veya depolama izni istenmez.",
+    "safetyTitle": "Veri Güvenliği",
+    "safetyDesc": "Kişisel veriler toplanmaz veya paylaşılmaz.",
+    "notCollectTitle": "Neleri Toplamıyoruz",
+    "notCollectItems": [
+      "Etkinlik takibi yok",
+      "Konum verisi yok",
+      "Rehber erişimi yok",
+      "İzinsiz depolama erişimi yok",
+      "Takip çerezi yok",
+      "Reklamcı paylaşımı yok"
+    ],
+    "thirdPartyTitle": "Üçüncü Taraf Hizmetleri",
+    "thirdPartyDesc": "Hiçbir analiz veya reklam SDK'sı yoktur.",
+    "contactTitle": "İletişim",
+    "contactPrefix": "Yazın: ",
+    "contactOr": " veya konu açın: ",
+    "contactSuffix": "."
+  },
+  "about": {
+    "title": "Hakkında",
+    "subtitle": "Misyonumuz ve QuranApp hakkında.",
+    "quranTitle": "Kur'an Hakkında",
+    "quranP1": "Kur'an-ı Kerim İslam'ın temel kutsal kitabıdır.",
+    "quranP2": "{surahs} sureden oluşur.",
+    "appTitle": "QuranApp Hakkında",
+    "appP1": "Reklamsız ve gizlilik odaklı Kur'an uygulaması.",
+    "appP2Prefix": "Lisans: ",
+    "appP2Link": "{license}",
+    "creditsTitle": "Teşekkürler",
+    "creditsP1": "İlk sürüm yaklaşık {devMonths} ayda geliştirildi.",
+    "creditsP2Prefix": "Veri kaynakları: ",
+    "creditsP2Suffix": " ve diğer doğrulanmış projeler.",
+    "creditsP3Prefix": "26 Ocak 2023'te açık kaynak oldu. Katkıda bulunanlar: ",
+    "creditsP3Link": "bu sayfa",
+    "contribTitle": "Katkı",
+    "contribP1Prefix": "GitHub'daki ",
+    "contribP1Link": "katkı yönergelerini",
+    "contribP1Suffix": " okuyun.",
+    "contribP2Prefix": "Hata bildirimi: ",
+    "contribP2Link": "issues sayfası",
+    "contribP3Prefix": "Meal hataları: ",
+    "contribP3Link": "Verse Report",
+    "contribP3Suffix": "."
+  },
+  "footer": {
+    "tagline": "Gizlilik odaklı Kur'an okuyucu",
+    "downloadApk": "İndir & APK",
+    "features": "Özellikler",
+    "screenshots": "Ekran Görüntüleri",
+    "faq": "SSS",
+    "adFree": "Reklamsız",
+    "openSource": "Açık Kaynak",
+    "offline": "Çevrimdışı",
+    "languagesLabel": "Diller:",
+    "copyright": "QuranApp – AlfaazPlus. Tüm hakları saklıdır.",
+    "privacy": "Gizlilik Politikası",
+    "support": "Destek",
+    "wordByWord": "Kelime Kelime",
+    "memorization": "Ezberleme (Hıfz)"
+  },
+  "pages": {
+    "download": {
+      "title": "QuranApp İndir – Android APK, Google Play & IzzyOnDroid",
+      "description": "QuranApp'i Google Play, IzzyOnDroid (F-Droid) veya GitHub APK üzerinden indirin. Ücretsiz, açık kaynak ({license}) ve reklamsız.",
+      "breadcrumb": "İndir",
+      "h1": "Android için QuranApp İndir (APK, Play Store & F-Droid)",
+      "intro": "%100 ücretsiz, açık kaynak ({license}) ve reklamsız. İstediğiniz kaynağı seçin.",
+      "playDesc": "Otomatik güncellemeler için önerilir.",
+      "playBtn": "Play Store'dan Yükle",
+      "izzyDesc": "F-Droid kullanıcıları için doğrulanmış açık kaynak sürüm.",
+      "izzyBtn": "IzzyOnDroid'den Al",
+      "apkDesc": "En son imzalı APK'yı GitHub'dan indirin.",
+      "apkBtn": "Son APK'yı İndir",
+      "tableTitle": "Hangi Seçenek Daha Uygun?",
+      "colSource": "Kaynak",
+      "colUpdates": "Oto Güncelleme",
+      "colNoGms": "Google Play Olmadan",
+      "colBestFor": "En İyi Kullanım",
+      "bestPlay": "Çoğu Android kullanıcısı",
+      "bestIzzy": "F-Droid kullanıcıları",
+      "bestApk": "Uygulama mağazası olmadan doğrudan yükleme",
+      "backupTitle": "Yeni Telefona mı Geçiyorsunuz? (Yerel Yedek)",
+      "backupDesc": "Yer imlerinizi ve notlarınızı dosyaya dışa aktarıp yeni cihazınızda içe aktarın.",
+      "iosTitle": "iOS Durumu",
+      "iosDesc": "Şu an yalnızca Android içindir; iOS planlanmaktadır.",
+      "iosDonate": "iOS Geliştirmeyi Destekle",
+      "sunnahNote": "Hadis uygulaması mı arıyorsunuz? ",
+      "keywords": "QuranApp indir, Kuran APK Android, Google Play Kuran, IzzyOnDroid, F-Droid Kuran"
+    },
+    "features": {
+      "title": "QuranApp Özellikleri – {translations} Meal, Tefsir & Çevrimdışı",
+      "description": "{translationLanguages} dilde {translations} meal, {recitations} tilavet, tefsir, karanlık mod ve reklamsız.",
+      "breadcrumb": "Özellikler",
+      "h1": "QuranApp Özellikleri – Çevrimdışı, Reklamsız & Açık Kaynak",
+      "intro": "Kur'an'ı gizlilikle okumak, dinlemek ve incelemek için ihtiyacınız olan her şey.",
+      "cards": [
+        {
+          "href": "/ad-free-quran-app/",
+          "title": "Reklamsız & Gizli →",
+          "desc": "Sıfır reklam, sıfır takip, karşılaştırma."
+        },
+        {
+          "href": "/open-source-quran-app/",
+          "title": "Açık Kaynak ({license}) →",
+          "desc": "GitHub kodu ve F-Droid."
+        },
+        {
+          "href": "/offline-quran-app/",
+          "title": "Çevrimdışı Rehber →",
+          "desc": "Meal, tefsir ve ses indirme."
+        },
+        {
+          "href": "/word-by-word-quran/",
+          "title": "Kelime Kelime & Tefsir →",
+          "desc": "Arapça kelime anlamları, okunuş ve sesli telaffuz."
+        },
+        {
+          "href": "/quran-memorization/",
+          "title": "Ezberleme (Hıfz) →",
+          "desc": "Tekrar döngüleri, ayet takibi ve odak modu."
+        },
+        {
+          "href": "/download/",
+          "title": "İndir & APK →",
+          "desc": "Google Play, IzzyOnDroid (F-Droid) ve doğrudan APK."
+        }
+      ],
+      "keywords": "QuranApp özellikleri, Kuran mealleri, tefsir, çevrimdışı Kuran, karanlık mod"
+    },
+    "screenshots": {
+      "title": "QuranApp Ekran Görüntüleri – Android Arayüzü & Karanlık Mod",
+      "description": "QuranApp arayüzünü keşfedin: ana ekran, okuma görünümü, tefsir ve karanlık mod.",
+      "breadcrumb": "Ekran Görüntüleri",
+      "h1": "QuranApp Ekran Görüntüleri",
+      "intro": "Android'de QuranApp'in sade arayüzüne göz atın.",
+      "keywords": "QuranApp ekran görüntüleri, Kuran uygulaması arayüzü, okuma ekranı, karanlık mod",
+      "highlights": [
+        {
+          "title": "Sade Mushaf Okuma",
+          "desc": "Uthmani veya IndoPak hattı, ayarlanabilir yazı boyutu ve tam ekran moduyla rahatça okuyun."
+        },
+        {
+          "title": "Derin Çalışma & Arama",
+          "desc": "Kelime anlamları, tefsir, dipnotlar ve vurgulu genel arama sonuçlarına tek ekrandan ulaşın."
+        },
+        {
+          "title": "Size Özel Temalar",
+          "desc": "Açık, koyu, dinamik sistem renkleri ve özel paletler arasında reklamsız geçiş yapın."
+        }
+      ]
+    },
+    "faq": {
+      "title": "QuranApp SSS – Çevrimdışı, Gizlilik, APK & iOS",
+      "description": "Çevrimdışı kullanım, gizlilik, APK ve iOS hakkında yanıtlar.",
+      "breadcrumb": "SSS",
+      "h1": "QuranApp Sık Sorulan Sorular",
+      "intro": "Tüm merak edilen sorular ve cevapları.",
+      "keywords": "QuranApp SSS, çevrimdışı Kuran, reklamsız gizlilik, iOS durumu, APK indirme",
+      "linksTitle": "Diğer Rehberleri İnceleyin",
+      "linksDesc": "Ayrıntılı bilgi mi arıyorsunuz? Doğrudan aşağıdaki konuya geçin."
+    },
+    "adFree": {
+      "title": "Reklamsız Kur'an Uygulaması Android | QuranApp",
+      "description": "Reklamsız ve takipsiz Kur'an uygulaması: {translations} meal ve çevrimdışı ses.",
+      "keywords": "reklamsız kuran uygulaması, reklamsız kuran android",
+      "breadcrumb": "Reklamsız",
+      "h1": "Reklamsız, Takipsiz ve Ücretsiz Kur'an Uygulaması",
+      "intro": "QuranApp tamamen reklamsız, açık kaynaklı ve odaklanmış bir okuma deneyimi sunar.",
+      "highlights": [
+        {
+          "title": "Sıfır Reklam",
+          "desc": "{translations} meal ve {recitations} tilavet tamamen ücretsiz."
+        },
+        {
+          "title": "Takip ve Hesap Yok",
+          "desc": "Verileriniz cihazınızda kalır."
+        }
+      ],
+      "tableTitle": "QuranApp ve Reklamlı Uygulamalar",
+      "colFeature": "Özellik",
+      "colApp": "QuranApp",
+      "colOther": "Diğer Ücretsiz Uygulamalar",
+      "rows": [
+        [
+          "Reklamlar",
+          "Yok (%100 reklamsız)",
+          "Sık reklamlar"
+        ],
+        [
+          "Takipçiler",
+          "Sıfır",
+          "Reklam ağları"
+        ],
+        [
+          "Hesap",
+          "Gerekmez",
+          "Çoğunlukla gerekli"
+        ],
+        [
+          "Kaynak kod",
+          "Açık kaynak ({license})",
+          "Kapalı"
+        ],
+        [
+          "Çevrimdışı",
+          "Tam destek",
+          "Çoğu ücretli"
+        ]
+      ],
+      "permTitle": "Minimum İzinler",
+      "permDesc": "GPS, kamera, mikrofon veya rehber erişimi istenmez.",
+      "faqs": [
+        {
+          "q": "Neden reklamsız?",
+          "a": "Gönüllü bağışlarla desteklenen açık kaynak ({license}) proje."
+        },
+        {
+          "q": "Analiz aracı var mı?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Nasıl destek olabilirim?",
+          "a": "Kod, çeviri veya bağış ile."
+        }
+      ]
+    },
+    "openSource": {
+      "title": "Açık Kaynak Kur'an Uygulaması ({license} & GitHub) | QuranApp",
+      "description": "QuranApp açık kaynaklıdır ({license}). GitHub ve IzzyOnDroid üzerinde mevcuttur.",
+      "keywords": "açık kaynak kuran, kuran github, kuran fdroid",
+      "breadcrumb": "Açık Kaynak",
+      "h1": "Android için Açık Kaynak Kur'an Uygulaması ({license})",
+      "intro": "26 Ocak 2023'ten beri GitHub'da açık kaynak.",
+      "highlights": [
+        {
+          "title": "Şeffaf Kod",
+          "desc": "{license} lisanslı, tamamen denetlenebilir."
+        },
+        {
+          "title": "F-Droid & GitHub APK",
+          "desc": "Google Play olmadan yüklenebilir."
+        }
+      ],
+      "sourcesTitle": "Doğrulanmış Veri Kaynakları",
+      "sourcesDesc": "QuranEnc, Tanzil, quran.com ve qurandb.com.",
+      "contribTitle": "Nasıl Katkıda Bulunabilirsiniz",
+      "contribItems": [
+        "GitHub'da Pull Request.",
+        "Arayüz çevirisi.",
+        "Verse Report ile hata bildirimi."
+      ],
+      "githubBtn": "GitHub'da Gör",
+      "izzyBtn": "IzzyOnDroid'den Al",
+      "faqs": [
+        {
+          "q": "Lisans nedir?",
+          "a": "{license}."
+        },
+        {
+          "q": "Google Play olmadan kurulur mu?",
+          "a": "Evet."
+        },
+        {
+          "q": "Meal hatası nasıl bildirilir?",
+          "a": "GitHub Verse Report ile."
+        }
+      ]
+    },
+    "offline": {
+      "title": "Çevrimdışı Kur'an Uygulaması Android – Ses & Tefsir | QuranApp",
+      "description": "{translations} meal ve {recitations} tilavet ile tamamen çevrimdışı Kur'an.",
+      "keywords": "çevrimdışı kuran android, internetsiz kuran oku",
+      "breadcrumb": "Çevrimdışı",
+      "h1": "Android için Çevrimdışı Kur'an ve Ses Uygulaması",
+      "intro": "Bir kez indirin, her yerde internet olmadan okuyun ve dinleyin.",
+      "highlights": [
+        {
+          "title": "Meal & Tefsir",
+          "desc": "{translationLanguages} dilde {translations} seçenek."
+        },
+        {
+          "title": "Çevrimdışı Ses",
+          "desc": "{recitations} okuyucu ile tekrarlı dinleme."
+        },
+        {
+          "title": "Yerel Yedek",
+          "desc": "Dosyaya dışa aktarım."
+        }
+      ],
+      "stepsTitle": "Çevrimdışı Kurulum",
+      "steps": [
+        "Ayarlar > Mealler > İndir.",
+        "Ayarlar > Tefsir.",
+        "Ayarlar > Yazı Tipleri.",
+        "Ayarlar > Tilavet İndir."
+      ],
+      "faqs": [
+        {
+          "q": "Arapça metin çevrimdışı mı?",
+          "a": "Evet."
+        },
+        {
+          "q": "Tek sure indirilebilir mi?",
+          "a": "Evet."
+        },
+        {
+          "q": "Yer imleri çevrimdışı mı?",
+          "a": "Evet."
+        }
+      ]
+    },
+    "wordByWord": {
+      "title": "Kelime Kelime Kur’an & Tefsir | QuranApp",
+      "description": "Android’de kelime kelime meal, okunuş, sesli telaffuz ve çevrimdışı tefsir ile Kur’an’ı anlayın. Ücretsiz ve reklamsız.",
+      "keywords": "kelime kelime kuran uygulaması, kuran tefsir android, kuran kelime meali, reklamsız kuran",
+      "breadcrumb": "Kelime Kelime",
+      "h1": "Kelime Kelime Kur’an Meali, Ses & Tefsir",
+      "intro": "Her ayeti kelime bazında inceleyin; anlam, okunuş, dokunarak sesli telaffuz ve çevrimdışı tefsirlerle Kur’an’ı daha derin anlayın.",
+      "highlights": [
+        {
+          "title": "Dokunarak Kelime Sesi",
+          "desc": "Telaffuzunu duymak için herhangi bir Arapça kelimeye dokunun."
+        },
+        {
+          "title": "Esnek Görünüm",
+          "desc": "Anlam ve okunuş seçeneklerini seviyenize göre açıp kapatın."
+        },
+        {
+          "title": "Mealler ve Tefsirler",
+          "desc": "{translationLanguages} dilde {translations} meal ve dipnotlarla karşılaştırmalı okuyun."
+        }
+      ],
+      "stepsTitle": "Kelime Kelime Modu Nasıl Açılır?",
+      "steps": [
+        "Sağ üst menüyü açın ve Ayarlar’a dokunun.",
+        "Okuyucu Ayarları altında Kelime Kelime’yi seçin.",
+        "Kelime anlamları için bir dil seçin.",
+        "Meal, okunuş veya kelime sesini dilediğiniz gibi açıp kapatın."
+      ],
+      "faqs": [
+        {
+          "q": "Kelime kelime özelliği çevrimdışı çalışır mı?",
+          "a": "Evet, veriler ve tefsirler indirildikten sonra internet gerekmez."
+        },
+        {
+          "q": "Tek bir kelimenin okunuşunu dinleyebilir miyim?",
+          "a": "Evet, kelime sesini açıp okuma ekranında kelimeye dokunmanız yeterlidir."
+        },
+        {
+          "q": "Uthmani ve IndoPak yazıları destekleniyor mu?",
+          "a": "Evet, Okuyucu Ayarları → Yazı Tipleri bölümünden değiştirebilirsiniz."
+        }
+      ]
+    },
+    "memorization": {
+      "title": "Kur’an Ezberleme (Hıfz) Uygulaması | QuranApp",
+      "description": "Tekrar döngüleri, ayet vurgusu, odak modu ve çevrimdışı tilavetlerle dikkatsiz Kur’an ezberleyin. Ücretsiz ve reklamsız.",
+      "keywords": "kuran ezberleme uygulaması, hıfz android, ayet tekrar ses, çevrimdışı kuran ezber",
+      "breadcrumb": "Ezberleme (Hıfz)",
+      "h1": "Dikkatsiz ve Odaklı Kur’an Ezberleme (Hıfz)",
+      "intro": "{recitations} hafızın çevrimdışı tilaveti, ayet takibi, tekrar seçenekleri ve odak modu ile ezber ve tekrar çalışmalarınızı kolaylaştırın.",
+      "highlights": [
+        {
+          "title": "Tekrar & Ayet Takibi",
+          "desc": "{recitations} hafızla ayetleri döngüde dinleyip eşzamanlı takip edin."
+        },
+        {
+          "title": "Odak Modu",
+          "desc": "Tam konsantrasyon için ekranda yalnızca tek bir ayeti görüntüleyin."
+        },
+        {
+          "title": "Yer İşaretleri & Listeler",
+          "desc": "Tekrar listelerinizi notlarla düzenleyip yerel olarak yedekleyin."
+        }
+      ],
+      "stepsTitle": "Önerilen Ezber Düzeni",
+      "steps": [
+        "Ayarlar → Tilavetleri İndir bölümünden tercih ettiğiniz hafızı indirin.",
+        "Görsel hafıza için rahat bir yazı tipi ve metin boyutu seçin.",
+        "Her ayeti pekiştirmek için ses tekrarı ve ayet vurgusunu kullanın.",
+        "Zorlandığınız ayetleri notlarla özel bir koleksiyona ekleyin."
+      ],
+      "faqs": [
+        {
+          "q": "Tilavetler çevrimdışı dinlenebilir mi?",
+          "a": "Evet, istediğiniz sureleri bir kez indirip internet olmadan dinleyebilirsiniz."
+        },
+        {
+          "q": "Ezber sırasında reklam çıkar mı?",
+          "a": "Asla. QuranApp %100 reklamsız ve takipsizdir."
+        },
+        {
+          "q": "Yer işaretleri için hesap gerekir mi?",
+          "a": "Hayır, her şey cihazınızda saklanır ve yerel dosyaya yedeklenebilir."
+        }
+      ]
+    }
+  }
+}

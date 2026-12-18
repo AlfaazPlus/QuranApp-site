@@ -1,0 +1,16 @@
+{
+  "name": "QuranApp",
+  "short_name": "QuranApp",
+  "description": "Free, open-source, ad-free Qur'an reader for Android by AlfaazPlus.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#008B5B",
+  "icons": [
+    {
+      "src": "/images/siteicons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

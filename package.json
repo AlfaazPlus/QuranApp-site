@@ -1,0 +1,34 @@
+{
+  "name": "quranapp-website",
+  "version": "1.0.0",
+  "description": "This repository hosts the source code for the QuranApp website, providing users with access to the Holy Qur'an and related resources.",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "verify": "node scripts/verify.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlfaazPlus/QuranApp-site.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AlfaazPlus/QuranApp-site/issues"
+  },
+  "homepage": "https://github.com/AlfaazPlus/QuranApp-site#readme",
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.8",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.2",
+    "tailwindcss": "^4.3.5"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
+  }
+}

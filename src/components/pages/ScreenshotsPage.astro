@@ -1,0 +1,93 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumb from "../Breadcrumb.astro";
+import { localePath, siteStats, type LocaleData } from "../../data/i18n";
+
+interface Props {
+  t: LocaleData;
+}
+
+const { t } = Astro.props;
+const p = t.pages.screenshots;
+const lang = t.meta.code;
+const canonicalPath = localePath(lang, "/screenshots/");
+const baseUrl = siteStats.baseUrl;
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: t.nav.home, item: `${baseUrl}${localePath(lang, "/")}` },
+        { "@type": "ListItem", position: 2, name: p.breadcrumb, item: `${baseUrl}${canonicalPath}` },
+      ],
+    },
+    {
+      "@type": "ImageGallery",
+      name: p.h1,
+      url: `${baseUrl}${canonicalPath}`,
+      associatedMedia: [1, 2, 3, 4, 5, 6, 7, 8, 9].map((num, idx) => ({
+        "@type": "ImageObject",
+        contentUrl: `${baseUrl}/images/screenshots/ss${num}.webp`,
+        caption: t.screenshots.captions[idx],
+        width: 720,
+        height: 1280,
+      })),
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title={p.title}
+  description={p.description}
+  keywords={p.keywords}
+  canonicalPath={canonicalPath}
+  lang={lang}
+  dir={t.meta.dir as "ltr" | "rtl"}
+  ogLocale={t.meta.ogLocale}
+  jsonLd={jsonLd}
+  t={t}
+>
+  <section class="hero-surface py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Breadcrumb t={t} currentLabel={p.breadcrumb} />
+      <h1 class="text-3xl sm:text-5xl font-bold mb-6">{p.h1}</h1>
+      <p class="text-xl text-gray-600 dark:text-gray-300 mb-12 max-w-3xl">{p.intro}</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+        {
+          [1, 2, 3, 4, 5, 6, 7, 8, 9].map((num, idx) => (
+            <figure class="bg-gray-50 dark:bg-gray-800 rounded-xl p-4 shadow-sm">
+              <img
+                src={`/images/screenshots/ss${num}.webp`}
+                alt={t.screenshots.alts[idx]}
+                width="720"
+                height="1280"
+                loading={idx === 0 ? "eager" : "lazy"}
+                decoding="async"
+                class="w-full h-auto rounded-lg mb-3"
+              />
+              <figcaption class="text-sm text-gray-600 dark:text-gray-300">{t.screenshots.captions[idx]}</figcaption>
+            </figure>
+          ))
+        }
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        {
+          p.highlights.map((h) => (
+            <div class="feature-card">
+              <h2 class="text-lg font-bold mb-2">{h.title}</h2>
+              <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">{h.desc}</p>
+            </div>
+          ))
+        }
+      </div>
+
+      <div class="flex flex-wrap gap-4">
+        <a href={localePath(lang, "/download/")} class="btn-primary">{t.ui.downloadCta}</a>
+        <a href={localePath(lang, "/features/")} class="btn-secondary">{t.footer.features}</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

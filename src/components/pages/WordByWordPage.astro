@@ -1,0 +1,90 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumb from "../Breadcrumb.astro";
+import { localePath, siteStats, type LocaleData } from "../../data/i18n";
+
+interface Props {
+  t: LocaleData;
+}
+
+const { t } = Astro.props;
+const p = t.pages.wordByWord;
+const lang = t.meta.code;
+const canonicalPath = localePath(lang, "/word-by-word-quran/");
+const baseUrl = siteStats.baseUrl;
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: t.nav.home, item: `${baseUrl}${localePath(lang, "/")}` },
+        { "@type": "ListItem", position: 2, name: p.breadcrumb, item: `${baseUrl}${canonicalPath}` },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: p.faqs.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title={p.title}
+  description={p.description}
+  keywords={p.keywords}
+  canonicalPath={canonicalPath}
+  lang={lang}
+  dir={t.meta.dir as "ltr" | "rtl"}
+  ogLocale={t.meta.ogLocale}
+  jsonLd={jsonLd}
+  t={t}
+>
+  <section class="hero-surface py-16 md:py-24">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Breadcrumb t={t} currentLabel={p.breadcrumb} />
+      <h1 class="text-3xl sm:text-5xl font-bold mb-6">{p.h1}</h1>
+      <p class="text-xl text-gray-600 dark:text-gray-300 mb-10">{p.intro}</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        {
+          p.highlights.map((h) => (
+            <div class="feature-card">
+              <h2 class="text-xl font-bold mb-2">{h.title}</h2>
+              <p class="text-gray-600 dark:text-gray-300">{h.desc}</p>
+            </div>
+          ))
+        }
+      </div>
+
+      <h2 class="text-2xl sm:text-3xl font-bold mb-4">{p.stepsTitle}</h2>
+      <ol class="list-decimal ps-6 space-y-3 text-gray-600 dark:text-gray-300 mb-12">
+        {p.steps.map((s) => <li>{s}</li>)}
+      </ol>
+
+      <h2 class="text-2xl sm:text-3xl font-bold mb-6">{t.ui.faqHeading}</h2>
+      <div class="space-y-4 mb-10">
+        {
+          p.faqs.map((item) => (
+            <div class="bg-white dark:bg-gray-800 rounded-lg border border-gray-200 dark:border-gray-700 p-6">
+              <h3 class="text-lg font-bold mb-2">{item.q}</h3>
+              <p class="text-gray-600 dark:text-gray-300">{item.a}</p>
+            </div>
+          ))
+        }
+      </div>
+
+      <div class="flex flex-wrap gap-4">
+        <a href={localePath(lang, "/download/")} class="btn-primary">{t.ui.downloadCta}</a>
+        <a href={localePath(lang, "/quran-memorization/")} class="btn-secondary">{t.footer.memorization}</a>
+        <a href={localePath(lang, "/offline-quran-app/")} class="btn-secondary">{t.footer.offline}</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

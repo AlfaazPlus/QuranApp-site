@@ -1,0 +1,269 @@
+---
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import {
+  allLocales,
+  defaultLocale,
+  localePath,
+  siteStats,
+  stripLocalePrefix,
+  type LocaleData,
+} from "../data/i18n";
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath: string;
+  lang?: string;
+  dir?: "ltr" | "rtl";
+  ogLocale?: string;
+  isHome?: boolean;
+  preloadHeroImage?: boolean;
+  keywords?: string;
+  jsonLd?: Record<string, unknown>;
+  t?: LocaleData;
+}
+
+const {
+  title,
+  description,
+  canonicalPath,
+  lang = "en",
+  dir = "ltr",
+  ogLocale = "en_US",
+  isHome = false,
+  preloadHeroImage = false,
+  keywords,
+  jsonLd,
+  t = defaultLocale,
+} = Astro.props;
+
+const baseUrl = siteStats.baseUrl;
+const canonicalUrl = `${baseUrl}${canonicalPath}`;
+const subPath = stripLocalePrefix(canonicalPath);
+const xDefaultUrl = `${baseUrl}${localePath("en", subPath)}`;
+---
+
+<!DOCTYPE html>
+<html lang={lang} dir={dir}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <link rel="icon" type="image/svg+xml" href="/images/siteicons/icon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta name="description" content={description} />
+    {keywords && <meta name="keywords" content={keywords} />}
+    <meta name="author" content="AlfaazPlus" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="QuranApp" />
+    <meta property="og:locale" content={ogLocale} />
+    {
+      allLocales
+        .filter((l) => l.meta.ogLocale !== ogLocale)
+        .map((l) => <meta property="og:locale:alternate" content={l.meta.ogLocale} />)
+    }
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={`${baseUrl}/images/og.webp`} />
+    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="500" />
+    <meta property="og:image:alt" content={t.meta.ogImageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={`${baseUrl}/images/og.webp`} />
+    <meta name="twitter:image:alt" content={t.meta.ogImageAlt} />
+    {
+      allLocales.map((l) => (
+        <link rel="alternate" hreflang={l.meta.code} href={`${baseUrl}${localePath(l.meta.code, subPath)}`} />
+      ))
+    }
+    <link rel="alternate" hreflang="x-default" href={xDefaultUrl} />
+    <meta name="theme-color" content="#008B5B" />
+    <meta name="apple-mobile-web-app-title" content="QuranApp" />
+    {preloadHeroImage && <link rel="preload" as="image" href="/images/screenshots/ss1.webp" type="image/webp" />}
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" media="print" onload="this.media='all'" />
+    {lang === "ar" && (
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" media="print" onload="this.media='all'" />
+    )}
+    {lang === "ur" && (
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" media="print" onload="this.media='all'" />
+    )}
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" />
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" />
+      {lang === "ar" && (
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" />
+      )}
+      {lang === "ur" && (
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" />
+      )}
+    </noscript>
+    <script is:inline>
+      (function () {
+        var theme = localStorage.getItem("theme");
+        var isDark = theme === "dark" || (!theme && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        if (isDark) document.documentElement.classList.add("dark");
+      })();
+    </script>
+    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+  </head>
+
+  <body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-white">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:start-4 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-md focus:bg-quran focus:text-white focus:shadow-lg"
+    >
+      {t.ui.skipToContent}
+    </a>
+    <Header isHome={isHome} activePath={canonicalPath} t={t} />
+    <main id="main-content" tabindex="-1">
+      <slot />
+    </main>
+    <Footer t={t} currentLang={lang} canonicalPath={canonicalPath} />
+
+    <script is:inline>
+      document.addEventListener("DOMContentLoaded", function () {
+        var yearEl = document.getElementById("current-year");
+        if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+        var isDarkMode =
+          localStorage.getItem("theme") === "dark" ||
+          (!localStorage.getItem("theme") &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches);
+
+        document.documentElement.classList.toggle("dark", isDarkMode);
+        toggleThemeIcons(isDarkMode);
+
+        var themeBtn = document.getElementById("theme-toggle");
+        var themeBtnMobile = document.getElementById("theme-toggle-mobile");
+        if (themeBtn) themeBtn.addEventListener("click", toggleTheme);
+        if (themeBtnMobile) themeBtnMobile.addEventListener("click", toggleTheme);
+
+        var mobileMenuButton = document.getElementById("mobile-menu-button");
+        var mobileMenu = document.getElementById("mobile-menu");
+        var menuIcon = document.getElementById("menu-icon");
+        var closeIcon = document.getElementById("close-icon");
+
+        if (mobileMenuButton && mobileMenu && menuIcon && closeIcon) {
+          mobileMenuButton.addEventListener("click", function () {
+            var isHidden = mobileMenu.classList.toggle("hidden");
+            menuIcon.classList.toggle("hidden", !isHidden);
+            closeIcon.classList.toggle("hidden", isHidden);
+            mobileMenuButton.setAttribute("aria-expanded", String(!isHidden));
+          });
+
+          document.querySelectorAll("#mobile-menu a").forEach(function (link) {
+            link.addEventListener("click", function () {
+              mobileMenu.classList.add("hidden");
+              menuIcon.classList.remove("hidden");
+              closeIcon.classList.add("hidden");
+              mobileMenuButton.setAttribute("aria-expanded", "false");
+            });
+          });
+        }
+
+        // Language switcher dropdown
+        var langBtn = document.getElementById("lang-switcher-btn");
+        var langMenu = document.getElementById("lang-switcher-menu");
+        if (langBtn && langMenu) {
+          langBtn.addEventListener("click", function (e) {
+            e.stopPropagation();
+            var willOpen = langMenu.classList.contains("hidden");
+            langMenu.classList.toggle("hidden", !willOpen);
+            langBtn.setAttribute("aria-expanded", String(willOpen));
+          });
+          document.addEventListener("click", function (e) {
+            if (!langMenu.contains(e.target) && !langBtn.contains(e.target)) {
+              langMenu.classList.add("hidden");
+              langBtn.setAttribute("aria-expanded", "false");
+            }
+          });
+          document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") {
+              langMenu.classList.add("hidden");
+              langBtn.setAttribute("aria-expanded", "false");
+            }
+          });
+        }
+
+        var exploreBtn = document.getElementById("explore-features");
+        if (exploreBtn) {
+          exploreBtn.addEventListener("click", function () {
+            var feat = document.getElementById("features");
+            if (feat) feat.scrollIntoView({ behavior: "smooth" });
+          });
+        }
+
+        document.querySelectorAll(".faq-question, .guide-question").forEach(function (question) {
+          question.addEventListener("click", function () {
+            var answer = question.nextElementSibling;
+            if (!answer) return;
+            var isOpen = !answer.classList.contains("hidden");
+            answer.classList.toggle("hidden", isOpen);
+            question.setAttribute("aria-expanded", String(!isOpen));
+            var chevronDown = question.querySelector(".chevron-down");
+            var chevronUp = question.querySelector(".chevron-up");
+            if (chevronDown) chevronDown.classList.toggle("hidden", !isOpen);
+            if (chevronUp) chevronUp.classList.toggle("hidden", isOpen);
+          });
+        });
+
+        var header = document.getElementById("header");
+        if (header && header.classList.contains("fixed")) {
+          var onScroll = function () {
+            if (window.scrollY > 10) {
+              header.classList.add("bg-white/90", "dark:bg-gray-900/90", "backdrop-blur-md", "shadow-sm", "border-b", "border-gray-200/70", "dark:border-gray-800/70");
+            } else {
+              header.classList.remove("bg-white/90", "dark:bg-gray-900/90", "backdrop-blur-md", "shadow-sm", "border-b", "border-gray-200/70", "dark:border-gray-800/70");
+            }
+
+            var sections = document.querySelectorAll("section[id]");
+            var currentSectionId = "home";
+            sections.forEach(function (section) {
+              var top = section.offsetTop - 100;
+              if (window.scrollY >= top && window.scrollY < top + section.offsetHeight) {
+                currentSectionId = section.getAttribute("id") || "home";
+              }
+            });
+
+            document.querySelectorAll("nav a").forEach(function (link) {
+              var href = link.getAttribute("href");
+              if (!href || !href.startsWith("#")) return;
+              link.classList.toggle("active", href.substring(1) === currentSectionId);
+            });
+          };
+          window.addEventListener("scroll", onScroll);
+          onScroll();
+        }
+      });
+
+      function toggleTheme() {
+        var isDarkMode = document.documentElement.classList.toggle("dark");
+        localStorage.setItem("theme", isDarkMode ? "dark" : "light");
+        toggleThemeIcons(isDarkMode);
+      }
+
+      function toggleThemeIcons(isDarkMode) {
+        ["moon-icon", "moon-icon-mobile"].forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el) el.classList.toggle("hidden", isDarkMode);
+        });
+        ["sun-icon", "sun-icon-mobile"].forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el) el.classList.toggle("hidden", !isDarkMode);
+        });
+      }
+    </script>
+  </body>
+</html>

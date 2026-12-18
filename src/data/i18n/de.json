@@ -1,0 +1,638 @@
+{
+  "meta": {
+    "code": "de",
+    "dir": "ltr",
+    "ogLocale": "de_DE",
+    "label": "Deutsch",
+    "title": "QuranApp – Kostenlose & Werbefreie Koran-App",
+    "description": "Kostenlose Open-Source-Koran-App von AlfaazPlus ohne Werbung. {translations} Übersetzungen, {recitations} Rezitationen, Tafsir & offline.",
+    "keywords": "koran app, koran ohne werbung, open source koran, AlfaazPlus, tafsir, android koran, offline",
+    "ogImageAlt": "QuranApp — kostenlose, werbefreie Open-Source-Koran-App für Android",
+    "canonicalPath": "/de/"
+  },
+  "ui": {
+    "toggleTheme": "Dunkelmodus umschalten",
+    "toggleMenu": "Menü öffnen",
+    "ratingBadge": "★ {ratingValue}/{bestRating} · {ratingCount} Google-Play-Bewertungen",
+    "openInGithub": "GitHub",
+    "faqHeading": "Häufig gestellte Fragen",
+    "learnMore": "Spezifische Anleitungen",
+    "allDownloadOptions": "Alle Download-Optionen",
+    "viewScreenshots": "Screenshots ansehen",
+    "downloadCta": "QuranApp herunterladen",
+    "downloadApkCta": "APK / Play Store",
+    "yes": "Ja",
+    "no": "Nein",
+    "manual": "Manuell",
+    "yesFdroid": "Ja (via F-Droid)",
+    "skipToContent": "Zum Hauptinhalt springen"
+  },
+  "nav": {
+    "home": "Start",
+    "features": "Funktionen",
+    "screenshots": "Screenshots",
+    "support": "Hilfe",
+    "privacy": "Datenschutz",
+    "about": "Über uns",
+    "download": "Download",
+    "faq": "FAQ",
+    "donate": "Spenden",
+    "tagline": "Lesen & entdecken"
+  },
+  "hero": {
+    "h1Start": "QuranApp – Den ",
+    "h1Quran": "Koran",
+    "h1End": " privat lesen, hören und verstehen.",
+    "subtitle": "Eine kostenlose Open-Source-App von AlfaazPlus ohne Werbung oder Tracking – mit {translations} Übersetzungen in {translationLanguages} Sprachen und {recitations} Rezitationen.",
+    "play": "Google Play",
+    "izzy": "IzzyOnDroid",
+    "apk": "Direkte APK",
+    "explore": "Funktionen entdecken",
+    "previewAlt": "QuranApp Startbildschirm mit Surenliste und Vers des Tages"
+  },
+  "features": {
+    "title": "Funktionen",
+    "subtitle": "Lesen, hören und studieren Sie mit den Werkzeugen von QuranApp.",
+    "items": [
+      {
+        "title": "Übersetzungen",
+        "desc": "{translations} Übersetzungen in {translationLanguages} Sprachen. Mehrere parallel lesen und Fußnoten öffnen."
+      },
+      {
+        "title": "Rezitationen",
+        "desc": "{recitations} Rezitatoren mit Vers-Hervorhebung, Wiederholung und Offline-Wiedergabe."
+      },
+      {
+        "title": "Tafsir",
+        "desc": "Mehrere Tafsirs für vertieftes Studium, offline verfügbar."
+      },
+      {
+        "title": "Wort für Wort",
+        "desc": "Wort-für-Wort-Übersetzung, Transliteration und Aussprache."
+      },
+      {
+        "title": "Lese-Layout",
+        "desc": "Arabische Schriftart, Textgröße, Hell-/Dunkelmodus und Vollbild."
+      },
+      {
+        "title": "Suche & Lesezeichen",
+        "desc": "Verse schnell finden, Notizen speichern und Sammlungen anlegen."
+      }
+    ]
+  },
+  "screenshots": {
+    "title": "Screenshots",
+    "subtitle": "Klare, intuitive Oberfläche für das beste Koran-Leseerlebnis.",
+    "alts": [
+      "QuranApp Startbildschirm mit Surenliste und Vers des Tages",
+      "QuranApp Leseansicht mit arabischem Text und Übersetzung",
+      "QuranApp Versansicht mit Wort-für-Wort-Bedeutung und Tafsir",
+      "QuranApp Dunkelmodus für angenehmes Lesen bei Nacht",
+      "Einfaches Stöbern in QuranApp nach Sure, Juz, Hizb und Favoriten",
+      "Lebensführung in QuranApp mit Duas, Lösungen, Etikette und Audioplayer",
+      "Schnelle globale Suche in QuranApp mit hervorgehobenen Treffern in Übersetzungen",
+      "Spotlight-Modus in QuranApp für ablenkungsfreies Lesen einzelner Verse",
+      "Design-Einstellungen in QuranApp mit dynamischen und benutzerdefinierten Farben"
+    ],
+    "captions": [
+      "Startbildschirm mit Suren, Juz und Vers des Tages",
+      "Leseansicht mit arabischer Schrift und Übersetzung",
+      "Wort-für-Wort-Bedeutung und Tafsir",
+      "Dunkelmodus für die Nacht",
+      "Einfaches Stöbern nach Sure, Juz, Hizb und Favoriten",
+      "Duas, Lebenshilfe und integrierter Audioplayer",
+      "Schnelle globale Suche mit Hervorhebungen",
+      "Spotlight-Modus für fokussiertes Lesen",
+      "Eigene Designs und dynamische Systemfarben"
+    ]
+  },
+  "support": {
+    "title": "Hilfe & Support",
+    "subtitle": "Antworten auf häufige Fragen und Kontaktmöglichkeiten.",
+    "faqTitle": "Häufig gestellte Fragen",
+    "faqs": [
+      {
+        "q": "Ist QuranApp komplett kostenlos?",
+        "a": "Ja, 100 % kostenlos und Open Source ohne In-App-Käufe.",
+        "linkPrefix": "Wenn Ihnen die App hilft, können Sie uns ",
+        "linkText": "mit einer Spende unterstützen",
+        "linkKey": "donate"
+      },
+      {
+        "q": "Zeigt QuranApp Werbung oder sammelt Daten?",
+        "a": "Nein. Keine Werbung, kein Tracking, keine Analysen."
+      },
+      {
+        "q": "Funktioniert QuranApp offline?",
+        "a": "Ja, nach dem Download vollständig offline nutzbar."
+      },
+      {
+        "q": "Brauche ich ein Benutzerkonto?",
+        "a": "Nein. Alles bleibt lokal auf Ihrem Gerät."
+      },
+      {
+        "q": "Gibt es die App für iOS?",
+        "a": "Noch nicht. Eine iOS-Version ist geplant. Gerne können Sie die Entwicklung ",
+        "linkText": "unterstützen",
+        "linkKey": "donate"
+      },
+      {
+        "q": "Wie kann ich beitragen?",
+        "a": "Über unser ",
+        "linkText": "GitHub-Repository",
+        "linkKey": "github"
+      }
+    ],
+    "guideTitle": "Einstellungsanleitung",
+    "guideSubtitle": "QuranApp Schritt für Schritt anpassen.",
+    "guides": [
+      {
+        "title": "App-Sprache",
+        "steps": [
+          "Tippe oben rechts auf das Menüsymbol.",
+          "Tippe auf Einstellungen.",
+          "Tippe unter App-Einstellungen auf App-Sprache.",
+          "Wähle die gewünschte Sprache aus. Die Änderung gilt sofort.",
+          "Falls Ziffernstile angezeigt werden, wähle den gewünschten Stil aus."
+        ]
+      },
+      {
+        "title": "Design (Theme)",
+        "steps": [
+          "Tippe oben rechts auf das Menüsymbol.",
+          "Tippe auf Einstellungen.",
+          "Tippe unter App-Einstellungen auf Design (Theme).",
+          "Tippe auf Design-Modus und wähle Systemstandard, Hell oder Dunkel.",
+          "Wähle eine Designfarbe oder aktiviere Dynamische Farbe passend zu deinem System."
+        ]
+      },
+      {
+        "title": "Vers des Tages",
+        "steps": [
+          "Tippe oben rechts auf das Menüsymbol.",
+          "Tippe auf Einstellungen.",
+          "Tippe unter App-Einstellungen auf Vers des Tages.",
+          "Wähle Ein oder Aus.",
+          "Beim Aktivieren wirst du möglicherweise nach der Benachrichtigungsberechtigung gefragt."
+        ]
+      },
+      {
+        "title": "Übersetzungen",
+        "steps": [
+          "Tippe oben rechts auf das Menüsymbol.",
+          "Tippe auf Einstellungen.",
+          "Tippe unter Lese-Einstellungen auf Übersetzungen.",
+          "Wähle die Übersetzungen aus, die du lesen möchtest.",
+          "Tippe auf Herunterladen für weitere. Heruntergeladene Übersetzungen funktionieren offline."
+        ]
+      },
+      {
+        "title": "Tafsir",
+        "steps": [
+          "Tippe oben rechts auf das Menüsymbol.",
+          "Tippe auf Einstellungen.",
+          "Tippe unter Lese-Einstellungen auf Tafsir.",
+          "Wähle einen Tafsir aus. Lade ihn zuerst herunter, falls er noch nicht gespeichert ist."
+        ]
+      },
+      {
+        "title": "Schriftarten",
+        "steps": [
+          "Tippe oben rechts auf das Menüsymbol.",
+          "Tippe auf Einstellungen.",
+          "Tippe unter Lese-Einstellungen auf Schriften (Scripts).",
+          "Wähle eine Schrift aus. Manche Schriften laden zuerst ihre Schriftart herunter."
+        ]
+      },
+      {
+        "title": "Wort für Wort",
+        "steps": [
+          "Tippe oben rechts auf das Menüsymbol.",
+          "Tippe auf Einstellungen.",
+          "Tippe unter Lese-Einstellungen auf Wort für Wort.",
+          "Wähle eine Sprache und schalte Übersetzung, Transliteration oder Wort-Audio ein oder aus."
+        ]
+      },
+      {
+        "title": "Rezitationen",
+        "steps": [
+          "Tippe oben rechts auf das Menüsymbol.",
+          "Tippe auf Einstellungen.",
+          "Tippe unter Weitere Einstellungen auf Rezitationen herunterladen.",
+          "Wähle einen Rezitator und lade das Audio für die Offline-Wiedergabe herunter."
+        ]
+      }
+    ],
+    "helpTitle": "Weitere Hilfe benötigt?",
+    "helpSubtitle": "Erreichen Sie uns über:",
+    "reportTitle": "Problem melden",
+    "reportDesc": "Fehler gefunden? Melden Sie ihn uns.",
+    "reportBtn": "Fehler melden",
+    "githubTitle": "GitHub-Repository",
+    "githubDesc": "Quellcode ansehen oder mitwirken.",
+    "githubBtn": "GitHub besuchen"
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung",
+    "updated": "Zuletzt aktualisiert: 13. Februar 2023",
+    "permissionsTitle": "Berechtigungen",
+    "permissionsDesc": "Keine Abfrage von GPS, Kamera, Kontakten oder Speicher.",
+    "safetyTitle": "Datensicherheit",
+    "safetyDesc": "Wir erheben, speichern oder teilen keine personenbezogenen Daten.",
+    "notCollectTitle": "Was wir nicht sammeln",
+    "notCollectItems": [
+      "Kein Nutzungstracking",
+      "Keine Standortdaten",
+      "Kein Zugriff auf Kontakte",
+      "Kein unerlaubter Speicherzugriff",
+      "Keine Cookies",
+      "Keine Weitergabe an Dritte"
+    ],
+    "thirdPartyTitle": "Drittanbieter",
+    "thirdPartyDesc": "Keinerlei Analyse-, Tracking- oder Werbe-Frameworks.",
+    "contactTitle": "Kontakt",
+    "contactPrefix": "Schreiben Sie an ",
+    "contactOr": " oder erstellen Sie ein Issue auf ",
+    "contactSuffix": "."
+  },
+  "about": {
+    "title": "Über uns",
+    "subtitle": "Mehr über unsere Mission und QuranApp.",
+    "quranTitle": "Über den Koran",
+    "quranP1": "Der Edle Koran ist die heilige Schrift des Islam.",
+    "quranP2": "Er umfasst {surahs} Suren.",
+    "appTitle": "Über QuranApp",
+    "appP1": "Werbefreie, datenschutzfreundliche App für das tägliche Lesen.",
+    "appP2Prefix": "Lizenziert unter ",
+    "appP2Link": "{license}",
+    "creditsTitle": "Danksagung",
+    "creditsP1": "Rund {devMonths} Monate Entwicklungszeit bis zum Start.",
+    "creditsP2Prefix": "Datenquellen: ",
+    "creditsP2Suffix": " und weitere verifizierte Projekte.",
+    "creditsP3Prefix": "Open Source seit 26. Januar 2023. Mitwirkende auf ",
+    "creditsP3Link": "dieser Seite",
+    "contribTitle": "Mitwirken",
+    "contribP1Prefix": "Lesen Sie die ",
+    "contribP1Link": "Beitragsrichtlinien",
+    "contribP1Suffix": " auf GitHub.",
+    "contribP2Prefix": "Fehler auf der ",
+    "contribP2Link": "Issues-Seite",
+    "contribP3Prefix": "Übersetzungsfehler via ",
+    "contribP3Link": "Verse Report",
+    "contribP3Suffix": " melden."
+  },
+  "footer": {
+    "tagline": "Datenschutzfreundliche Koran-App",
+    "downloadApk": "Download & APK",
+    "features": "Funktionen",
+    "screenshots": "Screenshots",
+    "faq": "FAQ",
+    "adFree": "Werbefrei",
+    "openSource": "Open Source",
+    "offline": "Offline",
+    "languagesLabel": "Sprachen:",
+    "copyright": "QuranApp von AlfaazPlus. Alle Rechte vorbehalten.",
+    "privacy": "Datenschutz",
+    "support": "Hilfe",
+    "wordByWord": "Wort für Wort",
+    "memorization": "Auswendiglernen"
+  },
+  "pages": {
+    "download": {
+      "title": "QuranApp herunterladen – Android APK, Google Play & IzzyOnDroid",
+      "description": "QuranApp für Android über Google Play, IzzyOnDroid (F-Droid) oder GitHub APK laden. Kostenlos, Open Source ({license}), werbefrei.",
+      "breadcrumb": "Download",
+      "h1": "QuranApp für Android herunterladen (APK, Play Store & F-Droid)",
+      "intro": "100 % kostenlos, Open Source ({license}) und werbefrei. Wählen Sie Ihre Quelle.",
+      "playDesc": "Empfohlen für automatische Updates auf Android.",
+      "playBtn": "Aus Play Store installieren",
+      "izzyDesc": "Verifiziertes Open-Source-Build für F-Droid.",
+      "izzyBtn": "Auf IzzyOnDroid",
+      "apkDesc": "Signierte APK direkt von GitHub Releases.",
+      "apkBtn": "Aktuelle APK laden",
+      "tableTitle": "Welche Option passt?",
+      "colSource": "Quelle",
+      "colUpdates": "Auto-Updates",
+      "colNoGms": "Ohne Google Play",
+      "colBestFor": "Ideal für",
+      "bestPlay": "Die meisten Nutzer",
+      "bestIzzy": "F-Droid-Nutzer",
+      "bestApk": "Direktes Sideloading ohne App-Store",
+      "backupTitle": "Neues Smartphone? (Lokales Backup)",
+      "backupDesc": "Exportieren Sie Lesezeichen und Notizen als Datei und importieren Sie sie auf dem neuen Gerät.",
+      "iosTitle": "iOS-Verfügbarkeit",
+      "iosDesc": "Derzeit nur Android. Eine iOS-Version ist geplant.",
+      "iosDonate": "iOS-Entwicklung unterstützen",
+      "sunnahNote": "Auf der Suche nach Hadithen? Sieh dir ",
+      "keywords": "QuranApp herunterladen, Koran APK Android, Google Play Koran, IzzyOnDroid, F-Droid Koran"
+    },
+    "features": {
+      "title": "QuranApp Funktionen – {translations} Übersetzungen, Tafsir & Offline",
+      "description": "{translations} Übersetzungen in {translationLanguages} Sprachen, {recitations} Rezitationen, Tafsir, Dunkelmodus und werbefrei.",
+      "breadcrumb": "Funktionen",
+      "h1": "QuranApp Funktionen – Offline, werbefrei & Open Source",
+      "intro": "Alles zum privaten Lesen, Hören und Studieren des Korans.",
+      "cards": [
+        {
+          "href": "/ad-free-quran-app/",
+          "title": "Werbefrei & Privat →",
+          "desc": "Keine Werbung, kein Tracking, Vergleich."
+        },
+        {
+          "href": "/open-source-quran-app/",
+          "title": "Open Source ({license}) →",
+          "desc": "GitHub-Code, F-Droid & Datenquellen."
+        },
+        {
+          "href": "/offline-quran-app/",
+          "title": "Offline-Anleitung →",
+          "desc": "Übersetzungen, Tafsir & Audio laden."
+        },
+        {
+          "href": "/word-by-word-quran/",
+          "title": "Wort für Wort & Tafsir →",
+          "desc": "Arabische Wortbedeutungen, Transliteration und Audio."
+        },
+        {
+          "href": "/quran-memorization/",
+          "title": "Auswendiglernen →",
+          "desc": "Wiederholungsschleifen, Vers-Markierung und Fokusmodus."
+        },
+        {
+          "href": "/download/",
+          "title": "Download & APK →",
+          "desc": "Google Play, IzzyOnDroid (F-Droid) & direkte APK."
+        }
+      ],
+      "keywords": "QuranApp Funktionen, Koran Übersetzungen, Tafsir, Offline-Koran, Dunkelmodus"
+    },
+    "screenshots": {
+      "title": "QuranApp Screenshots – Android-Design & Dunkelmodus",
+      "description": "Vorschau von QuranApp: Startseite, Leseansicht, Wort-für-Wort, Tafsir und Dunkelmodus.",
+      "breadcrumb": "Screenshots",
+      "h1": "QuranApp Screenshots & Vorschau",
+      "intro": "Einblick in die klare Android-Oberfläche von QuranApp.",
+      "keywords": "QuranApp Screenshots, Koran App Oberfläche, Leseansicht, Dunkelmodus",
+      "highlights": [
+        {
+          "title": "Klares Mushaf-Lesen",
+          "desc": "Lies bequem in Uthmani- oder IndoPak-Schrift mit anpassbarer Schriftgröße und Vollbild."
+        },
+        {
+          "title": "Studium & Schnellsuche",
+          "desc": "Wort-für-Wort-Bedeutungen, Tafsir, Fußnoten und hervorgehobene Suchtreffer an einem Ort."
+        },
+        {
+          "title": "Designs nach Geschmack",
+          "desc": "Wechsle zwischen Hell-, Dunkelmodus, dynamischen Farben und eigenen Paletten ohne Werbung."
+        }
+      ]
+    },
+    "faq": {
+      "title": "QuranApp FAQ – Offline, Datenschutz, APK & iOS",
+      "description": "Antworten zu Offline-Modus, Datenschutz, APK und iOS.",
+      "breadcrumb": "FAQ",
+      "h1": "Häufig gestellte Fragen zu QuranApp",
+      "intro": "Alles Wichtige rund um Nutzung und Downloads.",
+      "keywords": "QuranApp FAQ, Offline-Koran, Datenschutz ohne Werbung, iOS-Status, APK-Download",
+      "linksTitle": "Weitere Anleitungen entdecken",
+      "linksDesc": "Du suchst detaillierte Infos? Springe direkt zum passenden Thema."
+    },
+    "adFree": {
+      "title": "Werbefreie Koran-App für Android | QuranApp",
+      "description": "Koran-App ohne Werbung und Tracking mit {translations} Übersetzungen und Offline-Audio.",
+      "keywords": "koran app ohne werbung, werbefreie koran app android",
+      "breadcrumb": "Werbefrei",
+      "h1": "Koran-App ohne Werbung, Tracking und Abos",
+      "intro": "QuranApp ist 100 % werbefrei, Open Source und konzentriert sich ganz auf den Koran.",
+      "highlights": [
+        {
+          "title": "Keine Werbung, keine Paywalls",
+          "desc": "{translations} Übersetzungen und {recitations} Rezitationen komplett gratis."
+        },
+        {
+          "title": "Kein Tracking, kein Konto",
+          "desc": "Alle Daten bleiben auf Ihrem Gerät."
+        }
+      ],
+      "tableTitle": "QuranApp vs. werbefinanzierte Apps",
+      "colFeature": "Merkmal",
+      "colApp": "QuranApp",
+      "colOther": "Übliche Gratis-Apps",
+      "rows": [
+        [
+          "Werbung",
+          "Keine (100 % werbefrei)",
+          "Häufige Werbung"
+        ],
+        [
+          "Tracker",
+          "Null Tracker",
+          "Werbenetzwerke"
+        ],
+        [
+          "Konto",
+          "Nicht nötig",
+          "Oft Pflicht"
+        ],
+        [
+          "Quellcode",
+          "Open Source ({license})",
+          "Proprietär"
+        ],
+        [
+          "Offline",
+          "Vollständig",
+          "Oft kostenpflichtig"
+        ]
+      ],
+      "permTitle": "Minimale Berechtigungen",
+      "permDesc": "Kein GPS, Kamera, Mikrofon oder Kontakte.",
+      "faqs": [
+        {
+          "q": "Warum ist QuranApp werbefrei?",
+          "a": "Open-Source-Projekt ({license}), getragen durch freiwillige Spenden."
+        },
+        {
+          "q": "Gibt es Analytics?",
+          "a": "Nein."
+        },
+        {
+          "q": "Wie kann ich helfen?",
+          "a": "Durch Code, Übersetzungen oder Spenden."
+        }
+      ]
+    },
+    "openSource": {
+      "title": "Open-Source-Koran-App ({license} & GitHub) | QuranApp",
+      "description": "QuranApp ist Open Source ({license}). Code auf GitHub und via IzzyOnDroid.",
+      "keywords": "open source koran app, koran github, koran fdroid",
+      "breadcrumb": "Open Source",
+      "h1": "Open-Source-Koran-App für Android ({license})",
+      "intro": "Seit 26. Januar 2023 Open Source auf GitHub.",
+      "highlights": [
+        {
+          "title": "Transparent & prüfbar",
+          "desc": "Lizenz {license} ohne versteckte SDKs."
+        },
+        {
+          "title": "F-Droid & GitHub APK",
+          "desc": "Ohne Google Play installierbar."
+        }
+      ],
+      "sourcesTitle": "Datenquellen",
+      "sourcesDesc": "QuranEnc, Tanzil, quran.com und qurandb.com.",
+      "contribTitle": "Mitwirken",
+      "contribItems": [
+        "Pull Requests auf GitHub.",
+        "UI-Übersetzungen.",
+        "Verse Report für Textkorrekturen."
+      ],
+      "githubBtn": "Auf GitHub ansehen",
+      "izzyBtn": "Auf IzzyOnDroid",
+      "faqs": [
+        {
+          "q": "Welche Lizenz?",
+          "a": "{license}."
+        },
+        {
+          "q": "Ohne Google Play?",
+          "a": "Ja, via IzzyOnDroid oder APK."
+        },
+        {
+          "q": "Fehler melden?",
+          "a": "Über Verse Report auf GitHub."
+        }
+      ]
+    },
+    "offline": {
+      "title": "Offline-Koran-App Android – Audio & Tafsir | QuranApp",
+      "description": "Koran komplett offline mit {translations} Übersetzungen und {recitations} Rezitationen.",
+      "keywords": "koran offline android, koran ohne internet lesen",
+      "breadcrumb": "Offline-Koran",
+      "h1": "Offline-Koran- und Audio-App für Android",
+      "intro": "Einmal herunterladen, überall ohne Internet nutzen.",
+      "highlights": [
+        {
+          "title": "Übersetzungen & Tafsir",
+          "desc": "{translations} Optionen in {translationLanguages} Sprachen."
+        },
+        {
+          "title": "Offline-Audio",
+          "desc": "{recitations} Rezitatoren mit Wiederholung."
+        },
+        {
+          "title": "Lokale Backups",
+          "desc": "Jederzeit als Datei exportierbar."
+        }
+      ],
+      "stepsTitle": "Offline-Einrichtung",
+      "steps": [
+        "Einstellungen > Lese-Einstellungen > Übersetzungen.",
+        "Einstellungen > Tafsir.",
+        "Einstellungen > Schriften.",
+        "Einstellungen > Rezitationen herunterladen."
+      ],
+      "faqs": [
+        {
+          "q": "Arabischer Text sofort offline?",
+          "a": "Ja."
+        },
+        {
+          "q": "Einzelne Suren ladbar?",
+          "a": "Ja."
+        },
+        {
+          "q": "Lesezeichen offline?",
+          "a": "Ja, lokal gespeichert."
+        }
+      ]
+    },
+    "wordByWord": {
+      "title": "Wort-für-Wort Koran & Tafsir App | QuranApp",
+      "description": "Verstehe den Koran Wort für Wort auf Android mit Übersetzung, Transliteration, Audio und Offline-Tafsir. Kostenlos & werbefrei.",
+      "keywords": "wort für wort koran app, koran tafsir android, koran transliteration, arabisch lernen koran",
+      "breadcrumb": "Wort für Wort",
+      "h1": "Wort-für-Wort-Koranübersetzung, Audio & Tafsir",
+      "intro": "Erschließe jeden Vers Wort für Wort mit Übersetzung, Transliteration, Aussprache-Audio und mehreren Offline-Tafsirs.",
+      "highlights": [
+        {
+          "title": "Wort-Audio per Tipp",
+          "desc": "Tippe auf ein arabisches Wort, um die Aussprache klar zu hören."
+        },
+        {
+          "title": "Flexibel anpassbar",
+          "desc": "Schalte Übersetzung und Transliteration unabhängig voneinander ein oder aus."
+        },
+        {
+          "title": "Übersetzungen & Tafsir",
+          "desc": "Nutze {translations} Übersetzungen in {translationLanguages} Sprachen samt Fußnoten."
+        }
+      ],
+      "stepsTitle": "So aktivierst du Wort für Wort",
+      "steps": [
+        "Öffne oben rechts das Menü und tippe auf Einstellungen.",
+        "Wähle unter Lese-Einstellungen Wort für Wort.",
+        "Bestimme die gewünschte Sprache.",
+        "Aktiviere Übersetzung, Transliteration oder Wort-Audio nach Bedarf."
+      ],
+      "faqs": [
+        {
+          "q": "Funktioniert Wort für Wort offline?",
+          "a": "Ja, nach dem Download stehen Wortbedeutungen und Tafsirs offline bereit."
+        },
+        {
+          "q": "Kann ich einzelne Wörter anhören?",
+          "a": "Ja, aktiviere Wort-Audio und tippe beim Lesen auf ein Wort."
+        },
+        {
+          "q": "Werden Uthmani- und IndoPak-Schrift unterstützt?",
+          "a": "Ja, wechsle die Schrift jederzeit unter Lese-Einstellungen."
+        }
+      ]
+    },
+    "memorization": {
+      "title": "Koran Auswendiglernen (Hifz) App | QuranApp",
+      "description": "Lerne den Koran ablenkungsfrei mit Wiederholung, Vers-Markierung, Spotlight-Modus und Offline-Rezitationen. Kostenlos & werbefrei.",
+      "keywords": "koran auswendiglernen app, hifz android, koran wiederholen audio, koran lernen offline",
+      "breadcrumb": "Auswendiglernen",
+      "h1": "Ablenkungsfreies Koran-Auswendiglernen (Hifz)",
+      "intro": "Bleib beim Lernen und Wiederholen konzentriert – mit Wiederholungsschleifen, synchronisierter Vers-Markierung, Spotlight-Modus und {recitations} Offline-Rezitatoren.",
+      "highlights": [
+        {
+          "title": "Wiederholung & Markierung",
+          "desc": "Höre Verse in Schleife mit {recitations} Rezitatoren und Live-Markierung."
+        },
+        {
+          "title": "Spotlight-Modus",
+          "desc": "Blende alles außer einem einzelnen Vers für volle Konzentration aus."
+        },
+        {
+          "title": "Lesezeichen & Sammlungen",
+          "desc": "Organisiere Lernlisten samt Notizen mit lokalem Datei-Backup."
+        }
+      ],
+      "stepsTitle": "Empfohlener Hifz-Ablauf",
+      "steps": [
+        "Lade deinen bevorzugten Rezitator unter Einstellungen → Rezitationen herunterladen.",
+        "Wähle deine Schriftart und eine angenehme Textgröße zum leichteren Einprägen.",
+        "Nutze Audio-Wiederholung und Vers-für-Vers-Markierung.",
+        "Speichere schwierige Verse mit Notizen in einer eigenen Sammlung."
+      ],
+      "faqs": [
+        {
+          "q": "Funktionieren Rezitationen offline?",
+          "a": "Ja, lade gewünschte Suren einmalig herunter und höre sie ohne Internet."
+        },
+        {
+          "q": "Gibt es Werbung beim Lernen?",
+          "a": "Niemals. QuranApp ist komplett werbefrei."
+        },
+        {
+          "q": "Brauche ich ein Konto für Lesezeichen?",
+          "a": "Nein, alles bleibt lokal auf deinem Gerät inkl. Export und Auto-Backup."
+        }
+      ]
+    }
+  }
+}

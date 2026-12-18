@@ -1,0 +1,496 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { formatFaqAnswer, localePath, resolveStatLink, siteStats, type LocaleData } from "../data/i18n";
+
+interface Props {
+  t: LocaleData;
+}
+
+const { t } = Astro.props;
+const baseUrl = siteStats.baseUrl;
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": siteStats.links.alfaazplus,
+      name: "AlfaazPlus",
+      url: siteStats.links.alfaazplus,
+      sameAs: [
+        siteStats.links.githubOrg,
+        `${baseUrl}/`,
+        siteStats.links.sunnahapp,
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${baseUrl}${t.meta.canonicalPath}`,
+      url: `${baseUrl}${t.meta.canonicalPath}`,
+      name: "QuranApp",
+      description: t.meta.description,
+      inLanguage: t.meta.code,
+      publisher: { "@id": siteStats.links.alfaazplus },
+    },
+    {
+      "@type": "SoftwareApplication",
+      name: "QuranApp",
+      operatingSystem: "Android",
+      applicationCategory: "EducationApplication",
+      inLanguage: t.meta.code,
+      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+      description: t.meta.description,
+      screenshot: [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `${baseUrl}/images/screenshots/ss${n}.webp`),
+      downloadUrl: siteStats.links.playStore,
+      installUrl: siteStats.links.playStore,
+      sameAs: [siteStats.links.github, siteStats.links.izzyOnDroid],
+      author: { "@id": siteStats.links.alfaazplus },
+      isAccessibleForFree: true,
+      aggregateRating: {
+        "@type": "AggregateRating",
+        ratingValue: siteStats.ratingValue,
+        bestRating: siteStats.bestRating,
+        ratingCount: siteStats.ratingCount,
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: t.support.faqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.q,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: formatFaqAnswer(faq),
+        },
+      })),
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title={t.meta.title}
+  description={t.meta.description}
+  keywords={t.meta.keywords}
+  canonicalPath={t.meta.canonicalPath}
+  lang={t.meta.code}
+  dir={t.meta.dir as "ltr" | "rtl"}
+  ogLocale={t.meta.ogLocale}
+  isHome={true}
+  preloadHeroImage={true}
+  jsonLd={jsonLd}
+  t={t}
+>
+  <!-- Hero Section -->
+  <section id="home" class="relative overflow-hidden hero-surface pt-32 pb-20 md:pt-44 md:pb-32">
+    <div class="pointer-events-none absolute inset-0 hero-dots" aria-hidden="true"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+        <div class="flex-1 animate-fade-in-up text-center lg:text-start">
+          <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-tight text-gray-900 dark:text-white mb-6">
+            {t.hero.h1Start}
+            <span class="text-quran dark:text-quran-300 font-amiri">{t.hero.h1Quran}</span>
+            {t.hero.h1End}
+          </h1>
+
+          <p class="text-lg sm:text-xl text-gray-600 dark:text-gray-300 leading-relaxed mb-9 max-w-2xl mx-auto lg:mx-0">
+            {t.hero.subtitle}
+          </p>
+
+          <div class="flex flex-wrap justify-center lg:justify-start gap-3 mb-9">
+            <a target="_blank" rel="noopener"
+              href={siteStats.links.playStore}
+              class="btn-primary">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.303 2.303-8.635-8.635z" />
+              </svg>
+              <span>{t.hero.play}</span>
+            </a>
+            <a target="_blank" rel="noopener"
+              href={siteStats.links.izzyOnDroid}
+              class="btn-secondary">
+              <span>{t.hero.izzy}</span>
+            </a>
+            <a target="_blank" rel="noopener"
+              href={siteStats.links.githubReleases}
+              class="btn-secondary">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>{t.hero.apk}</span>
+            </a>
+          </div>
+
+          <button id="explore-features"
+            type="button"
+            class="inline-flex items-center gap-2 text-sm font-semibold text-quran-700 dark:text-quran-200 hover:text-quran dark:hover:text-white transition-colors">
+            <span>{t.hero.explore}</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <div class="flex-1 flex justify-center lg:justify-end animate-scale-in">
+          <div class="relative w-64 sm:w-72 md:w-80">
+            <div class="relative bg-gray-900/95 dark:bg-gray-800 rounded-[2rem] p-2.5 shadow-2xl ring-1 ring-gray-900/10 dark:ring-white/15">
+              <img
+                src="/images/screenshots/ss1.webp"
+                alt={t.hero.previewAlt}
+                width="720"
+                height="1280"
+                fetchpriority="high"
+                decoding="async"
+                class="rounded-[1.5rem] w-full h-auto"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-20 md:py-24 bg-gray-50/80 dark:bg-gray-900/60 border-y border-gray-200/70 dark:border-gray-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14 md:mb-16">
+        <h2 class="section-title mx-auto">{t.features.title}</h2>
+        <p class="mt-4 text-lg sm:text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+          {t.features.subtitle}
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+        {
+          t.features.items.map((item, idx) => (
+            <div class="feature-card" style={`animation-delay: ${idx * 0.08}s`}>
+              <div class="icon-badge">
+                {idx === 0 && (
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m5 8 6 6"></path>
+                    <path d="m4 14 6-6 2-3"></path>
+                    <path d="M2 5h12"></path>
+                    <path d="M7 2h1"></path>
+                    <path d="m22 22-5-10-5 10"></path>
+                    <path d="M14 18h6"></path>
+                  </svg>
+                )}
+                {idx === 1 && (
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"></path>
+                  </svg>
+                )}
+                {idx === 2 && (
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                  </svg>
+                )}
+                {idx === 3 && (
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="4 7 4 4 20 4 20 7"></polyline>
+                    <line x1="9" y1="20" x2="15" y2="20"></line>
+                    <line x1="12" y1="4" x2="12" y2="20"></line>
+                  </svg>
+                )}
+                {idx === 4 && (
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="21" y1="4" x2="14" y2="4"></line>
+                    <line x1="10" y1="4" x2="3" y2="4"></line>
+                    <line x1="21" y1="12" x2="12" y2="12"></line>
+                    <line x1="8" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="20" x2="16" y2="20"></line>
+                    <line x1="12" y1="20" x2="3" y2="20"></line>
+                    <line x1="14" y1="2" x2="14" y2="6"></line>
+                    <line x1="8" y1="10" x2="8" y2="14"></line>
+                    <line x1="16" y1="18" x2="16" y2="22"></line>
+                  </svg>
+                )}
+                {idx >= 5 && (
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"></path>
+                  </svg>
+                )}
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">{item.title}</h3>
+              <p class="text-gray-600 dark:text-gray-300 leading-relaxed">{item.desc}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots Section -->
+  <section id="screenshots" class="py-20 md:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14 md:mb-16">
+        <h2 class="section-title mx-auto">{t.screenshots.title}</h2>
+        <p class="mt-4 text-lg sm:text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+          {t.screenshots.subtitle}
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+        {
+          [1, 2, 3, 4].map((num, idx) => (
+            <div class="relative group overflow-hidden rounded-2xl bg-gray-100 dark:bg-gray-800 p-1.5 shadow-lg ring-1 ring-gray-900/5 dark:ring-white/10 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+              <img
+                src={`/images/screenshots/ss${num}.webp`}
+                alt={t.screenshots.alts[idx]}
+                width="720"
+                height="1280"
+                loading="lazy"
+                decoding="async"
+                class="w-full h-auto rounded-xl"
+              />
+            </div>
+          ))
+        }
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href={localePath(t.meta.code, "/screenshots/")} class="btn-secondary">
+          <span>{t.ui.viewScreenshots}</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0 rtl:rotate-180" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Support Section -->
+  <section id="support" class="py-20 md:py-24 bg-gray-50/80 dark:bg-gray-900/60 border-y border-gray-200/70 dark:border-gray-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="section-title mx-auto">{t.support.title}</h2>
+        <p class="mt-4 text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
+          {t.support.subtitle}
+        </p>
+      </div>
+
+      <div class="max-w-3xl mx-auto mb-16">
+        <h3 class="text-2xl font-bold mb-6">{t.support.faqTitle}</h3>
+        <div class="space-y-3 faq-container">
+          {
+            t.support.faqs.map((faq, idx) => {
+              const linkUrl = resolveStatLink(faq.linkKey);
+              return (
+              <div class="bg-white dark:bg-gray-800/85 border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden shadow-xs transition-colors hover:border-quran/40 dark:hover:border-quran-300/40">
+                <button
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls={`faq-answer-${idx}`}
+                  class="faq-question flex justify-between items-center w-full px-6 py-4 text-start font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-quran"
+                >
+                  <span>{faq.q}</span>
+                  <svg class="chevron-down h-5 w-5 text-quran shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                  <svg class="chevron-up h-5 w-5 text-quran hidden shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="18 15 12 9 6 15"></polyline>
+                  </svg>
+                </button>
+                <div id={`faq-answer-${idx}`} class="faq-answer px-6 pb-4 hidden">
+                  <p class="text-gray-600 dark:text-gray-300">
+                    {faq.a}
+                    {!faq.linkPrefix && faq.linkText && linkUrl && (
+                      <a href={linkUrl} target="_blank" rel="noopener" class="text-quran hover:underline">{faq.linkText}</a>
+                    )}
+                  </p>
+                  {faq.linkPrefix && faq.linkText && linkUrl && (
+                    <p class="mt-3 text-gray-600 dark:text-gray-300">
+                      {faq.linkPrefix}
+                      <a href={linkUrl} target="_blank" rel="noopener" class="text-quran hover:underline">{faq.linkText}</a>.
+                    </p>
+                  )}
+                </div>
+              </div>
+              );
+            })
+          }
+        </div>
+      </div>
+
+      <div class="max-w-3xl mx-auto mb-16">
+        <h3 class="text-2xl font-bold mb-6">{t.support.guideTitle}</h3>
+        <p class="text-gray-600 dark:text-gray-300 mb-8">{t.support.guideSubtitle}</p>
+        <div class="space-y-3 guide-container">
+          {
+            t.support.guides.map((g, idx) => (
+              <div class="bg-white dark:bg-gray-800/85 border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden shadow-xs transition-colors hover:border-quran/40 dark:hover:border-quran-300/40">
+                <button
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls={`guide-answer-${idx}`}
+                  class="guide-question flex justify-between items-center w-full px-6 py-4 text-start font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-quran"
+                >
+                  <span>{g.title}</span>
+                  <svg class="chevron-down h-5 w-5 text-quran shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                  <svg class="chevron-up h-5 w-5 text-quran hidden shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="18 15 12 9 6 15"></polyline>
+                  </svg>
+                </button>
+                <div id={`guide-answer-${idx}`} class="guide-answer px-6 pb-4 hidden">
+                  <ol class="list-decimal ps-5 text-gray-600 dark:text-gray-300 space-y-2">
+                    {g.steps.map((s) => <li>{s}</li>)}
+                  </ol>
+                </div>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-gray-800 rounded-xl p-8 shadow-md">
+        <h3 class="text-2xl font-bold mb-4">{t.support.helpTitle}</h3>
+        <p class="text-gray-600 dark:text-gray-300 mb-6">{t.support.helpSubtitle}</p>
+        <div class="flex flex-col md:flex-row gap-6">
+          <div class="flex-1 p-6 border border-gray-200 dark:border-gray-700 rounded-lg">
+            <h4 class="text-xl font-medium mb-4">{t.support.reportTitle}</h4>
+            <p class="text-gray-600 dark:text-gray-300 mb-4">{t.support.reportDesc}</p>
+            <a href={siteStats.links.githubNewIssue} target="_blank" rel="noopener"
+              class="block text-center w-full px-4 py-2 bg-quran hover:bg-quran-600 text-white rounded transition-colors">
+              {t.support.reportBtn}
+            </a>
+          </div>
+          <div class="flex-1 p-6 border border-gray-200 dark:border-gray-700 rounded-lg">
+            <h4 class="text-xl font-medium mb-4">{t.support.githubTitle}</h4>
+            <p class="text-gray-600 dark:text-gray-300 mb-4">{t.support.githubDesc}</p>
+            <a href={siteStats.links.github} target="_blank" rel="noopener"
+              class="w-full px-4 py-2 border border-quran text-quran hover:bg-quran-50 dark:hover:bg-gray-700 rounded flex items-center justify-center gap-2 transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+              <span>{t.support.githubBtn}</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacy Section -->
+  <section id="privacy" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="section-title mx-auto">{t.privacy.title}</h2>
+        <p class="mt-4 text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">{t.privacy.updated}</p>
+      </div>
+
+      <div class="max-w-3xl mx-auto space-y-12">
+        <div>
+          <h3 class="text-2xl font-bold mb-4">{t.privacy.permissionsTitle}</h3>
+          <p class="text-gray-600 dark:text-gray-300">{t.privacy.permissionsDesc}</p>
+        </div>
+        <div>
+          <h3 class="text-2xl font-bold mb-4">{t.privacy.safetyTitle}</h3>
+          <p class="text-gray-600 dark:text-gray-300">{t.privacy.safetyDesc}</p>
+        </div>
+        <div>
+          <h3 class="text-2xl font-bold mb-4">{t.privacy.notCollectTitle}</h3>
+          <div class="bg-gray-50 dark:bg-gray-800 rounded-lg p-6">
+            <ul class="list-disc ps-5 text-gray-600 dark:text-gray-300 space-y-2">
+              {t.privacy.notCollectItems.map((item) => <li>{item}</li>)}
+            </ul>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-2xl font-bold mb-4">{t.privacy.thirdPartyTitle}</h3>
+          <p class="text-gray-600 dark:text-gray-300">{t.privacy.thirdPartyDesc}</p>
+        </div>
+        <div>
+          <h3 class="text-2xl font-bold mb-4">{t.privacy.contactTitle}</h3>
+          <p class="text-gray-600 dark:text-gray-300">
+            {t.privacy.contactPrefix}
+            <a href={siteStats.links.email} class="text-quran hover:underline">{siteStats.contactEmail}</a>
+            {t.privacy.contactOr}
+            <a href={siteStats.links.githubNewIssue} target="_blank" rel="noopener" class="text-quran hover:underline">GitHub</a>{t.privacy.contactSuffix}
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-gray-50 dark:bg-gray-900">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="section-title mx-auto">{t.about.title}</h2>
+        <p class="mt-4 text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">{t.about.subtitle}</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-md overflow-hidden p-8">
+          <h3 class="text-2xl font-bold mb-6">{t.about.quranTitle}</h3>
+          <p class="text-gray-600 dark:text-gray-300 mb-6">{t.about.quranP1}</p>
+          <p class="text-gray-600 dark:text-gray-300">{t.about.quranP2}</p>
+        </div>
+
+        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-md overflow-hidden p-8">
+          <h3 class="text-2xl font-bold mb-6">{t.about.appTitle}</h3>
+          <p class="text-gray-600 dark:text-gray-300 mb-6">{t.about.appP1}</p>
+          <p class="text-gray-600 dark:text-gray-300">
+            {t.about.appP2Prefix}
+            <a href={siteStats.links.githubLicense} target="_blank" rel="noopener" class="text-quran hover:underline">{t.about.appP2Link}</a>.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-md overflow-hidden p-8">
+          <h3 class="text-2xl font-bold mb-6">{t.about.creditsTitle}</h3>
+          <p class="text-gray-600 dark:text-gray-300 mb-6">{t.about.creditsP1}</p>
+          <p class="text-gray-600 dark:text-gray-300 mb-6">
+            {t.about.creditsP2Prefix}
+            <a href={siteStats.links.quranEnc} target="_blank" rel="noopener" class="text-quran hover:underline">QuranEnc</a>,
+            <a href={siteStats.links.tanzil} target="_blank" rel="noopener" class="text-quran hover:underline">Tanzil</a>,
+            <a href={siteStats.links.quranCom} target="_blank" rel="noopener" class="text-quran hover:underline">quran.com</a>,
+            <a href={siteStats.links.quranDb} target="_blank" rel="noopener" class="text-quran hover:underline">qurandb.com</a>
+            {t.about.creditsP2Suffix}
+          </p>
+          <p class="text-gray-600 dark:text-gray-300">
+            {t.about.creditsP3Prefix}
+            <a href={siteStats.links.githubContributors} target="_blank" rel="noopener" class="text-quran hover:underline">{t.about.creditsP3Link}</a>.
+          </p>
+        </div>
+
+        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-md overflow-hidden p-8">
+          <h3 class="text-2xl font-bold mb-6">{t.about.contribTitle}</h3>
+          <p class="text-gray-600 dark:text-gray-300 mb-6">
+            {t.about.contribP1Prefix}
+            <a class="text-quran hover:underline" target="_blank" rel="noopener" href={siteStats.links.githubContributing}>{t.about.contribP1Link}</a>{t.about.contribP1Suffix}
+          </p>
+          <p class="text-gray-600 dark:text-gray-300 mb-6">
+            {t.about.contribP2Prefix}
+            <a class="text-quran hover:underline" target="_blank" rel="noopener" href={siteStats.links.githubIssues}>{t.about.contribP2Link}</a>.
+          </p>
+          <p class="text-gray-600 dark:text-gray-300">
+            {t.about.contribP3Prefix}
+            <a class="text-quran hover:underline" target="_blank" rel="noopener" href={siteStats.links.verseReport}>{t.about.contribP3Link}</a>{t.about.contribP3Suffix}
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

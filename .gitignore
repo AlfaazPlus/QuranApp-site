@@ -17,6 +17,12 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.temp
+*.log
+.env
+.env.*
+.astro/
 .vite/
 dist/
 node_modules/
+local/
+AGENTS.md

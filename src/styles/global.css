@@ -1,0 +1,320 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-outfit: "Outfit", sans-serif;
+  --font-amiri: "Amiri", serif;
+
+  --color-quran: #008b5b;
+  --color-quran-50: #f0f9f7;
+  --color-quran-100: #c2e3d3;
+  --color-quran-200: #8fcdb0;
+  --color-quran-300: #5ca68a;
+  --color-quran-400: #2f7d63;
+  --color-quran-500: #008b5b;
+  --color-quran-600: #006f4a;
+  --color-quran-700: #00533a;
+  --color-quran-800: #003a2b;
+  --color-quran-900: #00241d;
+
+  --color-gold: #d4af37;
+  --color-gold-light: #f8efd4;
+  --color-gold-dark: #a08429;
+
+  --animate-fade-in: fade-in 0.4s ease-out;
+  --animate-fade-in-up: fade-in-up 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-scale-in: scale-in 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+    100% {
+      opacity: 1;
+    }
+  }
+
+  @keyframes fade-in-up {
+    0% {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes scale-in {
+    0% {
+      opacity: 0;
+      transform: scale(0.96);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+/* Subtle flat backdrop for hero & subpage headers (no gradients) */
+.hero-surface {
+  background-color: #f6fbf9;
+}
+
+.dark .hero-surface {
+  background-color: #111827;
+}
+
+.hero-dots {
+  background-image: radial-gradient(rgb(0 139 91 / 0.12) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.dark .hero-dots {
+  background-image: radial-gradient(rgb(92 166 138 / 0.14) 1px, transparent 1px);
+}
+
+/* Section heading with refined emerald-to-gold rounded bar */
+.section-title {
+  position: relative;
+  margin-bottom: 1.25rem;
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+
+@media (min-width: 768px) {
+  .section-title {
+    font-size: 2.5rem;
+    line-height: 1.15;
+  }
+}
+
+.dark .section-title {
+  color: #f9fafb;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 4rem;
+  height: 0.25rem;
+  margin: 0.875rem auto 0;
+  border-radius: 9999px;
+  background-color: #008b5b;
+}
+
+.dark .section-title::after {
+  background-color: #5ca68a;
+}
+
+/* Refined cards with soft elevation & emerald hover border */
+.feature-card {
+  border-radius: 1rem;
+  border: 1px solid #e5e7eb;
+  background-color: #ffffff;
+  padding: 1.75rem;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.03);
+  transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 250ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 250ms ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-2px);
+  border-color: rgb(0 139 91 / 0.35);
+  box-shadow: 0 12px 24px -8px rgb(0 139 91 / 0.12), 0 4px 8px -4px rgb(0 0 0 / 0.05);
+}
+
+.dark .feature-card {
+  border-color: #374151;
+  background-color: rgb(31 41 55 / 0.85);
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.25);
+}
+
+.dark .feature-card:hover {
+  border-color: rgb(92 166 138 / 0.45);
+  box-shadow: 0 14px 28px -8px rgb(0 0 0 / 0.45);
+}
+
+.icon-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+  background-color: #f0f9f7;
+  color: #008b5b;
+  border: 1px solid #c2e3d3;
+  margin-bottom: 1.125rem;
+}
+
+.dark .icon-badge {
+  background-color: rgb(0 139 91 / 0.16);
+  color: #8fcdb0;
+  border-color: rgb(92 166 138 / 0.3);
+}
+
+/* Primary & secondary CTA buttons */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.375rem;
+  border-radius: 0.625rem;
+  background-color: #008b5b;
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 4px 14px -4px rgb(0 139 91 / 0.45);
+  transition: background-color 200ms ease, transform 200ms ease, box-shadow 200ms ease;
+}
+
+.btn-primary:hover {
+  background-color: #006f4a;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -6px rgb(0 139 91 / 0.55);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.625rem;
+  border: 1px solid #c2e3d3;
+  background-color: #ffffff;
+  color: #006f4a;
+  font-weight: 600;
+  transition: background-color 200ms ease, border-color 200ms ease, transform 200ms ease;
+}
+
+.btn-secondary:hover {
+  background-color: #f0f9f7;
+  border-color: #008b5b;
+  transform: translateY(-1px);
+}
+
+.dark .btn-secondary {
+  background-color: rgb(31 41 55 / 0.8);
+  border-color: rgb(92 166 138 / 0.4);
+  color: #8fcdb0;
+}
+
+.dark .btn-secondary:hover {
+  background-color: #1f2937;
+  border-color: #5ca68a;
+}
+
+/* Navigation links (LTR + RTL safe) */
+.nav-link {
+  position: relative;
+  color: #4b5563;
+  transition: color 200ms ease;
+}
+
+.nav-link:hover {
+  color: #008b5b;
+}
+
+.dark .nav-link {
+  color: #d1d5db;
+}
+
+.dark .nav-link:hover {
+  color: #8fcdb0;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  inset-inline-start: 0;
+  height: 0.125rem;
+  width: 100%;
+  border-radius: 9999px;
+  transform: scaleX(0);
+  transform-origin: center;
+  background-color: #008b5b;
+  transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dark .nav-link::after {
+  background-color: #5ca68a;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  transform: scaleX(1);
+}
+
+.nav-link.active {
+  color: #008b5b;
+  font-weight: 600;
+}
+
+.dark .nav-link.active {
+  color: #8fcdb0;
+}
+
+/* Language-specific font families and line heights */
+html[lang="ar"] body {
+  font-family: "Noto Naskh Arabic", "Amiri", "Outfit", sans-serif;
+  line-height: 1.9;
+}
+
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3,
+html[lang="ar"] h4,
+html[lang="ar"] .leading-tight,
+html[lang="ar"] .leading-snug {
+  line-height: 1.5;
+}
+
+html[lang="ur"] body {
+  font-family: "Noto Nastaliq Urdu", "Amiri", "Outfit", sans-serif;
+  line-height: 2.3;
+}
+
+html[lang="ur"] h1,
+html[lang="ur"] h2,
+html[lang="ur"] h3,
+html[lang="ur"] h4,
+html[lang="ur"] .leading-tight,
+html[lang="ur"] .leading-snug {
+  line-height: 1.9;
+}
+
+/* Offset anchored sections below fixed header */
+section[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+/* Refined selection colors */
+::selection {
+  background-color: #c2e3d3;
+  color: #00241d;
+}
+
+.dark ::selection {
+  background-color: #00533a;
+  color: #f0f9f7;
+}
