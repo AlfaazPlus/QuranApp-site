@@ -78,15 +78,6 @@ body {
   background-color: #111827;
 }
 
-.hero-dots {
-  background-image: radial-gradient(rgb(0 139 91 / 0.12) 1px, transparent 1px);
-  background-size: 24px 24px;
-}
-
-.dark .hero-dots {
-  background-image: radial-gradient(rgb(92 166 138 / 0.14) 1px, transparent 1px);
-}
-
 /* Section heading with refined emerald-to-gold rounded bar */
 .section-title {
   position: relative;
