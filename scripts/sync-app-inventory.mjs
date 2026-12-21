@@ -1,16 +1,28 @@
 // Regenerates src/data/appInventory.json from a QuranApp (Android) checkout.
-// Usage: node scripts/sync-app-inventory.mjs <path-to-QuranApp-repo>
+// Usage: node scripts/sync-app-inventory.mjs [path-to-QuranApp-repo]
+// Without a path (or QURANAPP_REPO), the latest app source is shallow-cloned from GitHub.
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
-import { execSync } from "node:child_process";
+import { execFileSync, execSync } from "node:child_process";
 
-const appRoot = process.argv[2];
-if (!appRoot || !fs.existsSync(path.join(appRoot, "inventory"))) {
-  console.error("Usage: node scripts/sync-app-inventory.mjs <path-to-QuranApp-repo>");
+const siteRoot = process.cwd();
+const stats = JSON.parse(fs.readFileSync(path.join(siteRoot, "src/data/stats.json"), "utf8"));
+
+let appRoot = process.argv[2] ?? process.env.QURANAPP_REPO;
+if (!appRoot) {
+  appRoot = fs.mkdtempSync(path.join(os.tmpdir(), "quranapp-src-"));
+  const cloneDir = appRoot;
+  process.on("exit", () => fs.rmSync(cloneDir, { recursive: true, force: true }));
+  console.log(`Cloning ${stats.links.github} (shallow)...`);
+  execFileSync("git", ["clone", "--depth", "1", "--quiet", `${stats.links.github}.git`, cloneDir], { stdio: "inherit" });
+}
+if (!fs.existsSync(path.join(appRoot, "inventory"))) {
+  console.error(`${appRoot} is not a QuranApp checkout (no inventory/ directory).`);
+  console.error("Usage: node scripts/sync-app-inventory.mjs [path-to-QuranApp-repo]");
   process.exit(1);
 }
 
-const siteRoot = process.cwd();
 const siteLocales = ["en", "ar", "fr", "id", "ur", "de", "tr"];
 const readJson = (rel) => JSON.parse(fs.readFileSync(path.join(appRoot, rel), "utf8"));
 // The app's legacy inventory uses "in" for Indonesian.
@@ -47,6 +59,24 @@ async function loadTafsirs() {
   return Object.values((await res.json()).tafsirs).flat().map((t) => ({ lang: t.lang_code, name: t.name }));
 }
 const tafsirs = groupByLanguage(await loadTafsirs());
+
+// Google Play embeds the live rating as SoftwareApplication JSON-LD on the listing page.
+async function loadPlayRating() {
+  const url = new URL(stats.links.playStore);
+  url.searchParams.set("hl", "en");
+  url.searchParams.set("gl", "US");
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`Google Play request failed: HTTP ${res.status}`);
+  const html = await res.text();
+  const rating = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
+    .map(([, json]) => JSON.parse(json).aggregateRating)
+    .find(Boolean);
+  const ratingValue = Math.round(Number(rating?.ratingValue) * 10) / 10;
+  const ratingCount = parseInt(rating?.ratingCount, 10);
+  if (!ratingValue || !ratingCount) throw new Error("aggregateRating not found on the Google Play listing");
+  return { ratingValue, bestRating: 5, ratingCount };
+}
+const playRating = await loadPlayRating();
 
 const reciters = readJson("inventory/recitations/available_recitations_info_v2.json").reciters.map((r) => {
   const names = { en: r.translations?.en ?? r.reciter };
@@ -162,7 +192,6 @@ const outFile = path.join(siteRoot, "src/data/appInventory.json");
 fs.writeFileSync(outFile, JSON.stringify(inventory, null, 2) + "\n");
 
 const count = (groups) => groups.reduce((n, g) => n + g.names.length, 0);
-const stats = JSON.parse(fs.readFileSync(path.join(siteRoot, "src/data/stats.json"), "utf8"));
 const report = [
   ["translationsCount", count(translations)],
   ["translationLanguagesCount", translations.length],
@@ -174,9 +203,18 @@ const report = [
   ["appLanguagesCount", appLanguages.length],
 ];
 console.log(`Wrote ${path.relative(siteRoot, outFile)} (QuranApp ${commit ?? "unknown commit"})`);
+console.log("Updated src/data/stats.json:");
 for (const [key, actual] of report) {
-  const shown = stats[key];
-  const flag = parseInt(shown, 10) === actual ? "" : "  <-- differs from stats.json";
-  console.log(`  ${key.padEnd(26)} app: ${String(actual).padEnd(4)} stats.json: ${shown}${flag}`);
+  const previous = stats[key];
+  // "61+" reads as "more than 61", so open-ended counts sit one below the real total.
+  stats[key] = String(previous).endsWith("+") ? `${actual - 1}+` : String(actual);
+  const change = stats[key] === previous ? "" : `  (was ${previous})`;
+  console.log(`  ${key.padEnd(26)} app: ${String(actual).padEnd(4)} -> ${stats[key]}${change}`);
 }
+for (const [key, value] of Object.entries(playRating)) {
+  const change = stats[key] === value ? "" : `  (was ${stats[key]})`;
+  stats[key] = value;
+  console.log(`  ${key.padEnd(26)} Play:${String(value).padEnd(4)} -> ${value}${change}`);
+}
+fs.writeFileSync(path.join(siteRoot, "src/data/stats.json"), JSON.stringify(stats, null, 2) + "\n");
 console.log(`  prophets: ${prophets.length}, scripts: ${scripts.length}`);

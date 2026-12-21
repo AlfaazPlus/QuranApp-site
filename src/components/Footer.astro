@@ -84,9 +84,14 @@ const supportHref = `${homeHref}#support`;
 
     <div class="mt-10 pt-6 border-t border-gray-200 dark:border-gray-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-500 dark:text-gray-400">
       <p>© <span id="current-year">{new Date().getFullYear()}</span> {t.footer.copyright}</p>
-      <a href={siteStats.links.donate} target="_blank" rel="noopener" class="text-quran dark:text-quran-300 hover:underline font-medium">
-        {t.nav.donate}
-      </a>
+      <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+        <a href={siteStats.links.playStore} target="_blank" rel="noopener" class="hover:text-quran dark:hover:text-quran-300">
+          {t.ui.ratingBadge}
+        </a>
+        <a href={siteStats.links.donate} target="_blank" rel="noopener" class="text-quran dark:text-quran-300 hover:underline font-medium">
+          {t.nav.donate}
+        </a>
+      </div>
     </div>
   </div>
 </footer>

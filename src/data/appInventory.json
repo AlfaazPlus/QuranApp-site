@@ -1,5 +1,5 @@
 {
-  "sourceCommit": "871a906",
+  "sourceCommit": "4ed6d96",
   "translations": [
     {
       "lang": "en",
@@ -41,7 +41,9 @@
         "مرکز ترجمه رواد",
         "حسين تاجي كله داري",
         "فولادوند",
-        "الهی قمشه‌ای"
+        "الهی قمشه‌ای",
+        "ناصر مکارم شیرازی",
+        "حسین انصاریان"
       ]
     },
     {
@@ -585,7 +587,8 @@
     {
       "lang": "en",
       "names": [
-        "Sahih International"
+        "Sahih International",
+        "Rowwad Translation Center"
       ]
     },
     {
@@ -598,7 +601,8 @@
       "lang": "fa",
       "names": [
         "Fooladvand Hedayatfar",
-        "مرکز ترجمه رواد"
+        "مرکز ترجمه رواد",
+        "ناصر مکارم شیرازی"
       ]
     },
     {

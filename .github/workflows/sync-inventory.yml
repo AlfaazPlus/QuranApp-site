@@ -1,0 +1,38 @@
+name: Sync app inventory
+
+on:
+  schedule:
+    - cron: "0 3 * * 1" # Mondays 03:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-inventory
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run sync-inventory
+      - run: npm run build
+      - run: npm run verify
+      - name: Commit changes
+        run: |
+          # A new app commit alone (sourceCommit) isn't worth a deploy.
+          if ! git diff -U0 -- src/data | grep -E '^[-+] ' | grep -vq '"sourceCommit"'; then
+            echo "No inventory, count, or rating changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/appInventory.json src/data/stats.json
+          git commit -m "sync app data"
+          git push
