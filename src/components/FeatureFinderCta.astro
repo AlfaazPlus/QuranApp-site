@@ -1,0 +1,36 @@
+---
+import { featureFinderEntryCount } from "../data/featureFinder";
+import { localePath, type LocaleData } from "../data/i18n";
+
+interface Props {
+  t: LocaleData;
+  headingLevel?: "h2" | "h3";
+  class?: string;
+}
+
+const { t, headingLevel = "h2", class: className } = Astro.props;
+const f = t.pages.features.finder;
+const Heading = headingLevel;
+const finderHref = `${localePath(t.meta.code, "/features/")}#feature-finder`;
+const inputId = "feature-finder-cta-input";
+---
+
+<div class:list={["finder-group", className]}>
+  <Heading class="text-2xl font-bold mb-2">{f.heading}</Heading>
+  <p class="text-gray-600 dark:text-gray-300 mb-5">{f.intro.replace("%n", String(featureFinderEntryCount))}</p>
+  <form action={finderHref} method="get" role="search" class="flex flex-col sm:flex-row gap-3 mb-4">
+    <label for={inputId} class="sr-only">{f.label}</label>
+    <input
+      id={inputId}
+      type="search"
+      name="q"
+      required
+      autocomplete="off"
+      enterkeyhint="search"
+      placeholder={f.placeholder}
+      class="flex-1 min-w-0 rounded-xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 px-4 py-3 shadow-sm placeholder:text-gray-400 focus:outline-none focus:border-quran focus:ring-2 focus:ring-quran/30"
+    />
+    <button type="submit" class="btn-primary justify-center">{f.ctaButton}</button>
+  </form>
+  <a href={finderHref} class="text-quran dark:text-quran-200 font-medium hover:underline">{f.ctaBrowse}</a>
+</div>

@@ -1,6 +1,7 @@
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
+import trailingSlash from "./src/integrations/trailingSlash.mjs";
 
 export default defineConfig({
   site: "https://quran.alfaazplus.com",
@@ -13,6 +14,7 @@ export default defineConfig({
     },
   },
   integrations: [
+    trailingSlash(),
     sitemap({
       i18n: {
         defaultLocale: "en",

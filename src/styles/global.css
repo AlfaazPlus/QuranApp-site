@@ -21,41 +21,6 @@
   --color-gold: #d4af37;
   --color-gold-light: #f8efd4;
   --color-gold-dark: #a08429;
-
-  --animate-fade-in: fade-in 0.4s ease-out;
-  --animate-fade-in-up: fade-in-up 0.6s cubic-bezier(0.22, 1, 0.36, 1);
-  --animate-scale-in: scale-in 0.55s cubic-bezier(0.22, 1, 0.36, 1);
-
-  @keyframes fade-in {
-    0% {
-      opacity: 0;
-    }
-    100% {
-      opacity: 1;
-    }
-  }
-
-  @keyframes fade-in-up {
-    0% {
-      opacity: 0;
-      transform: translateY(14px);
-    }
-    100% {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-
-  @keyframes scale-in {
-    0% {
-      opacity: 0;
-      transform: scale(0.96);
-    }
-    100% {
-      opacity: 1;
-      transform: scale(1);
-    }
-  }
 }
 
 html {
@@ -121,13 +86,9 @@ body {
   background-color: #ffffff;
   padding: 1.75rem;
   box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.03);
-  transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1),
-    box-shadow 250ms cubic-bezier(0.22, 1, 0.36, 1),
-    border-color 250ms ease;
 }
 
 .feature-card:hover {
-  transform: translateY(-2px);
   border-color: rgb(0 139 91 / 0.35);
   box-shadow: 0 12px 24px -8px rgb(0 139 91 / 0.12), 0 4px 8px -4px rgb(0 0 0 / 0.05);
 }
@@ -136,6 +97,44 @@ body {
   border-color: #374151;
   background-color: rgb(31 41 55 / 0.85);
   box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.25);
+}
+
+.finder-group {
+  border-radius: 1rem;
+  border: 1px solid #e5e7eb;
+  background-color: #ffffff;
+  padding: 1.5rem;
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.03);
+}
+
+.dark .finder-group {
+  border-color: #374151;
+  background-color: rgb(31 41 55 / 0.85);
+}
+
+[data-finder-input]::-webkit-search-cancel-button {
+  appearance: none;
+}
+
+.finder-category {
+  padding: 0;
+  border-radius: 0.875rem;
+}
+
+.finder-category > summary:hover h3 {
+  color: var(--color-quran);
+}
+
+.dark .finder-category > summary:hover h3 {
+  color: var(--color-quran-300);
+}
+
+.finder-group > summary::-webkit-details-marker {
+  display: none;
+}
+
+.finder-group[open] > summary .finder-chevron {
+  transform: rotate(180deg);
 }
 
 .dark .feature-card:hover {
@@ -174,12 +173,10 @@ body {
   color: #ffffff;
   font-weight: 600;
   box-shadow: 0 4px 14px -4px rgb(0 139 91 / 0.45);
-  transition: background-color 200ms ease, transform 200ms ease, box-shadow 200ms ease;
 }
 
 .btn-primary:hover {
   background-color: #006f4a;
-  transform: translateY(-1px);
   box-shadow: 0 8px 20px -6px rgb(0 139 91 / 0.55);
 }
 
@@ -194,13 +191,11 @@ body {
   background-color: #ffffff;
   color: #006f4a;
   font-weight: 600;
-  transition: background-color 200ms ease, border-color 200ms ease, transform 200ms ease;
 }
 
 .btn-secondary:hover {
   background-color: #f0f9f7;
   border-color: #008b5b;
-  transform: translateY(-1px);
 }
 
 .dark .btn-secondary {
@@ -218,7 +213,6 @@ body {
 .nav-link {
   position: relative;
   color: #4b5563;
-  transition: color 200ms ease;
 }
 
 .nav-link:hover {
@@ -244,7 +238,6 @@ body {
   transform: scaleX(0);
   transform-origin: center;
   background-color: #008b5b;
-  transition: transform 250ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .dark .nav-link::after {

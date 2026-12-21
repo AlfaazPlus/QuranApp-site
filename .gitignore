@@ -22,6 +22,7 @@ Thumbs.db
 .env.*
 .astro/
 .vite/
+.wrangler/
 dist/
 node_modules/
 local/

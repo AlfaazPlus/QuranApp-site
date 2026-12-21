@@ -230,7 +230,9 @@
     "reportBtn": "Hata Bildir",
     "githubTitle": "GitHub Deposu",
     "githubDesc": "Kaynak kodu inceleyin.",
-    "githubBtn": "GitHub'ı Ziyaret Et"
+    "githubBtn": "GitHub'ı Ziyaret Et",
+    "communityTitle": "Topluluk",
+    "communityDesc": "Discord, Matrix veya Telegram'daki topluluğumuza katılın."
   },
   "privacy": {
     "title": "Gizlilik Politikası",
@@ -287,9 +289,6 @@
     "features": "Özellikler",
     "screenshots": "Ekran Görüntüleri",
     "faq": "SSS",
-    "adFree": "Reklamsız",
-    "openSource": "Açık Kaynak",
-    "offline": "Çevrimdışı",
     "languagesLabel": "Diller:",
     "copyright": "QuranApp – AlfaazPlus. Tüm hakları saklıdır.",
     "privacy": "Gizlilik Politikası",
@@ -364,7 +363,654 @@
           "desc": "Google Play, IzzyOnDroid (F-Droid) ve doğrudan APK."
         }
       ],
-      "keywords": "QuranApp özellikleri, Kuran mealleri, tefsir, çevrimdışı Kuran, karanlık mod"
+      "keywords": "QuranApp özellikleri, Kuran mealleri, tefsir, çevrimdışı Kuran, karanlık mod",
+      "finder": {
+        "heading": "QuranApp'te Bu Özellik Var mı?",
+        "intro": "QuranApp'in neler yapıp neler yapmadığını tam olarak görmek için %n özellik arasında arayın.",
+        "label": "QuranApp özelliklerinde ara",
+        "placeholder": "örn. tecvid, ayet tekrarı, widget",
+        "clear": "Aramayı temizle",
+        "resultsCount": "Eşleşen özellikler: %n",
+        "noMatchTitle": "Eşleşen özellik bulunamadı",
+        "noMatchDesc": "QuranApp'te bu henüz olmayabilir. Değerlendirilmesi için GitHub'da önerin.",
+        "requestCta": "Bu özelliği GitHub'da talep et",
+        "guideLink": "Rehberi oku",
+        "categories": {
+          "privacy": "Gizlilik ve Ücret",
+          "platform": "Platformlar ve Kurulum",
+          "translations": "Mealler",
+          "audio": "Tilavet ve Ses",
+          "tafsir": "Tefsir",
+          "wordByWord": "Kelime Kelime",
+          "reading": "Okuma ve Gezinme",
+          "display": "Hat ve Görünüm",
+          "search": "Arama",
+          "bookmarks": "Yer İmleri ve Koleksiyonlar",
+          "study": "Kur'an'dan Konular",
+          "sharing": "Paylaşım",
+          "data": "Yedekleme ve Depolama",
+          "reminders": "Hatırlatıcılar ve Widget'lar",
+          "help": "Yardım ve Topluluk",
+          "translationLanguages": "Dile Göre Mealler",
+          "tafsirLanguages": "Dile Göre Tefsirler",
+          "translationAudio": "Dile Göre Meal Sesi",
+          "reciters": "Kârîler",
+          "wbwLanguages": "Dile Göre Kelime Kelime",
+          "scripts": "Arap Yazı Stilleri",
+          "appLanguages": "Uygulama Dilleri",
+          "prophets": "Kur'an'daki Peygamberler"
+        },
+        "items": {
+          "ads": {
+            "title": "Reklamlar",
+            "desc": "Yok. Uygulamanın hiçbir yerinde reklam bulunmaz.",
+            "keywords": "reklam, reklamsız, banner, açılır pencere"
+          },
+          "inAppPurchases": {
+            "title": "Uygulama içi satın alma veya abonelik",
+            "desc": "Yok. Tüm özellikler ücretsizdir, hiçbir şey ödeme duvarının arkasında değildir.",
+            "keywords": "ücretsiz, bedava, premium, ücretli, fiyat, abonelik"
+          },
+          "tracking": {
+            "title": "Analitik veya izleme",
+            "desc": "Yok. Analitik, telemetri veya izleme SDK'sı yoktur; kişisel veriler toplanmaz ve paylaşılmaz.",
+            "keywords": "gizlilik, telemetri, veri toplama, takip"
+          },
+          "account": {
+            "title": "Hesap veya giriş",
+            "desc": "Gerekmez. Giriş yoktur ve verileriniz cihazınızda kalır.",
+            "keywords": "oturum açma, kayıt, e-posta, profil"
+          },
+          "sensitivePermissions": {
+            "title": "Konum, kamera veya rehber izni",
+            "desc": "İstenmez. Tek izin, günlük ayet hatırlatıcısı için bildirimlerdir.",
+            "keywords": "izinler, telefon, depolama, mikrofon"
+          },
+          "openSource": {
+            "title": "Açık kaynak ({license})",
+            "desc": "Kaynak kodun tamamı GitHub'da herkese açıktır.",
+            "keywords": "kaynak kod, özgür yazılım, katkı"
+          },
+          "android": {
+            "title": "Android uygulaması",
+            "desc": "Android 7.0 ve üzeri telefon ve tabletlerde çalışır.",
+            "keywords": "telefon, tablet, samsung, akıllı telefon"
+          },
+          "noGooglePlay": {
+            "title": "Google Play olmadan kurulum",
+            "desc": "IzzyOnDroid'de (F-Droid istemcisi) ve GitHub'dan doğrudan APK olarak mevcuttur.",
+            "keywords": "f-droid, apk, elle kurulum, huawei"
+          },
+          "offline": {
+            "title": "Çevrimdışı çalışır",
+            "desc": "İhtiyacınız olanı indirdikten sonra internetsiz okuyun, dinleyin ve çalışın.",
+            "keywords": "internetsiz, uçak modu, veri olmadan"
+          },
+          "ios": {
+            "title": "iPhone veya iPad (iOS) uygulaması",
+            "desc": "Henüz yok. QuranApp yalnızca Android'de; iOS uygulaması planlanıyor.",
+            "keywords": "iphone, ipad, apple, app store"
+          },
+          "webDesktop": {
+            "title": "Web veya masaüstü sürümü",
+            "desc": "Mevcut değil. QuranApp bir Android uygulamasıdır.",
+            "keywords": "tarayıcı, web sitesi, windows, mac, linux, bilgisayar"
+          },
+          "translations": {
+            "title": "{translationLanguages} dilde {translations} meal",
+            "desc": "Birçok dilde meal seçin ve yalnızca istediklerinizi indirin.",
+            "keywords": "meal, çeviri, anlam, türkçe, diyanet"
+          },
+          "multipleTranslations": {
+            "title": "Aynı anda birden fazla meal",
+            "desc": "Her ayetin altında birden fazla meali birlikte gösterin.",
+            "keywords": "meal karşılaştırma, yan yana"
+          },
+          "footnotes": {
+            "title": "Dipnot önizleme",
+            "desc": "Ayetten ayrılmadan mealin dipnotlarını açın.",
+            "keywords": "dipnot, açıklama, not"
+          },
+          "referencedVerses": {
+            "title": "Atıf yapılan ayet önizlemesi",
+            "desc": "Mealin atıf yaptığı ayetleri okuduğunuz yerde açın.",
+            "keywords": "atıf, ilgili ayetler, bağlantılar"
+          },
+          "offlineTranslations": {
+            "title": "Çevrimdışı mealler",
+            "desc": "Mealler indirildikten sonra internetsiz çalışır.",
+            "keywords": "meal indir, internetsiz"
+          },
+          "customTranslation": {
+            "title": "Kendi mealinizi içe aktarın",
+            "desc": "JSON dosyasından meal ekleyin. Önce Gelişmiş ayarlar'da Geliştirici modunu açın.",
+            "keywords": "özel meal, dosya içe aktar, meal ekle"
+          },
+          "hideArabic": {
+            "title": "Arapça metni gizle",
+            "desc": "Yalnızca mealleri okumak için ayetlerin Arapça metnini kapatın.",
+            "keywords": "sadece meal, arapçayı gizle"
+          },
+          "reciters": {
+            "title": "{recitations} kâri",
+            "desc": "Mishary Alafasy, Abdulbasit ve El-Husari dahil birçok kâri arasından seçin.",
+            "keywords": "tilavet, hafız, kari, ses, sudais, minşavi, mücevved"
+          },
+          "translationAudio": {
+            "title": "{translationAudio} sesli meal",
+            "desc": "Mealin birkaç dilde sesli okunuşunu dinleyin.",
+            "keywords": "sesli meal, anlamı dinle"
+          },
+          "audioModes": {
+            "title": "Kur'an, meal veya ikisi birden",
+            "desc": "Yalnızca Kur'an'ı, yalnızca meali veya ikisini çalın; mealden önce kaç ayet çalınacağını seçin.",
+            "keywords": "ses modu, arapça ve meal, ayet grubu"
+          },
+          "verseRepeat": {
+            "title": "Ayet tekrarı",
+            "desc": "Her ayeti bir, iki veya istediğiniz kadar tekrarlayıp sonra devam edin.",
+            "keywords": "döngü, tekrar, hafızlık, ezberleme"
+          },
+          "surahEnd": {
+            "title": "Sure sonunda tekrar veya devam",
+            "desc": "Sure bittiğinde durdurun, sonraki sureyi çalın veya mevcut sureyi tekrarlayın.",
+            "keywords": "sure tekrarı, otomatik oynatma, sonraki sure"
+          },
+          "playbackSpeed": {
+            "title": "Oynatma hızı",
+            "desc": "Tilavet sesini yavaşlatın veya hızlandırın.",
+            "keywords": "yavaş, hızlı, hız"
+          },
+          "verseSync": {
+            "title": "Ayet vurgulama ve otomatik takip",
+            "desc": "Okunan ayet vurgulanır ve okuyucu sesle birlikte kayar.",
+            "keywords": "vurgulama, senkron, takip"
+          },
+          "spotlight": {
+            "title": "Spotlight modu",
+            "desc": "Okunan ayeti gösteren odaklı, tam ekran oynatıcı.",
+            "keywords": "oynatıcı, odak, tam ekran"
+          },
+          "backgroundPlayback": {
+            "title": "Arka planda oynatma",
+            "desc": "Ekran kapalıyken veya başka uygulamaları kullanırken dinlemeye devam edin.",
+            "keywords": "ekran kapalı, kilit ekranı, medya kontrolleri"
+          },
+          "offlineAudio": {
+            "title": "Çevrimdışı ses indirme",
+            "desc": "Bir kârinin tek bir suresini veya tüm surelerini indirip internetsiz dinleyin.",
+            "keywords": "tilavet indir, mp3, çevrimdışı dinle"
+          },
+          "tafsirs": {
+            "title": "{tafsirLanguages} dilde {tafsirs} tefsir",
+            "desc": "İbn Kesir dahil, ayetlerin yanında tefsir okuyun.",
+            "keywords": "tefsir, açıklama, ibn kesir, ibni kesir"
+          },
+          "offlineTafsir": {
+            "title": "Çevrimdışı tefsir",
+            "desc": "Tefsirler indirildikten sonra internetsiz çalışır.",
+            "keywords": "tefsir indir, internetsiz"
+          },
+          "multiVerseTafsir": {
+            "title": "Ayet grupları için tefsir",
+            "desc": "Birden çok ayeti kapsayan tefsir tek bir bölüm olarak birlikte gösterilir.",
+            "keywords": "birden çok ayet, bölüm, grup"
+          },
+          "customTafsir": {
+            "title": "Kendi tefsirinizi içe aktarın",
+            "desc": "JSON dosyasından tefsir ekleyin. Önce Gelişmiş ayarlar'da Geliştirici modunu açın.",
+            "keywords": "özel tefsir, dosya içe aktar, tefsir ekle"
+          },
+          "surahInfo": {
+            "title": "Sure bilgileri",
+            "desc": "Her surenin iniş sırası, Mekki veya Medeni oluşu, rükuları, cüzü ve sayfaları.",
+            "keywords": "sure hakkında, mekki, medeni, nüzul"
+          },
+          "wbwMeanings": {
+            "title": "{wbwLanguages} dilde kelime kelime anlam",
+            "desc": "Her Arapça kelimenin anlamını görün.",
+            "keywords": "kelime meali, arapça öğren, kelime bilgisi"
+          },
+          "transliteration": {
+            "title": "Transliterasyon",
+            "desc": "Mevcutsa her kelimenin okunuşunu Latin harfleriyle gösterin.",
+            "keywords": "okunuş, latin harfleri, telaffuz"
+          },
+          "wordAudio": {
+            "title": "Kelime telaffuz sesi",
+            "desc": "Duymak için kelimeye dokunun; çevrimdışı kullanım için kelime seslerini indirin.",
+            "keywords": "kelime tilaveti, telaffuz, dinle"
+          },
+          "wbwDisplay": {
+            "title": "Anlam kelimenin altında veya ipucunda",
+            "desc": "Kelime anlamlarının her kelimenin altında mı yoksa dokununca mı görüneceğini seçin.",
+            "keywords": "ipucu, açılır pencere, satır arası"
+          },
+          "verseByVerse": {
+            "title": "Ayet ayet modu",
+            "desc": "Her ayeti hemen altındaki meallerle okuyun.",
+            "keywords": "ayet ayet, okuma modu"
+          },
+          "mushaf": {
+            "title": "Mushaf sayfa modu",
+            "desc": "Basılı bir mushaf gibi sayfa sayfa, satır sayısını ayarlayarak ya da kesintisiz kaydırarak okuyun.",
+            "keywords": "mushaf, sayfa görünümü, 15 satır, 16 satır, medine"
+          },
+          "readByDivision": {
+            "title": "Sure, cüz veya hizbe göre okuma",
+            "desc": "Kur'an'ı sure, cüz veya hizbe göre açın.",
+            "keywords": "cüz, hizb, sure, bölüm"
+          },
+          "jumpTo": {
+            "title": "Herhangi bir ayete veya sayfaya git",
+            "desc": "Doğrudan herhangi bir ayete, sureye, cüze, hizbe veya sayfa numarasına gidin.",
+            "keywords": "git, gezinme, ayet numarası, sayfa numarası, ayetel kürsi, yasin, kehf, mülk, rahman, vakıa"
+          },
+          "autoScroll": {
+            "title": "Otomatik kaydırma",
+            "desc": "Okurken hızı ayarlanabilir, eller serbest kaydırma.",
+            "keywords": "kaydırma hızı, eller serbest"
+          },
+          "continueReading": {
+            "title": "Okumaya devam ve okuma geçmişi",
+            "desc": "Kaldığınız yerden devam edin ve son okuduklarınızı görün.",
+            "keywords": "son okunan, devam et, geçmiş"
+          },
+          "favouriteSurahs": {
+            "title": "Favori sureler",
+            "desc": "En çok okuduğunuz sureleri hızlı erişim için sabitleyin.",
+            "keywords": "favoriler, sabitlenmiş, hızlı erişim"
+          },
+          "surahFilters": {
+            "title": "Sure listesi filtreleri ve sıralama",
+            "desc": "Sureleri uzunluğa veya secdeye göre filtreleyin, alfabetik ya da iniş sırasına göre sıralayın.",
+            "keywords": "secde, tilavet secdesi, kronolojik, sırala, filtrele"
+          },
+          "similarVerses": {
+            "title": "Benzer ayetler",
+            "desc": "Okuduğunuz ayete ifade bakımından benzeyen ayetleri eşleşme puanıyla görün.",
+            "keywords": "müteşabihat, benzer ayetler, hafızlık, tekrar"
+          },
+          "scripts": {
+            "title": "Birden çok Arapça hat",
+            "desc": "Osmanî Hafs, Indopak ve KFQPC (v1, v2 ve v4).",
+            "keywords": "yazı tipi, hat, indopak, osmani, medine"
+          },
+          "tajweed": {
+            "title": "Tecvid renkleri",
+            "desc": "Desteklenen hatlarda med, gunne, kalkale ve tefhim dahil renkli tecvid kuralları.",
+            "keywords": "tecvid, tecvidli, renkli, gunne, kalkale, med, kurallar, tecvit, tecvitli"
+          },
+          "textSize": {
+            "title": "Ayarlanabilir yazı boyutu",
+            "desc": "Arapça ve meal yazı boyutlarını ayrı ayrı değiştirin.",
+            "keywords": "yazı boyutu, büyük yazı, yakınlaştır"
+          },
+          "darkMode": {
+            "title": "Karanlık mod",
+            "desc": "Açık, koyu veya sistem ayarına göre.",
+            "keywords": "gece modu, koyu tema, siyah tema"
+          },
+          "themeColors": {
+            "title": "{themeColors} tema rengi ve dinamik renk",
+            "desc": "AMOLED siyah dahil bir renk teması seçin veya duvar kâğıdınızın renklerine uyumlayın.",
+            "keywords": "amoled, material you, vurgu rengi, kişiselleştirme"
+          },
+          "fullscreen": {
+            "title": "Tam ekran okuma",
+            "desc": "Dikkat dağıtmadan okumak için araç çubuklarını gizleyin.",
+            "keywords": "sürükleyici, dikkat dağıtmayan, odak"
+          },
+          "keepScreenOn": {
+            "title": "Okurken ekranı açık tut",
+            "desc": "Okuyucu açıkken ekranın kapanmasını önler.",
+            "keywords": "ekran zaman aşımı, ekran açık kalsın"
+          },
+          "appLanguages": {
+            "title": "{appLanguages} dilde uygulama",
+            "desc": "Uygulama arayüzünü kendi dilinizde kullanın.",
+            "keywords": "arayüz dili, yerelleştirme"
+          },
+          "searchTranslations": {
+            "title": "Meallerde arama",
+            "desc": "İndirdiğiniz meallerde kelime arayın.",
+            "keywords": "ara, kelime, konu"
+          },
+          "searchArabic": {
+            "title": "Arapça metinde arama",
+            "desc": "Kur'an'ın Arapça metninde kelime arayın.",
+            "keywords": "arapça arama, ayet bul, anahtar kelime"
+          },
+          "voiceSearch": {
+            "title": "Sesli arama",
+            "desc": "Yazmak yerine aramanızı söyleyin.",
+            "keywords": "ses, mikrofon, konuş"
+          },
+          "matchModes": {
+            "title": "Herhangi bir kelime, tüm kelimeler veya tam ifade",
+            "desc": "Arama terimlerinin nasıl eşleşeceğini seçin.",
+            "keywords": "tam eşleşme, ifade arama, gelişmiş arama"
+          },
+          "directReference": {
+            "title": "Aramadan ayet açma",
+            "desc": "Doğrudan gitmek veya tefsirini açmak için 2:255 ya da Cüz 30 gibi bir referans yazın.",
+            "keywords": "referans, ayet numarası, hızlı aç"
+          },
+          "searchHistory": {
+            "title": "Arama geçmişi",
+            "desc": "Son aramalarınızı görün ve istediğiniz zaman temizleyin.",
+            "keywords": "son aramalar, geçmişi temizle"
+          },
+          "bookmarks": {
+            "title": "Yer imleri",
+            "desc": "Tek bir ayeti veya bir ayet aralığını yer imlerine ekleyin.",
+            "keywords": "ayet kaydet, işaretle"
+          },
+          "bookmarkNotes": {
+            "title": "Yer imlerine notlar",
+            "desc": "Herhangi bir yer imine kendi notunuzu ekleyin.",
+            "keywords": "notlar, tefekkür, günlük"
+          },
+          "collections": {
+            "title": "Ayet koleksiyonları",
+            "desc": "Ayetleri kendi rengi ve simgesi olan adlandırılmış koleksiyonlarda toplayın.",
+            "keywords": "klasörler, listeler, düzenle, gruplar"
+          },
+          "collectionNotes": {
+            "title": "Koleksiyondaki ayetlere notlar",
+            "desc": "Koleksiyondaki her ayete not ekleyin.",
+            "keywords": "notlar, tefekkür"
+          },
+          "duas": {
+            "title": "Kur'an'dan dualar",
+            "desc": "Kur'an'da geçen duaları inceleyin.",
+            "keywords": "dua, rabbena, yakarış"
+          },
+          "prophets": {
+            "title": "Kur'an'da peygamberler",
+            "desc": "Her peygamberin anıldığı ayetleri bulun.",
+            "keywords": "peygamberler, kıssalar, musa, ibrahim, isa, yusuf"
+          },
+          "solutions": {
+            "title": "Kur'an'dan çözümler",
+            "desc": "Günlük sorunlar ve duygular etrafında gruplanmış ayetler.",
+            "keywords": "rehberlik, kaygı, üzüntü, yardım, duygular"
+          },
+          "etiquette": {
+            "title": "Kur'an'da adab",
+            "desc": "Görgü ve davranışla ilgili ayetler.",
+            "keywords": "adab, ahlak, görgü, davranış"
+          },
+          "majorSins": {
+            "title": "Kur'an'da büyük günahlar",
+            "desc": "Büyük günahlarla ilgili ayetler.",
+            "keywords": "kebair, günahlar, haram"
+          },
+          "science": {
+            "title": "Kur'an ve bilim",
+            "desc": "Bilimsel konularla ilgili ayetler, kaynaklarıyla birlikte.",
+            "keywords": "bilimsel mucizeler, astronomi, embriyoloji"
+          },
+          "ontology": {
+            "title": "Ontoloji gezgini",
+            "desc": "Kur'an'daki kavramları ve aralarındaki bağlantıları keşfedin.",
+            "keywords": "kavramlar, bilgi grafiği, ilişkiler, araştırma"
+          },
+          "topics": {
+            "title": "Temaya göre konular",
+            "desc": "Konuya göre gruplanmış ayetlere göz atın.",
+            "keywords": "konular, dizin, kategoriler"
+          },
+          "shareText": {
+            "title": "Ayetleri metin olarak paylaşma",
+            "desc": "Bir ayeti veya aralığı seçtiğiniz meallerle, Arapça metin, dipnotlar ve WhatsApp biçimiyle paylaşın.",
+            "keywords": "kopyala, paylaş, whatsapp, ayet gönder"
+          },
+          "shareImage": {
+            "title": "Ayetleri görsel olarak paylaşma",
+            "desc": "Bir şablondan ayet görseli oluşturun ve neyi göstereceğini seçin.",
+            "keywords": "görsel, resim, instagram, durum, hikaye, duvar kâğıdı"
+          },
+          "exportImport": {
+            "title": "Verilerinizi dışa ve içe aktarın",
+            "desc": "Yer imlerini, koleksiyonları ve ayarları bir dosyayla başka bir telefona taşıyın.",
+            "keywords": "yedek, geri yükle, aktar, yeni telefon"
+          },
+          "autoBackup": {
+            "title": "Otomatik yedekleme",
+            "desc": "Yer imlerini, koleksiyonları ve ayarları seçtiğiniz bir dosyaya yaklaşık günde bir kez kaydedin.",
+            "keywords": "otomatik yedek, günlük yedek"
+          },
+          "cloudSync": {
+            "title": "Cihazlar arası bulut senkronizasyonu",
+            "desc": "Hesap olmadığı için mevcut değil. Bunun yerine dışa/içe aktarma veya otomatik yedeklemeyi kullanın.",
+            "keywords": "senkronizasyon, google drive, bulut, birden fazla cihaz"
+          },
+          "storageCleanup": {
+            "title": "Depolama temizliği",
+            "desc": "Yer açmak için kullanılmayan mealleri, tilavetleri, hatları ve tefsirleri silin.",
+            "keywords": "yer aç, indirilenleri sil, önbelleği temizle"
+          },
+          "downloadSource": {
+            "title": "Alternatif indirme kaynağı",
+            "desc": "Biri yavaş veya engelliyse Kur'an verileri için başka bir sunucuya geçin.",
+            "keywords": "yansı, sunucu, engelli, yavaş indirme"
+          },
+          "votd": {
+            "title": "Günün Ayeti",
+            "desc": "Uygulamanın ana ekranında her gün yeni bir ayet.",
+            "keywords": "günlük ayet"
+          },
+          "dailyReminder": {
+            "title": "Günlük ayet hatırlatıcısı",
+            "desc": "Her gün bir ayet içeren bildirim alın. Kapatabilirsiniz.",
+            "keywords": "bildirim, uyarı, hatırlatıcı"
+          },
+          "votdWidget": {
+            "title": "Günün Ayeti widget'ı",
+            "desc": "Her gün yeni bir ayet gösteren ana ekran widget'ı.",
+            "keywords": "widget, ana ekran, araç"
+          },
+          "playerWidget": {
+            "title": "Tilavet oynatıcı widget'ı",
+            "desc": "Kur'an tilavetini ana ekranınızdan kontrol edin.",
+            "keywords": "widget, ana ekran, ses kontrolleri"
+          },
+          "prayerTimes": {
+            "title": "Namaz vakitleri veya kıble",
+            "desc": "Dahil değil. QuranApp, Kur'an'ı okumaya, dinlemeye ve incelemeye odaklanır.",
+            "keywords": "namaz, namaz vakti, ezan vakti, kıble pusulası, vakit"
+          },
+          "androidAuto": {
+            "title": "Android Auto",
+            "desc": "Tilavetleri arabanızın ekranından oynatın ve kontrol edin.",
+            "keywords": "araba, araç, sürüş, carplay"
+          },
+          "casting": {
+            "title": "Chromecast veya yayınlama",
+            "desc": "Henüz yok. Tilavetler uygulamadan TV'ye veya akıllı hoparlöre yayınlanamaz.",
+            "keywords": "yayınla, cast, tv, televizyon, google home, akıllı hoparlör"
+          },
+          "quranComLinks": {
+            "title": "quran.com bağlantılarını uygulamada açma",
+            "desc": "quran.com'daki ayet, sure, cüz ve sure bilgisi bağlantıları doğrudan QuranApp'te açılır.",
+            "keywords": "derin bağlantı, url, birlikte aç, quran.com, link"
+          },
+          "singleVerse": {
+            "title": "Tek ayet çalma",
+            "desc": "Ayet seçeneklerinden istediğiniz ayetten tilaveti başlatın.",
+            "keywords": "ayet dinle, buradan oku"
+          },
+          "verseGroupSize": {
+            "title": "Mealden önceki ayet sayısı",
+            "desc": "Meal sesi başlamadan önce kaç ayet okunacağını seçin.",
+            "keywords": "grup boyutu, ses sırası, ayetlerden sonra meal"
+          },
+          "verseSyncToggle": {
+            "title": "Ayet senkronizasyonunu açma veya kapatma",
+            "desc": "Okuyucunun okunan ayeti takip edip etmeyeceğini seçin.",
+            "keywords": "otomatik takip, senkron, kaydırmayı durdur"
+          },
+          "mediaControls": {
+            "title": "Bildirim ve kilit ekranı kontrolleri",
+            "desc": "Tilaveti bildirimden, kilit ekranından veya kulaklıktan oynatın, duraklatın, atlayın.",
+            "keywords": "medya kontrolleri, kulaklık tuşları, bluetooth, kilit ekranı"
+          },
+          "headsetPause": {
+            "title": "Kulaklık çıkarılınca duraklatma",
+            "desc": "Kulaklığı çıkardığınızda tilavet otomatik olarak duraklar.",
+            "keywords": "kulaklık, çıkarma, otomatik duraklatma"
+          },
+          "sleepTimer": {
+            "title": "Uyku zamanlayıcısı",
+            "desc": "Henüz yok. Sure bitince oynatmayı durdurmak için sure sonu ayarlarını kullanın.",
+            "keywords": "zamanlayıcı, otomatik durdur, uyumadan önce"
+          },
+          "tafsirNav": {
+            "title": "Sonraki ve önceki tefsir",
+            "desc": "Tefsiri kapatmadan sonraki veya önceki ayetin tefsirine geçin.",
+            "keywords": "tefsir gezinme, sonraki ayet tefsiri"
+          },
+          "tafsirTextSize": {
+            "title": "Tefsir yazı boyutu",
+            "desc": "Tefsir metnini büyütün veya küçültün.",
+            "keywords": "tefsir yazı tipi boyutu, büyük tefsir"
+          },
+          "sectionMarkers": {
+            "title": "Sayfa, rükû, rub ve menzil işaretleri",
+            "desc": "Okurken her sayfanın, rükûnun, rubun (çeyrek hizb) ve menzilin nerede bittiğini görün.",
+            "keywords": "rüku, rub'ul hizb, menzil, sayfa sonu, işaretler"
+          },
+          "prevNextNav": {
+            "title": "Sonraki ve önceki sure, cüz veya hizb",
+            "desc": "Okuyucudan sonraki veya önceki sureye, cüze ya da hizbe geçin.",
+            "keywords": "sonraki sure, önceki sure, sonraki cüz"
+          },
+          "startTab": {
+            "title": "Başlangıç sekmesini seçme",
+            "desc": "Uygulamanın hangi sekmeyle açılacağını seçin.",
+            "keywords": "varsayılan sekme, ana ekran, açılış ekranı"
+          },
+          "khatmPlanner": {
+            "title": "Hatim planlayıcı veya okuma hedefleri",
+            "desc": "Henüz yok. Okumaya devam et ve okuma geçmişi kaldığınız yeri tutar.",
+            "keywords": "hatim, hatm, okuma planı, günlük hedef, seri, takip"
+          },
+          "amoled": {
+            "title": "AMOLED siyah tema",
+            "desc": "OLED ekranlar için tamamen siyah tema.",
+            "keywords": "saf siyah, oled, pil"
+          },
+          "dynamicColor": {
+            "title": "Dinamik renk (Material You)",
+            "desc": "Uygulama renklerini duvar kâğıdınıza uydurun.",
+            "keywords": "material you, duvar kağıdı renkleri, monet"
+          },
+          "copyVerse": {
+            "title": "Ayet kopyalama",
+            "desc": "Bir ayeti veya ayet aralığını mealleriyle kopyalayıp istediğiniz yere yapıştırın.",
+            "keywords": "metin kopyala, pano, yapıştır"
+          },
+          "exportSelective": {
+            "title": "Dışa aktarılacakları seçme",
+            "desc": "Yalnızca ayarları, yer işaretlerini veya koleksiyonları dışa/içe aktarın.",
+            "keywords": "kısmi yedek, seçili dışa aktarma"
+          },
+          "clearHistory": {
+            "title": "Okuma ve arama geçmişini temizleme",
+            "desc": "Okuma veya arama geçmişinizi istediğiniz zaman silin.",
+            "keywords": "geçmişi sil, gizlilik, son okunanları temizle"
+          },
+          "wifiOnly": {
+            "title": "Yalnızca Wi-Fi ile indirme",
+            "desc": "Henüz yok. İndirmeler o anki bağlantıyı kullanır.",
+            "keywords": "wifi, mobil veri, hücresel, kota"
+          },
+          "hadith": {
+            "title": "Hadis kitapları",
+            "desc": "QuranApp'te yok. Yine AlfaazPlus'ın SunnahApp uygulaması hadis için tasarlandı.",
+            "keywords": "buhari, müslim, sünnet, hadis",
+            "linkText": "SunnahApp'i ziyaret edin"
+          },
+          "tasbih": {
+            "title": "Tesbih sayacı",
+            "desc": "Dahil değil. QuranApp, Kur'an okuma, dinleme ve inceleme üzerine odaklanır.",
+            "keywords": "zikir, sayaç, tesbih, dijital tesbih"
+          },
+          "onboarding": {
+            "title": "Rehberli kurulum",
+            "desc": "İlk açılışta dilinizi, temanızı, meallerinizi ve tefsirinizi seçin.",
+            "keywords": "ilk açılış, kurulum, hoş geldiniz"
+          },
+          "reportVerse": {
+            "title": "Meal hatası bildirme",
+            "desc": "Bir ayet veya mealdeki sorunu GitHub'da bildirin.",
+            "keywords": "hata, yazım hatası, yanlış meal, geri bildirim",
+            "linkText": "GitHub'da bildirin"
+          },
+          "appLogs": {
+            "title": "Uygulama ve çökme kayıtları",
+            "desc": "Gelişmiş ayarlarda kayıtları görüntüleyin ve bir GitHub kaydına kopyalayın.",
+            "keywords": "çökme, hata raporu, debug, log, kayıt"
+          },
+          "whatsNew": {
+            "title": "Yenilikler",
+            "desc": "Uygulama güncellemesinden sonra nelerin değiştiğini görün.",
+            "keywords": "değişiklik günlüğü, sürüm notları, güncellemeler"
+          },
+          "discord": {
+            "title": "Discord topluluğu",
+            "desc": "Hakkında ekranından Discord'daki QuranApp topluluğuna katılın.",
+            "keywords": "sohbet, topluluk, destek, sunucu",
+            "linkText": "Discord'a katılın"
+          },
+          "matrix": {
+            "title": "Matrix odası",
+            "desc": "Açık ve merkeziyetsiz bir sohbet ağı olan Matrix'teki QuranApp topluluğuna katılın.",
+            "keywords": "sohbet, topluluk, destek, element, merkeziyetsiz",
+            "linkText": "Matrix'e katılın"
+          },
+          "telegram": {
+            "title": "Telegram topluluğu",
+            "desc": "Telegram'daki QuranApp topluluğuna katılın.",
+            "keywords": "sohbet, topluluk, destek, haberler, güncellemeler",
+            "linkText": "Telegram'a katılın"
+          }
+        },
+        "closestMatches": "Tam eşleşme yok. En yakın özellikler şunlar:",
+        "requestLink": "GitHub'da talep edin",
+        "suggestionsLabel": "Deneyin:",
+        "suggestions": [
+          "tecvit",
+          "çevrimdışı ses",
+          "Bengalce meal",
+          "Android Auto",
+          "uyku zamanlayıcısı",
+          "Yunus peygamber"
+        ],
+        "stopwords": "var mi mu ne nasil bir ve ile icin de da bu su uygulama uygulamada ozellik ozelligi yok destekliyor mevcut kullan kullanabilir miyim",
+        "generated": {
+          "translationTitle": "Meal: %language",
+          "translationDesc": "%n mevcut: %names",
+          "tafsirTitle": "Tefsir: %language",
+          "tafsirDesc": "%n mevcut: %names",
+          "audioTitle": "Meal sesi: %language",
+          "audioDesc": "Meali sesli dinleyin (%language).",
+          "reciterDesc": "Ayet ayet vurgulamalı %style tilavet.",
+          "reciterDescPlain": "Ayet ayet vurgulamalı tam Kur'an tilaveti.",
+          "wbwTitle": "Kelime kelime: %language",
+          "wbwDesc": "Kelime anlamları (%language).",
+          "wbwDescTranslit": "Kelime anlamları ve transliterasyon (%language).",
+          "scriptDesc": "Kur'an okumak için Arap yazı seçeneği.",
+          "scriptTajweedDesc": "Renkli tecvitli Arap yazısı.",
+          "appLangTitle": "Uygulama dili: %language",
+          "appLangDesc": "Menüler ve ayarlar: %language.",
+          "prophetDesc": "%name peygamberden bahseden ayetleri bulun.",
+          "prophetKeywords": "peygamber, hz, hazreti"
+        },
+        "ctaButton": "Ara",
+        "ctaBrowse": "Tüm özelliklere göz atın"
+      }
     },
     "screenshots": {
       "title": "QuranApp Ekran Görüntüleri – Android Arayüzü & Karanlık Mod",
@@ -394,9 +1040,7 @@
       "breadcrumb": "SSS",
       "h1": "QuranApp Sık Sorulan Sorular",
       "intro": "Tüm merak edilen sorular ve cevapları.",
-      "keywords": "QuranApp SSS, çevrimdışı Kuran, reklamsız gizlilik, iOS durumu, APK indirme",
-      "linksTitle": "Diğer Rehberleri İnceleyin",
-      "linksDesc": "Ayrıntılı bilgi mi arıyorsunuz? Doğrudan aşağıdaki konuya geçin."
+      "keywords": "QuranApp SSS, çevrimdışı Kuran, reklamsız gizlilik, iOS durumu, APK indirme"
     },
     "adFree": {
       "title": "Reklamsız Kur'an Uygulaması Android | QuranApp",

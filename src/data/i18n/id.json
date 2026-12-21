@@ -230,7 +230,9 @@
     "reportBtn": "Kirim Laporan Bug",
     "githubTitle": "Repositori GitHub",
     "githubDesc": "Lihat kode sumber atau ikut berkontribusi.",
-    "githubBtn": "Kunjungi GitHub"
+    "githubBtn": "Kunjungi GitHub",
+    "communityTitle": "Komunitas",
+    "communityDesc": "Bergabunglah dengan komunitas kami di Discord, Matrix, atau Telegram."
   },
   "privacy": {
     "title": "Kebijakan Privasi",
@@ -287,9 +289,6 @@
     "features": "Fitur",
     "screenshots": "Tangkapan Layar",
     "faq": "FAQ",
-    "adFree": "Tanpa Iklan",
-    "openSource": "Open Source",
-    "offline": "Offline",
     "languagesLabel": "Bahasa:",
     "copyright": "QuranApp oleh AlfaazPlus. Hak cipta dilindungi.",
     "privacy": "Kebijakan Privasi",
@@ -364,7 +363,654 @@
           "desc": "Google Play, IzzyOnDroid (F-Droid), dan APK langsung."
         }
       ],
-      "keywords": "fitur QuranApp, terjemahan Quran, tafsir, Quran offline, mode gelap"
+      "keywords": "fitur QuranApp, terjemahan Quran, tafsir, Quran offline, mode gelap",
+      "finder": {
+        "heading": "Apakah QuranApp Punya Fitur Ini?",
+        "intro": "Cari di antara %n fitur untuk mengetahui dengan pasti apa yang bisa dan tidak bisa dilakukan QuranApp.",
+        "label": "Cari fitur QuranApp",
+        "placeholder": "mis. tajwid, ulang ayat, widget",
+        "clear": "Hapus pencarian",
+        "resultsCount": "Fitur yang cocok: %n",
+        "noMatchTitle": "Tidak ada fitur yang cocok",
+        "noMatchDesc": "QuranApp mungkin belum memiliki fitur ini. Usulkan di GitHub agar dapat dipertimbangkan.",
+        "requestCta": "Minta fitur ini di GitHub",
+        "guideLink": "Baca panduan",
+        "categories": {
+          "privacy": "Privasi & Biaya",
+          "platform": "Platform & Instalasi",
+          "translations": "Terjemahan",
+          "audio": "Tilawah & Audio",
+          "tafsir": "Tafsir",
+          "wordByWord": "Per Kata",
+          "reading": "Membaca & Navigasi",
+          "display": "Khat & Tampilan",
+          "search": "Pencarian",
+          "bookmarks": "Penanda & Koleksi",
+          "study": "Tema dari Al-Qur'an",
+          "sharing": "Berbagi",
+          "data": "Cadangan & Penyimpanan",
+          "reminders": "Pengingat & Widget",
+          "help": "Bantuan & Komunitas",
+          "translationLanguages": "Terjemahan per Bahasa",
+          "tafsirLanguages": "Tafsir per Bahasa",
+          "translationAudio": "Audio Terjemahan per Bahasa",
+          "reciters": "Qari",
+          "wbwLanguages": "Per Kata per Bahasa",
+          "scripts": "Jenis Tulisan Arab",
+          "appLanguages": "Bahasa Aplikasi",
+          "prophets": "Nabi dalam Al-Qur'an"
+        },
+        "items": {
+          "ads": {
+            "title": "Iklan",
+            "desc": "Tidak ada. Tidak ada iklan di mana pun dalam aplikasi.",
+            "keywords": "iklan, bebas iklan, banner, popup"
+          },
+          "inAppPurchases": {
+            "title": "Pembelian dalam aplikasi atau langganan",
+            "desc": "Tidak ada. Semua fitur gratis dan tidak ada yang dikunci di balik pembayaran.",
+            "keywords": "gratis, premium, berbayar, harga, langganan"
+          },
+          "tracking": {
+            "title": "Analitik atau pelacakan",
+            "desc": "Tidak ada. Tanpa analitik, telemetri, atau SDK pelacak, dan data pribadi tidak dikumpulkan maupun dibagikan.",
+            "keywords": "privasi, telemetri, pengumpulan data, pelacak"
+          },
+          "account": {
+            "title": "Akun atau login",
+            "desc": "Tidak diperlukan. Tidak ada login, dan data Anda tetap di perangkat.",
+            "keywords": "masuk, daftar, email, profil"
+          },
+          "sensitivePermissions": {
+            "title": "Izin lokasi, kamera, atau kontak",
+            "desc": "Tidak diminta. Satu-satunya izin adalah notifikasi, untuk pengingat ayat harian.",
+            "keywords": "izin, perizinan, telepon, penyimpanan, mikrofon"
+          },
+          "openSource": {
+            "title": "Sumber terbuka ({license})",
+            "desc": "Seluruh kode sumber terbuka untuk umum di GitHub.",
+            "keywords": "open source, kode sumber, perangkat lunak bebas, kontribusi"
+          },
+          "android": {
+            "title": "Aplikasi Android",
+            "desc": "Berjalan di ponsel dan tablet Android 7.0 atau lebih baru.",
+            "keywords": "hp, ponsel, tablet, samsung, xiaomi"
+          },
+          "noGooglePlay": {
+            "title": "Pasang tanpa Google Play",
+            "desc": "Tersedia di IzzyOnDroid (klien F-Droid) dan sebagai APK langsung dari GitHub.",
+            "keywords": "f-droid, apk, pasang manual, huawei"
+          },
+          "offline": {
+            "title": "Bisa offline",
+            "desc": "Baca, dengarkan, dan pelajari tanpa internet setelah mengunduh yang Anda perlukan.",
+            "keywords": "tanpa internet, mode pesawat, tanpa kuota"
+          },
+          "ios": {
+            "title": "Aplikasi iPhone atau iPad (iOS)",
+            "desc": "Belum tersedia. QuranApp hanya untuk Android; aplikasi iOS sedang direncanakan.",
+            "keywords": "iphone, ipad, apple, app store"
+          },
+          "webDesktop": {
+            "title": "Versi web atau desktop",
+            "desc": "Tidak tersedia. QuranApp adalah aplikasi Android.",
+            "keywords": "browser, situs, windows, mac, linux, pc, komputer, laptop"
+          },
+          "translations": {
+            "title": "{translations} terjemahan dalam {translationLanguages} bahasa",
+            "desc": "Pilih terjemahan dalam banyak bahasa dan unduh hanya yang Anda inginkan.",
+            "keywords": "terjemahan, arti, indonesia, inggris, kemenag"
+          },
+          "multipleTranslations": {
+            "title": "Beberapa terjemahan sekaligus",
+            "desc": "Tampilkan beberapa terjemahan bersama di bawah setiap ayat.",
+            "keywords": "bandingkan terjemahan, berdampingan"
+          },
+          "footnotes": {
+            "title": "Pratinjau catatan kaki",
+            "desc": "Buka catatan kaki terjemahan tanpa meninggalkan ayat.",
+            "keywords": "catatan, penjelasan, keterangan"
+          },
+          "referencedVerses": {
+            "title": "Pratinjau ayat rujukan",
+            "desc": "Buka ayat yang dirujuk terjemahan langsung di tempat Anda membaca.",
+            "keywords": "rujukan, ayat terkait, tautan"
+          },
+          "offlineTranslations": {
+            "title": "Terjemahan offline",
+            "desc": "Terjemahan bisa dipakai tanpa internet setelah diunduh.",
+            "keywords": "unduh terjemahan, tanpa internet"
+          },
+          "customTranslation": {
+            "title": "Impor terjemahan sendiri",
+            "desc": "Tambahkan terjemahan dari file JSON. Aktifkan dulu Mode Pengembang di Pengaturan lanjutan.",
+            "keywords": "terjemahan kustom, impor file, tambah terjemahan"
+          },
+          "hideArabic": {
+            "title": "Sembunyikan teks Arab",
+            "desc": "Matikan teks Arab ayat untuk membaca terjemahan saja.",
+            "keywords": "terjemahan saja, sembunyikan arab"
+          },
+          "reciters": {
+            "title": "{recitations} qari",
+            "desc": "Pilih dari banyak qari, termasuk Mishary Alafasy, Abdul Basit, dan Al-Husary.",
+            "keywords": "tilawah, murottal, qari, audio, sudais, minshawi, mujawwad"
+          },
+          "translationAudio": {
+            "title": "{translationAudio} audio terjemahan",
+            "desc": "Dengarkan terjemahan yang dibacakan dalam beberapa bahasa.",
+            "keywords": "audio terjemahan, dengar arti"
+          },
+          "audioModes": {
+            "title": "Al-Qur'an, terjemahan, atau keduanya",
+            "desc": "Putar Al-Qur'an saja, terjemahan saja, atau keduanya, dan pilih berapa ayat diputar sebelum terjemahan.",
+            "keywords": "mode audio, arab dan terjemahan, kelompok ayat"
+          },
+          "verseRepeat": {
+            "title": "Ulang ayat",
+            "desc": "Ulangi setiap ayat sekali, dua kali, atau berapa pun sebelum lanjut.",
+            "keywords": "ulang, hafalan, menghafal, murojaah, tahfidz"
+          },
+          "surahEnd": {
+            "title": "Ulang atau lanjut di akhir surah",
+            "desc": "Saat surah selesai: berhenti, putar surah berikutnya, atau ulangi surah ini.",
+            "keywords": "ulang surah, putar otomatis, surah berikutnya"
+          },
+          "playbackSpeed": {
+            "title": "Kecepatan putar",
+            "desc": "Perlambat atau percepat audio tilawah.",
+            "keywords": "lambat, cepat, kecepatan"
+          },
+          "verseSync": {
+            "title": "Sorotan ayat dan ikuti otomatis",
+            "desc": "Ayat yang sedang dibaca disorot dan tampilan bergulir mengikuti audio.",
+            "keywords": "sorot, sinkron, ikuti bacaan"
+          },
+          "spotlight": {
+            "title": "Mode Spotlight",
+            "desc": "Pemutar layar penuh yang fokus menampilkan ayat yang sedang dibaca.",
+            "keywords": "pemutar, fokus, layar penuh"
+          },
+          "backgroundPlayback": {
+            "title": "Putar di latar belakang",
+            "desc": "Tetap mendengarkan saat layar mati atau saat memakai aplikasi lain.",
+            "keywords": "layar mati, layar kunci, kontrol media"
+          },
+          "offlineAudio": {
+            "title": "Unduh audio untuk offline",
+            "desc": "Unduh satu surah atau semua surah seorang qari dan dengarkan tanpa internet.",
+            "keywords": "unduh murottal, download mp3, dengar offline"
+          },
+          "tafsirs": {
+            "title": "{tafsirs} tafsir dalam {tafsirLanguages} bahasa",
+            "desc": "Baca tafsir di samping ayat, termasuk Ibnu Katsir.",
+            "keywords": "tafsir, penjelasan, ibnu katsir"
+          },
+          "offlineTafsir": {
+            "title": "Tafsir offline",
+            "desc": "Tafsir bisa dipakai tanpa internet setelah diunduh.",
+            "keywords": "unduh tafsir, tanpa internet"
+          },
+          "multiVerseTafsir": {
+            "title": "Tafsir per kelompok ayat",
+            "desc": "Tafsir yang mencakup beberapa ayat ditampilkan bersama sebagai satu bagian.",
+            "keywords": "beberapa ayat, kelompok, bagian"
+          },
+          "customTafsir": {
+            "title": "Impor tafsir sendiri",
+            "desc": "Tambahkan tafsir dari file JSON. Aktifkan dulu Mode Pengembang di Pengaturan lanjutan.",
+            "keywords": "tafsir kustom, impor file, tambah tafsir"
+          },
+          "surahInfo": {
+            "title": "Info surah",
+            "desc": "Lihat urutan turun, jenis Makkiyah atau Madaniyah, jumlah ruku, juz, dan halaman tiap surah.",
+            "keywords": "tentang surah, makkiyah, madaniyah, turunnya"
+          },
+          "wbwMeanings": {
+            "title": "Arti per kata dalam {wbwLanguages} bahasa",
+            "desc": "Lihat arti setiap kata Arab.",
+            "keywords": "per kata, belajar bahasa arab, kosakata"
+          },
+          "transliteration": {
+            "title": "Transliterasi",
+            "desc": "Tampilkan cara baca setiap kata dalam huruf Latin, jika tersedia.",
+            "keywords": "latin, cara baca, pelafalan"
+          },
+          "wordAudio": {
+            "title": "Audio pelafalan kata",
+            "desc": "Ketuk kata untuk mendengarnya, dan unduh audio kata untuk dipakai offline.",
+            "keywords": "bacaan kata, pelafalan, dengar"
+          },
+          "wbwDisplay": {
+            "title": "Arti di bawah kata atau di tooltip",
+            "desc": "Pilih apakah arti kata tampil di bawah setiap kata atau saat kata diketuk.",
+            "keywords": "tooltip, popup, antarbaris"
+          },
+          "verseByVerse": {
+            "title": "Mode per ayat",
+            "desc": "Baca setiap ayat dengan terjemahannya tepat di bawahnya.",
+            "keywords": "ayat per ayat, mode baca"
+          },
+          "mushaf": {
+            "title": "Mode halaman mushaf",
+            "desc": "Baca per halaman seperti mushaf cetak dengan jumlah baris yang bisa diatur, atau gulir terus-menerus.",
+            "keywords": "mushaf, halaman, 15 baris, 16 baris, madinah"
+          },
+          "readByDivision": {
+            "title": "Baca per surah, juz, atau hizb",
+            "desc": "Buka Al-Qur'an berdasarkan surah, juz, atau hizb.",
+            "keywords": "juz, hizb, surah, bagian"
+          },
+          "jumpTo": {
+            "title": "Lompat ke ayat atau halaman mana pun",
+            "desc": "Langsung ke ayat, surah, juz, hizb, atau nomor halaman mana pun.",
+            "keywords": "pergi ke, navigasi, nomor ayat, nomor halaman, ayat kursi, yasin, al kahfi, al mulk, ar rahman, al waqiah"
+          },
+          "autoScroll": {
+            "title": "Gulir otomatis",
+            "desc": "Gulir tanpa sentuh dengan kecepatan yang bisa diatur saat membaca.",
+            "keywords": "kecepatan gulir, tanpa sentuh"
+          },
+          "continueReading": {
+            "title": "Lanjutkan membaca & riwayat baca",
+            "desc": "Lanjutkan dari terakhir dibaca dan lihat bacaan terbaru.",
+            "keywords": "terakhir dibaca, lanjut, riwayat"
+          },
+          "favouriteSurahs": {
+            "title": "Surah favorit",
+            "desc": "Sematkan surah yang paling sering Anda baca agar mudah diakses.",
+            "keywords": "favorit, disematkan, akses cepat"
+          },
+          "surahFilters": {
+            "title": "Filter dan urutan daftar surah",
+            "desc": "Saring surah berdasarkan panjang atau sajdah, dan urutkan secara abjad atau urutan turun.",
+            "keywords": "sajdah, sujud tilawah, kronologis, urutkan, saring"
+          },
+          "similarVerses": {
+            "title": "Ayat serupa",
+            "desc": "Lihat ayat dengan redaksi mirip dengan ayat yang Anda baca, beserta skor kecocokan.",
+            "keywords": "mutasyabihat, ayat mirip, hafalan, murojaah"
+          },
+          "scripts": {
+            "title": "Beragam khat Arab",
+            "desc": "Utsmani Hafs, Indopak, dan KFQPC (v1, v2, dan v4).",
+            "keywords": "font, khat, indopak, utsmani, madinah"
+          },
+          "tajweed": {
+            "title": "Warna tajwid",
+            "desc": "Hukum tajwid berwarna pada khat yang didukung, termasuk mad, ghunnah, qalqalah, dan tafkhim.",
+            "keywords": "tajwid, berwarna, ghunnah, qalqalah, mad, hukum"
+          },
+          "textSize": {
+            "title": "Ukuran teks bisa diatur",
+            "desc": "Ubah ukuran teks Arab dan terjemahan secara terpisah.",
+            "keywords": "ukuran huruf, perbesar, teks besar"
+          },
+          "darkMode": {
+            "title": "Mode gelap",
+            "desc": "Terang, gelap, atau ikuti pengaturan sistem.",
+            "keywords": "mode malam, tema gelap, tema hitam"
+          },
+          "themeColors": {
+            "title": "{themeColors} warna tema dan warna dinamis",
+            "desc": "Pilih warna tema, termasuk hitam AMOLED, atau sesuaikan dengan warna wallpaper.",
+            "keywords": "amoled, material you, warna aksen, kustomisasi"
+          },
+          "fullscreen": {
+            "title": "Membaca layar penuh",
+            "desc": "Sembunyikan bilah alat agar membaca tanpa gangguan.",
+            "keywords": "imersif, tanpa gangguan, fokus"
+          },
+          "keepScreenOn": {
+            "title": "Layar tetap menyala saat membaca",
+            "desc": "Mencegah layar mati selama halaman baca terbuka.",
+            "keywords": "batas waktu layar, layar tetap hidup"
+          },
+          "appLanguages": {
+            "title": "Aplikasi dalam {appLanguages} bahasa",
+            "desc": "Gunakan antarmuka aplikasi dalam bahasa Anda.",
+            "keywords": "bahasa antarmuka, lokalisasi"
+          },
+          "searchTranslations": {
+            "title": "Cari di terjemahan",
+            "desc": "Cari kata di seluruh terjemahan yang sudah diunduh.",
+            "keywords": "cari, kata, topik"
+          },
+          "searchArabic": {
+            "title": "Cari di teks Arab",
+            "desc": "Cari kata dalam teks Arab Al-Qur'an.",
+            "keywords": "pencarian arab, temukan ayat, kata kunci"
+          },
+          "voiceSearch": {
+            "title": "Pencarian suara",
+            "desc": "Ucapkan pencarian Anda alih-alih mengetiknya.",
+            "keywords": "suara, mikrofon, bicara"
+          },
+          "matchModes": {
+            "title": "Salah satu kata, semua kata, atau frasa persis",
+            "desc": "Pilih cara kata pencarian dicocokkan.",
+            "keywords": "cocok persis, pencarian frasa, pencarian lanjutan"
+          },
+          "directReference": {
+            "title": "Buka ayat dari pencarian",
+            "desc": "Ketik rujukan seperti 2:255 atau Juz 30 untuk langsung ke sana, atau buka tafsirnya.",
+            "keywords": "rujukan, nomor ayat, buka cepat"
+          },
+          "searchHistory": {
+            "title": "Riwayat pencarian",
+            "desc": "Lihat pencarian terbaru dan hapus kapan saja.",
+            "keywords": "pencarian terbaru, hapus riwayat"
+          },
+          "bookmarks": {
+            "title": "Penanda",
+            "desc": "Tandai satu ayat atau rentang ayat.",
+            "keywords": "bookmark, simpan ayat, tandai"
+          },
+          "bookmarkNotes": {
+            "title": "Catatan pada penanda",
+            "desc": "Tambahkan catatan Anda sendiri ke penanda mana pun.",
+            "keywords": "catatan, tadabbur, renungan, jurnal"
+          },
+          "collections": {
+            "title": "Koleksi ayat",
+            "desc": "Kelompokkan ayat dalam koleksi bernama dengan warna dan ikon sendiri.",
+            "keywords": "folder, daftar, atur, kelompok"
+          },
+          "collectionNotes": {
+            "title": "Catatan pada ayat koleksi",
+            "desc": "Tambahkan catatan ke setiap ayat dalam koleksi.",
+            "keywords": "catatan, tadabbur, renungan"
+          },
+          "duas": {
+            "title": "Doa dari Al-Qur'an",
+            "desc": "Jelajahi doa-doa yang terdapat dalam Al-Qur'an.",
+            "keywords": "doa, rabbana, permohonan"
+          },
+          "prophets": {
+            "title": "Para nabi dalam Al-Qur'an",
+            "desc": "Temukan ayat yang menyebut setiap nabi.",
+            "keywords": "nabi, kisah, musa, ibrahim, isa, yusuf"
+          },
+          "solutions": {
+            "title": "Solusi dari Al-Qur'an",
+            "desc": "Ayat yang dikelompokkan seputar masalah dan perasaan sehari-hari.",
+            "keywords": "petunjuk, cemas, sedih, bantuan, perasaan"
+          },
+          "etiquette": {
+            "title": "Adab dalam Al-Qur'an",
+            "desc": "Ayat tentang adab dan perilaku.",
+            "keywords": "adab, akhlak, sopan santun, perilaku"
+          },
+          "majorSins": {
+            "title": "Dosa besar dalam Al-Qur'an",
+            "desc": "Ayat tentang dosa-dosa besar.",
+            "keywords": "dosa besar, kabair, haram"
+          },
+          "science": {
+            "title": "Al-Qur'an dan sains",
+            "desc": "Ayat yang berkaitan dengan topik ilmiah, beserta rujukannya.",
+            "keywords": "mukjizat ilmiah, astronomi, embriologi"
+          },
+          "ontology": {
+            "title": "Penjelajah ontologi",
+            "desc": "Jelajahi konsep dalam Al-Qur'an dan keterkaitannya.",
+            "keywords": "konsep, graf, hubungan, riset"
+          },
+          "topics": {
+            "title": "Topik berdasarkan tema",
+            "desc": "Jelajahi ayat yang dikelompokkan berdasarkan topik.",
+            "keywords": "tema, indeks, kategori"
+          },
+          "shareText": {
+            "title": "Bagikan ayat sebagai teks",
+            "desc": "Bagikan satu ayat atau rentang ayat dengan terjemahan pilihan, teks Arab, catatan kaki, dan format WhatsApp.",
+            "keywords": "salin, bagikan, whatsapp, kirim ayat"
+          },
+          "shareImage": {
+            "title": "Bagikan ayat sebagai gambar",
+            "desc": "Buat gambar ayat dari templat dan pilih apa yang ditampilkan.",
+            "keywords": "gambar, foto, instagram, status, story, wallpaper"
+          },
+          "exportImport": {
+            "title": "Ekspor dan impor data",
+            "desc": "Pindahkan penanda, koleksi, dan pengaturan ke ponsel lain lewat file.",
+            "keywords": "cadangan, pulihkan, pindah, hp baru"
+          },
+          "autoBackup": {
+            "title": "Cadangan otomatis",
+            "desc": "Simpan penanda, koleksi, dan pengaturan ke file pilihan Anda, sekitar sekali sehari.",
+            "keywords": "backup otomatis, cadangan harian"
+          },
+          "cloudSync": {
+            "title": "Sinkronisasi cloud antarperangkat",
+            "desc": "Tidak tersedia karena tidak ada akun. Gunakan ekspor-impor atau cadangan otomatis.",
+            "keywords": "sinkron, google drive, cloud, banyak perangkat"
+          },
+          "storageCleanup": {
+            "title": "Bersihkan penyimpanan",
+            "desc": "Hapus terjemahan, tilawah, khat, dan tafsir yang tidak dipakai untuk mengosongkan ruang.",
+            "keywords": "kosongkan ruang, hapus unduhan, bersihkan cache"
+          },
+          "downloadSource": {
+            "title": "Sumber unduhan alternatif",
+            "desc": "Beralih ke server lain untuk data Al-Qur'an jika satu server lambat atau diblokir.",
+            "keywords": "mirror, server, diblokir, unduhan lambat"
+          },
+          "votd": {
+            "title": "Ayat Hari Ini",
+            "desc": "Ayat baru di layar beranda setiap hari.",
+            "keywords": "ayat harian"
+          },
+          "dailyReminder": {
+            "title": "Pengingat ayat harian",
+            "desc": "Dapatkan notifikasi berisi ayat setiap hari. Bisa dimatikan.",
+            "keywords": "notifikasi, peringatan, pengingat"
+          },
+          "votdWidget": {
+            "title": "Widget Ayat Hari Ini",
+            "desc": "Widget layar utama yang menampilkan ayat baru setiap hari.",
+            "keywords": "widget, layar utama, beranda"
+          },
+          "playerWidget": {
+            "title": "Widget pemutar tilawah",
+            "desc": "Kendalikan tilawah Al-Qur'an dari layar utama.",
+            "keywords": "widget, layar utama, kontrol audio"
+          },
+          "prayerTimes": {
+            "title": "Jadwal salat atau kiblat",
+            "desc": "Tidak termasuk. QuranApp berfokus pada membaca, mendengarkan, dan mempelajari Al-Qur'an.",
+            "keywords": "salat, sholat, azan, adzan, kompas kiblat"
+          },
+          "androidAuto": {
+            "title": "Android Auto",
+            "desc": "Putar dan kendalikan murattal dari layar mobil Anda.",
+            "keywords": "mobil, menyetir, berkendara, kendaraan, carplay"
+          },
+          "casting": {
+            "title": "Chromecast atau casting",
+            "desc": "Belum tersedia. Murattal belum bisa di-cast ke TV atau speaker pintar dari aplikasi.",
+            "keywords": "cast, tv, google home, speaker pintar, chromecast"
+          },
+          "quranComLinks": {
+            "title": "Buka tautan quran.com di aplikasi",
+            "desc": "Tautan quran.com ke ayat, surah, juz, dan info surah langsung terbuka di QuranApp.",
+            "keywords": "deep link, url, buka dengan, quran.com, tautan"
+          },
+          "singleVerse": {
+            "title": "Putar satu ayat",
+            "desc": "Mulai murattal dari ayat mana pun lewat opsi ayat.",
+            "keywords": "dengar ayat, putar ayat, baca dari sini"
+          },
+          "verseGroupSize": {
+            "title": "Jumlah ayat sebelum terjemahan",
+            "desc": "Pilih berapa ayat yang diputar sebelum audio terjemahannya dimulai.",
+            "keywords": "ukuran grup, urutan audio, terjemahan setelah ayat"
+          },
+          "verseSyncToggle": {
+            "title": "Aktifkan atau matikan sinkronisasi ayat",
+            "desc": "Pilih apakah layar baca mengikuti ayat yang sedang dibacakan.",
+            "keywords": "ikuti otomatis, sinkron, hentikan gulir"
+          },
+          "mediaControls": {
+            "title": "Kontrol di notifikasi dan layar kunci",
+            "desc": "Putar, jeda, dan lewati murattal dari notifikasi, layar kunci, atau headphone.",
+            "keywords": "kontrol media, tombol headset, bluetooth, layar kunci"
+          },
+          "headsetPause": {
+            "title": "Jeda saat headphone dicabut",
+            "desc": "Murattal otomatis dijeda saat headphone dicabut.",
+            "keywords": "headset, earphone, cabut, jeda otomatis"
+          },
+          "sleepTimer": {
+            "title": "Timer tidur",
+            "desc": "Belum tersedia. Gunakan pengaturan akhir surah untuk menghentikan pemutaran saat surah selesai.",
+            "keywords": "pengatur waktu, berhenti otomatis, sebelum tidur"
+          },
+          "tafsirNav": {
+            "title": "Tafsir berikutnya dan sebelumnya",
+            "desc": "Pindah ke tafsir ayat berikutnya atau sebelumnya tanpa menutup tafsir.",
+            "keywords": "navigasi tafsir, tafsir ayat berikutnya"
+          },
+          "tafsirTextSize": {
+            "title": "Ukuran teks tafsir",
+            "desc": "Perbesar atau perkecil teks tafsir.",
+            "keywords": "ukuran huruf tafsir, perbesar tafsir"
+          },
+          "sectionMarkers": {
+            "title": "Penanda halaman, ruku, rubu, dan manzil",
+            "desc": "Lihat akhir setiap halaman, ruku, rubu (seperempat hizb), dan manzil saat membaca.",
+            "keywords": "ruku, rubu hizb, manzil, akhir halaman, penanda"
+          },
+          "prevNextNav": {
+            "title": "Surah, juz, atau hizb berikutnya dan sebelumnya",
+            "desc": "Pindah ke surah, juz, atau hizb berikutnya atau sebelumnya dari layar baca.",
+            "keywords": "surah berikutnya, surah sebelumnya, juz berikutnya"
+          },
+          "startTab": {
+            "title": "Pilih tab awal",
+            "desc": "Pilih tab yang terbuka saat aplikasi dijalankan.",
+            "keywords": "tab default, layar utama, layar awal"
+          },
+          "khatmPlanner": {
+            "title": "Perencana khatam atau target membaca",
+            "desc": "Belum tersedia. Lanjutkan membaca dan riwayat baca menyimpan posisi Anda.",
+            "keywords": "khatam, khataman, rencana baca, target harian, tilawah harian, pelacak"
+          },
+          "amoled": {
+            "title": "Tema hitam AMOLED",
+            "desc": "Tema hitam pekat untuk layar OLED.",
+            "keywords": "hitam pekat, oled, hemat baterai"
+          },
+          "dynamicColor": {
+            "title": "Warna dinamis (Material You)",
+            "desc": "Sesuaikan warna aplikasi dengan wallpaper Anda.",
+            "keywords": "material you, warna wallpaper, monet"
+          },
+          "copyVerse": {
+            "title": "Salin ayat",
+            "desc": "Salin satu ayat atau rentang ayat beserta terjemahannya untuk ditempel di mana saja.",
+            "keywords": "salin teks, papan klip, tempel, copy"
+          },
+          "exportSelective": {
+            "title": "Pilih yang diekspor",
+            "desc": "Ekspor atau impor hanya pengaturan, penanda, atau koleksi.",
+            "keywords": "cadangan sebagian, ekspor terpilih"
+          },
+          "clearHistory": {
+            "title": "Hapus riwayat baca dan pencarian",
+            "desc": "Hapus riwayat baca atau riwayat pencarian kapan saja.",
+            "keywords": "hapus riwayat, privasi, bersihkan terbaru"
+          },
+          "wifiOnly": {
+            "title": "Unduh hanya lewat Wi-Fi",
+            "desc": "Belum tersedia. Unduhan memakai koneksi apa pun yang sedang aktif.",
+            "keywords": "wifi, data seluler, kuota, paket data"
+          },
+          "hadith": {
+            "title": "Kitab hadis",
+            "desc": "Tidak ada di QuranApp. SunnahApp, juga dari AlfaazPlus, dibuat untuk hadis.",
+            "keywords": "bukhari, muslim, sunnah, hadits",
+            "linkText": "Kunjungi SunnahApp"
+          },
+          "tasbih": {
+            "title": "Penghitung tasbih",
+            "desc": "Tidak tersedia. QuranApp berfokus pada membaca, mendengarkan, dan mempelajari Al-Qur'an.",
+            "keywords": "dzikir, zikir, penghitung, tasbih digital"
+          },
+          "onboarding": {
+            "title": "Penyiapan terpandu",
+            "desc": "Saat pertama dibuka, pilih bahasa, tema, terjemahan, dan tafsir Anda.",
+            "keywords": "pertama kali, penyiapan, selamat datang"
+          },
+          "reportVerse": {
+            "title": "Laporkan kesalahan terjemahan",
+            "desc": "Laporkan masalah pada ayat atau terjemahan di GitHub.",
+            "keywords": "kesalahan, salah ketik, terjemahan salah, masukan",
+            "linkText": "Laporkan di GitHub"
+          },
+          "appLogs": {
+            "title": "Log aplikasi dan crash",
+            "desc": "Lihat log di pengaturan lanjutan lalu salin ke issue GitHub.",
+            "keywords": "crash, laporan bug, debug, log"
+          },
+          "whatsNew": {
+            "title": "Yang baru",
+            "desc": "Lihat perubahan setelah aplikasi diperbarui.",
+            "keywords": "changelog, catatan rilis, pembaruan"
+          },
+          "discord": {
+            "title": "Komunitas Discord",
+            "desc": "Gabung komunitas QuranApp di Discord dari layar Tentang.",
+            "keywords": "obrolan, komunitas, dukungan, server",
+            "linkText": "Gabung di Discord"
+          },
+          "matrix": {
+            "title": "Ruang Matrix",
+            "desc": "Gabung komunitas QuranApp di Matrix, jaringan obrolan yang terbuka dan terdesentralisasi.",
+            "keywords": "obrolan, komunitas, dukungan, element, terdesentralisasi",
+            "linkText": "Gabung di Matrix"
+          },
+          "telegram": {
+            "title": "Komunitas Telegram",
+            "desc": "Gabung komunitas QuranApp di Telegram.",
+            "keywords": "obrolan, komunitas, dukungan, kabar, pembaruan",
+            "linkText": "Gabung di Telegram"
+          }
+        },
+        "closestMatches": "Tidak ada yang cocok persis. Fitur-fitur ini yang paling mendekati:",
+        "requestLink": "Ajukan di GitHub",
+        "suggestionsLabel": "Coba:",
+        "suggestions": [
+          "tajwid",
+          "audio offline",
+          "terjemahan Bengali",
+          "Android Auto",
+          "timer tidur",
+          "Nabi Yunus"
+        ],
+        "stopwords": "apakah apa ada bisa dapat bisakah saya aku di ke dari dengan untuk yang dan atau ini itu aplikasi fitur cara bagaimana tersedia punya memiliki tidak pakai memakai menggunakan",
+        "generated": {
+          "translationTitle": "Terjemahan bahasa %language",
+          "translationDesc": "%n tersedia: %names",
+          "tafsirTitle": "Tafsir bahasa %language",
+          "tafsirDesc": "%n tersedia: %names",
+          "audioTitle": "Audio terjemahan bahasa %language",
+          "audioDesc": "Dengarkan terjemahan yang dibacakan dalam bahasa %language.",
+          "reciterDesc": "Bacaan %style dengan sorotan ayat demi ayat.",
+          "reciterDescPlain": "Bacaan Al-Qur'an lengkap dengan sorotan ayat demi ayat.",
+          "wbwTitle": "Per kata dalam bahasa %language",
+          "wbwDesc": "Arti kata dalam bahasa %language.",
+          "wbwDescTranslit": "Arti kata dan transliterasi dalam bahasa %language.",
+          "scriptDesc": "Pilihan tulisan Arab untuk membaca Al-Qur'an.",
+          "scriptTajweedDesc": "Tulisan Arab dengan tajwid berwarna.",
+          "appLangTitle": "Aplikasi dalam bahasa %language",
+          "appLangDesc": "Menu dan pengaturan dalam bahasa %language.",
+          "prophetDesc": "Temukan ayat-ayat yang menyebut %name.",
+          "prophetKeywords": "nabi, rasul"
+        },
+        "ctaButton": "Cari",
+        "ctaBrowse": "Lihat semua fitur"
+      }
     },
     "screenshots": {
       "title": "Tangkapan Layar QuranApp – UI Android & Mode Gelap",
@@ -394,9 +1040,7 @@
       "breadcrumb": "FAQ",
       "h1": "Pertanyaan Umum tentang QuranApp",
       "intro": "Jawaban mengenai penggunaan offline, privasi, APK, dan dukungan platform.",
-      "keywords": "FAQ QuranApp, Quran offline, privasi tanpa iklan, status iOS, unduh APK",
-      "linksTitle": "Jelajahi Panduan Lainnya",
-      "linksDesc": "Mencari panduan lengkap? Pilih topik langsung di bawah ini."
+      "keywords": "FAQ QuranApp, Quran offline, privasi tanpa iklan, status iOS, unduh APK"
     },
     "adFree": {
       "title": "Aplikasi Al-Qur'an Tanpa Iklan untuk Android | QuranApp",

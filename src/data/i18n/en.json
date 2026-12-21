@@ -230,7 +230,9 @@
     "reportBtn": "Submit Bug Report",
     "githubTitle": "GitHub Repository",
     "githubDesc": "View the source code or contribute to the project.",
-    "githubBtn": "Visit GitHub"
+    "githubBtn": "Visit GitHub",
+    "communityTitle": "Community",
+    "communityDesc": "Join our community on Discord, Matrix, or Telegram."
   },
   "privacy": {
     "title": "Privacy Policy",
@@ -287,9 +289,6 @@
     "features": "Features",
     "screenshots": "Screenshots",
     "faq": "FAQ",
-    "adFree": "Ad-Free",
-    "openSource": "Open Source",
-    "offline": "Offline",
     "languagesLabel": "Languages:",
     "copyright": "QuranApp by AlfaazPlus. All rights reserved.",
     "privacy": "Privacy Policy",
@@ -364,7 +363,654 @@
           "desc": "Google Play, IzzyOnDroid (F-Droid), and direct APK."
         }
       ],
-      "keywords": "QuranApp features, offline Quran, Quran translations, tafsir app, word by word Quran, dark mode Quran"
+      "keywords": "QuranApp features, offline Quran, Quran translations, tafsir app, word by word Quran, dark mode Quran",
+      "finder": {
+        "heading": "Does QuranApp Have It?",
+        "intro": "Search %n features to see exactly what QuranApp can and can't do.",
+        "label": "Search QuranApp features",
+        "placeholder": "e.g. tajweed, repeat verse, widget",
+        "clear": "Clear search",
+        "resultsCount": "Matching features: %n",
+        "noMatchTitle": "No matching feature found",
+        "noMatchDesc": "QuranApp may not have this yet. Suggest it on GitHub so it can be considered.",
+        "requestCta": "Request this feature on GitHub",
+        "guideLink": "Read the guide",
+        "categories": {
+          "privacy": "Privacy & Cost",
+          "platform": "Platforms & Install",
+          "translations": "Translations",
+          "audio": "Recitation & Audio",
+          "tafsir": "Tafsir",
+          "wordByWord": "Word by Word",
+          "reading": "Reading & Navigation",
+          "display": "Script & Appearance",
+          "search": "Search",
+          "bookmarks": "Bookmarks & Collections",
+          "study": "Themes from the Quran",
+          "sharing": "Sharing",
+          "data": "Backup & Storage",
+          "reminders": "Reminders & Widgets",
+          "help": "Help & Community",
+          "translationLanguages": "Translations by Language",
+          "tafsirLanguages": "Tafsir by Language",
+          "translationAudio": "Translation Audio by Language",
+          "reciters": "Reciters",
+          "wbwLanguages": "Word by Word by Language",
+          "scripts": "Arabic Scripts",
+          "appLanguages": "App Languages",
+          "prophets": "Prophets in the Quran"
+        },
+        "items": {
+          "ads": {
+            "title": "Ads",
+            "desc": "None. There are no ads anywhere in the app.",
+            "keywords": "advertisements, ad-free, banners, popups"
+          },
+          "inAppPurchases": {
+            "title": "In-app purchases or subscriptions",
+            "desc": "None. Every feature is free and nothing is locked behind a payment.",
+            "keywords": "free, premium, pro, paywall, price, cost, paid"
+          },
+          "tracking": {
+            "title": "Analytics or tracking",
+            "desc": "None. No analytics, telemetry, or tracking SDKs, and personal data is neither collected nor shared.",
+            "keywords": "privacy, telemetry, data collection, spyware"
+          },
+          "account": {
+            "title": "Account or sign-in",
+            "desc": "Not required. There is no sign-in, and your data stays on your device.",
+            "keywords": "login, sign up, register, email, profile"
+          },
+          "sensitivePermissions": {
+            "title": "Location, camera, or contacts permissions",
+            "desc": "Not requested. The only permission is notifications, for the daily verse reminder.",
+            "keywords": "permissions, phone, storage, microphone, privacy"
+          },
+          "openSource": {
+            "title": "Open source ({license})",
+            "desc": "The full source code is public on GitHub.",
+            "keywords": "github, source code, gpl, foss, free software, contribute"
+          },
+          "android": {
+            "title": "Android app",
+            "desc": "Runs on Android 7.0 and newer phones and tablets.",
+            "keywords": "phone, tablet, samsung, xiaomi, pixel, apk"
+          },
+          "noGooglePlay": {
+            "title": "Install without Google Play",
+            "desc": "Available on IzzyOnDroid (F-Droid client) and as a direct APK from GitHub.",
+            "keywords": "f-droid, fdroid, izzyondroid, apk, sideload, degoogled, huawei"
+          },
+          "offline": {
+            "title": "Works offline",
+            "desc": "Read, listen, and study without internet after downloading what you need.",
+            "keywords": "no internet, airplane mode, without data"
+          },
+          "ios": {
+            "title": "iPhone or iPad (iOS) app",
+            "desc": "Not available yet. QuranApp is Android only; an iOS app is planned.",
+            "keywords": "iphone, ipad, apple, app store"
+          },
+          "webDesktop": {
+            "title": "Web or desktop version",
+            "desc": "Not available. QuranApp is an Android app.",
+            "keywords": "browser, website, windows, mac, linux, pc, computer"
+          },
+          "translations": {
+            "title": "{translations} translations in {translationLanguages} languages",
+            "desc": "Pick translations in many languages and download only the ones you want.",
+            "keywords": "translation, meaning, english, urdu, french, indonesian"
+          },
+          "multipleTranslations": {
+            "title": "Several translations at once",
+            "desc": "Show multiple translations together under each verse.",
+            "keywords": "compare translations, side by side, parallel"
+          },
+          "footnotes": {
+            "title": "Footnote previews",
+            "desc": "Open a translation's footnotes without leaving the verse.",
+            "keywords": "notes, commentary, explanation"
+          },
+          "referencedVerses": {
+            "title": "Referenced verse previews",
+            "desc": "Open verses that a translation refers to, right where you are reading.",
+            "keywords": "cross reference, related verses, links"
+          },
+          "offlineTranslations": {
+            "title": "Offline translations",
+            "desc": "Translations work without internet once downloaded.",
+            "keywords": "download translation, no internet"
+          },
+          "customTranslation": {
+            "title": "Import your own translation",
+            "desc": "Add a translation from a JSON file. Turn on Developer mode in Advanced settings first.",
+            "keywords": "custom translation, json, import file, add translation"
+          },
+          "hideArabic": {
+            "title": "Hide the Arabic text",
+            "desc": "Turn off the Arabic verse text to read translations only.",
+            "keywords": "translation only, hide arabic, remove arabic"
+          },
+          "reciters": {
+            "title": "{recitations} reciters",
+            "desc": "Choose from many reciters, including Mishary Alafasy, Abdul Basit, and Al-Husary.",
+            "keywords": "recitation, qari, audio, sudais, minshawi, murattal, mujawwad"
+          },
+          "translationAudio": {
+            "title": "{translationAudio} translation audio tracks",
+            "desc": "Listen to the translation read aloud in several languages.",
+            "keywords": "translation recitation, audio translation, listen meaning"
+          },
+          "audioModes": {
+            "title": "Quran, translation, or both",
+            "desc": "Play only the Quran, only the translation, or both, and choose how many verses play before the translation.",
+            "keywords": "audio mode, arabic and translation, verse group"
+          },
+          "verseRepeat": {
+            "title": "Verse repeat",
+            "desc": "Repeat each verse once, twice, or any number of times before moving on.",
+            "keywords": "loop, repeat, hifz, memorize, memorization"
+          },
+          "surahEnd": {
+            "title": "Repeat or continue at surah end",
+            "desc": "When a surah ends, stop, play the next surah, or repeat the current one.",
+            "keywords": "repeat surah, autoplay, continuous playback, next chapter"
+          },
+          "playbackSpeed": {
+            "title": "Playback speed",
+            "desc": "Slow down or speed up recitation audio.",
+            "keywords": "slow, fast, speed, tempo"
+          },
+          "verseSync": {
+            "title": "Verse highlighting and auto-follow",
+            "desc": "The verse being recited is highlighted and the reader scrolls along with the audio.",
+            "keywords": "highlight, sync, follow along, karaoke"
+          },
+          "spotlight": {
+            "title": "Spotlight mode",
+            "desc": "A focused full-screen player that shows the verse being recited.",
+            "keywords": "player, focus, full screen player"
+          },
+          "backgroundPlayback": {
+            "title": "Background playback",
+            "desc": "Keep listening with the screen off or while using other apps.",
+            "keywords": "screen off, lock screen, media controls, notification player"
+          },
+          "offlineAudio": {
+            "title": "Offline audio downloads",
+            "desc": "Download single surahs or every chapter for a reciter and listen without internet.",
+            "keywords": "download recitation, download mp3, offline listening"
+          },
+          "tafsirs": {
+            "title": "{tafsirs} tafsirs in {tafsirLanguages} languages",
+            "desc": "Read commentary alongside the verses, including Ibn Kathir.",
+            "keywords": "tafseer, commentary, exegesis, ibn kathir, explanation"
+          },
+          "offlineTafsir": {
+            "title": "Offline tafsir",
+            "desc": "Tafsirs work without internet once downloaded.",
+            "keywords": "download tafsir, no internet"
+          },
+          "multiVerseTafsir": {
+            "title": "Tafsir for verse passages",
+            "desc": "Commentary that covers several verses is shown together as one passage.",
+            "keywords": "multiple verses, passage, group"
+          },
+          "customTafsir": {
+            "title": "Import your own tafsir",
+            "desc": "Add a tafsir from a JSON file. Turn on Developer mode in Advanced settings first.",
+            "keywords": "custom tafsir, json, import file, add tafsir"
+          },
+          "surahInfo": {
+            "title": "Surah information",
+            "desc": "See each surah's revelation order, Meccan or Medinan type, rukus, juz, and pages.",
+            "keywords": "about surah, chapter info, makki, madani, revelation"
+          },
+          "wbwMeanings": {
+            "title": "Word-by-word meanings in {wbwLanguages} languages",
+            "desc": "See the meaning of each Arabic word.",
+            "keywords": "word by word, wbw, learn arabic, vocabulary"
+          },
+          "transliteration": {
+            "title": "Transliteration",
+            "desc": "Show how each word is pronounced in Latin letters, where available.",
+            "keywords": "pronunciation, roman, english letters, reading help"
+          },
+          "wordAudio": {
+            "title": "Word pronunciation audio",
+            "desc": "Tap a word to hear it, and download word audio for offline use.",
+            "keywords": "word recitation, pronunciation, listen word"
+          },
+          "wbwDisplay": {
+            "title": "Word meaning below the word or in a tooltip",
+            "desc": "Choose whether word meanings sit under each word or appear when you tap it.",
+            "keywords": "tooltip, popup, inline, interlinear"
+          },
+          "verseByVerse": {
+            "title": "Verse-by-verse mode",
+            "desc": "Read each verse with its translations directly below.",
+            "keywords": "ayah by ayah, reading mode, translation view"
+          },
+          "mushaf": {
+            "title": "Mushaf page mode",
+            "desc": "Read page by page like a printed mushaf, with adjustable lines per page, or as a continuous scroll.",
+            "keywords": "mushaf, page view, 15 lines, 16 lines, madani, printed quran"
+          },
+          "readByDivision": {
+            "title": "Read by surah, juz, or hizb",
+            "desc": "Open the Quran by chapter, juz (para), or hizb.",
+            "keywords": "para, sipara, chapter, part, division"
+          },
+          "jumpTo": {
+            "title": "Jump to any verse or page",
+            "desc": "Go straight to any verse, surah, juz, hizb, or page number.",
+            "keywords": "go to, navigate, verse number, page number, ayatul kursi, ayat al kursi, yasin, yaseen, al kahf, al mulk, ar rahman, al waqiah, 2:255"
+          },
+          "autoScroll": {
+            "title": "Auto scroll",
+            "desc": "Hands-free scrolling with adjustable speed while you read.",
+            "keywords": "scroll speed, hands free, teleprompter"
+          },
+          "continueReading": {
+            "title": "Continue reading and read history",
+            "desc": "Resume where you left off and see what you read recently.",
+            "keywords": "last read, resume, history, recent"
+          },
+          "favouriteSurahs": {
+            "title": "Favourite surahs",
+            "desc": "Pin the surahs you read most for quick access.",
+            "keywords": "favorites, starred, pinned, quick access"
+          },
+          "surahFilters": {
+            "title": "Surah list filters and sorting",
+            "desc": "Filter surahs by length or sajda and sort alphabetically or by revelation order.",
+            "keywords": "sajdah, prostration, chronological, sort, filter"
+          },
+          "similarVerses": {
+            "title": "Similar verses",
+            "desc": "See verses with similar wording to the one you are reading, with a match score.",
+            "keywords": "mutashabihat, similar ayahs, hifz, revision"
+          },
+          "scripts": {
+            "title": "Multiple Arabic scripts",
+            "desc": "Uthmani Hafs, Indopak, and KFQPC (v1, v2, and v4).",
+            "keywords": "font, indo pak, naskh, madani, uthmani, kfgqpc"
+          },
+          "tajweed": {
+            "title": "Tajweed colors",
+            "desc": "Color-coded tajweed rules on supported scripts, including madd, ghunna, qalqala, and tafkhim.",
+            "keywords": "tajwid, color coded, ghunnah, qalqalah, madd, rules"
+          },
+          "textSize": {
+            "title": "Adjustable text size",
+            "desc": "Change the Arabic and translation text sizes separately.",
+            "keywords": "font size, bigger text, zoom, large text"
+          },
+          "darkMode": {
+            "title": "Dark mode",
+            "desc": "Light, dark, or follow your system setting.",
+            "keywords": "night mode, black theme, dark theme"
+          },
+          "themeColors": {
+            "title": "{themeColors} theme colors and dynamic color",
+            "desc": "Pick a color theme, including AMOLED black, or match your wallpaper colors.",
+            "keywords": "amoled, material you, accent color, customization"
+          },
+          "fullscreen": {
+            "title": "Full-screen reading",
+            "desc": "Hide the toolbars for distraction-free reading.",
+            "keywords": "immersive, distraction free, focus mode"
+          },
+          "keepScreenOn": {
+            "title": "Keep screen on while reading",
+            "desc": "Stops the screen from turning off while the reader is open.",
+            "keywords": "screen timeout, wake lock, display stays on"
+          },
+          "appLanguages": {
+            "title": "App in {appLanguages} languages",
+            "desc": "Use the app interface in your own language.",
+            "keywords": "interface language, localization, ui language"
+          },
+          "searchTranslations": {
+            "title": "Search translations",
+            "desc": "Search for words across your downloaded translations.",
+            "keywords": "find, word search, topic search"
+          },
+          "searchArabic": {
+            "title": "Search the Arabic text",
+            "desc": "Search for words in the Arabic text of the Quran.",
+            "keywords": "arabic search, find ayah, keyword"
+          },
+          "voiceSearch": {
+            "title": "Voice search",
+            "desc": "Speak your search instead of typing it.",
+            "keywords": "speech, microphone, speak"
+          },
+          "matchModes": {
+            "title": "Any words, all words, or exact phrase",
+            "desc": "Choose how search terms are matched.",
+            "keywords": "exact match, phrase search, advanced search, filters"
+          },
+          "directReference": {
+            "title": "Open a verse from search",
+            "desc": "Type a reference like 2:255 or Juz 30 to jump straight there, or open its tafsir.",
+            "keywords": "reference, ayah number, quick open, go to verse"
+          },
+          "searchHistory": {
+            "title": "Search history",
+            "desc": "See recent searches and clear them anytime.",
+            "keywords": "recent searches, clear history"
+          },
+          "bookmarks": {
+            "title": "Bookmarks",
+            "desc": "Bookmark a single verse or a range of verses.",
+            "keywords": "save verse, favorite verse, mark"
+          },
+          "bookmarkNotes": {
+            "title": "Notes on bookmarks",
+            "desc": "Add your own note to any bookmark.",
+            "keywords": "notes, reflections, journal, annotate"
+          },
+          "collections": {
+            "title": "Verse collections",
+            "desc": "Group verses into named collections with their own color and icon.",
+            "keywords": "folders, lists, playlists, organize, groups"
+          },
+          "collectionNotes": {
+            "title": "Notes on collected verses",
+            "desc": "Add a note to each verse in a collection.",
+            "keywords": "notes, reflections, annotate"
+          },
+          "duas": {
+            "title": "Duas from the Quran",
+            "desc": "Browse supplications found in the Quran.",
+            "keywords": "dua, supplication, prayer, rabbana"
+          },
+          "prophets": {
+            "title": "Prophets in the Quran",
+            "desc": "Find the verses that mention each prophet.",
+            "keywords": "anbiya, stories, musa, ibrahim, isa, yusuf"
+          },
+          "solutions": {
+            "title": "Solutions from the Quran",
+            "desc": "Verses grouped around everyday problems and feelings.",
+            "keywords": "guidance, anxiety, sadness, help, feelings"
+          },
+          "etiquette": {
+            "title": "Etiquette in the Quran",
+            "desc": "Verses about manners and conduct.",
+            "keywords": "adab, manners, behavior, akhlaq"
+          },
+          "majorSins": {
+            "title": "Major sins in the Quran",
+            "desc": "Verses about the major sins.",
+            "keywords": "kabair, sins, haram"
+          },
+          "science": {
+            "title": "Quran and science",
+            "desc": "Verses that relate to scientific topics, with references.",
+            "keywords": "scientific miracles, astronomy, embryology"
+          },
+          "ontology": {
+            "title": "Ontology explorer",
+            "desc": "Explore concepts in the Quran and how they connect.",
+            "keywords": "concepts, knowledge graph, relationships, research"
+          },
+          "topics": {
+            "title": "Topics by theme",
+            "desc": "Browse verses grouped by topic.",
+            "keywords": "subjects, index, thematic, categories"
+          },
+          "shareText": {
+            "title": "Share verses as text",
+            "desc": "Share one verse or a range with your chosen translations, Arabic, footnotes, and WhatsApp formatting.",
+            "keywords": "copy, share, whatsapp, send verse"
+          },
+          "shareImage": {
+            "title": "Share verses as images",
+            "desc": "Create a verse image from a template and choose what it shows.",
+            "keywords": "image, picture, instagram, status, story, wallpaper"
+          },
+          "exportImport": {
+            "title": "Export and import your data",
+            "desc": "Move bookmarks, collections, and settings to another phone with a file.",
+            "keywords": "backup, restore, transfer, new phone, migrate"
+          },
+          "autoBackup": {
+            "title": "Automatic backup",
+            "desc": "Save bookmarks, collections, and settings to a file you choose, about once a day.",
+            "keywords": "auto backup, scheduled backup, daily backup"
+          },
+          "cloudSync": {
+            "title": "Cloud sync between devices",
+            "desc": "Not available, because there are no accounts. Use export and import or automatic backup instead.",
+            "keywords": "sync, google drive, cloud backup, multiple devices"
+          },
+          "storageCleanup": {
+            "title": "Storage cleanup",
+            "desc": "Delete unused translations, recitations, scripts, and tafsirs to free up space.",
+            "keywords": "free space, delete downloads, clear cache"
+          },
+          "downloadSource": {
+            "title": "Alternate download source",
+            "desc": "Switch to a different server for Quran data if one is slow or blocked.",
+            "keywords": "mirror, server, blocked, slow download"
+          },
+          "votd": {
+            "title": "Verse of the Day",
+            "desc": "A new verse on the app's home screen every day.",
+            "keywords": "daily verse, ayah of the day, votd"
+          },
+          "dailyReminder": {
+            "title": "Daily verse reminder",
+            "desc": "Get a notification with a verse each day. You can turn it off.",
+            "keywords": "notification, alert, reminder"
+          },
+          "votdWidget": {
+            "title": "Verse of the Day widget",
+            "desc": "A home-screen widget that shows a new verse every day.",
+            "keywords": "widget, home screen, launcher"
+          },
+          "playerWidget": {
+            "title": "Recitation player widget",
+            "desc": "Control Quran recitation from your home screen.",
+            "keywords": "widget, home screen, audio controls"
+          },
+          "prayerTimes": {
+            "title": "Prayer times or Qibla",
+            "desc": "Not included. QuranApp focuses on reading, listening to, and studying the Quran.",
+            "keywords": "salah, namaz, adhan, azan, qibla compass"
+          },
+          "androidAuto": {
+            "title": "Android Auto",
+            "desc": "Play and control recitations from your car's display.",
+            "keywords": "car, driving, carplay, vehicle"
+          },
+          "casting": {
+            "title": "Chromecast or casting",
+            "desc": "Not available yet. Recitations can't be cast to a TV or smart speaker from the app.",
+            "keywords": "cast, tv, google home, smart speaker, chromecast"
+          },
+          "quranComLinks": {
+            "title": "Open quran.com links in the app",
+            "desc": "Links to quran.com verses, surahs, juz, and surah info open directly in QuranApp.",
+            "keywords": "deep link, url, open with, quran.com"
+          },
+          "singleVerse": {
+            "title": "Play a single verse",
+            "desc": "Start recitation from any verse using its verse options.",
+            "keywords": "listen verse, play ayah, recite from here"
+          },
+          "verseGroupSize": {
+            "title": "Verses before translation",
+            "desc": "Choose how many Quran verses play before their translation audio starts.",
+            "keywords": "group size, translation after verses, audio order"
+          },
+          "verseSyncToggle": {
+            "title": "Turn verse sync on or off",
+            "desc": "Choose whether the reader follows the verse being recited.",
+            "keywords": "follow along, auto follow, sync, stop scrolling"
+          },
+          "mediaControls": {
+            "title": "Notification and lock screen controls",
+            "desc": "Play, pause, and skip recitations from the notification, lock screen, or headphones.",
+            "keywords": "media controls, lock screen player, headphone buttons, bluetooth"
+          },
+          "headsetPause": {
+            "title": "Pause when headphones are unplugged",
+            "desc": "Recitation pauses automatically when you unplug your headphones.",
+            "keywords": "headset, earphones, unplug, auto pause"
+          },
+          "sleepTimer": {
+            "title": "Sleep timer",
+            "desc": "Not available yet. Use surah-end settings to stop playback when a surah finishes.",
+            "keywords": "timer, stop after, bedtime, auto stop"
+          },
+          "tafsirNav": {
+            "title": "Next and previous tafsir",
+            "desc": "Move to the commentary on the next or previous verse without closing tafsir.",
+            "keywords": "tafsir navigation, next verse tafsir"
+          },
+          "tafsirTextSize": {
+            "title": "Tafsir text size",
+            "desc": "Make tafsir text larger or smaller.",
+            "keywords": "tafsir font size, bigger tafsir text"
+          },
+          "sectionMarkers": {
+            "title": "Page, ruku, rub, and manzil markers",
+            "desc": "See where each page, ruku, rub (quarter hizb), and manzil ends while reading.",
+            "keywords": "rukoo, ruku, rub al hizb, manzil, end of page, markers"
+          },
+          "prevNextNav": {
+            "title": "Next and previous surah, juz, or hizb",
+            "desc": "Move to the next or previous surah, juz, or hizb from the reader.",
+            "keywords": "next chapter, previous chapter, next para"
+          },
+          "startTab": {
+            "title": "Choose the start tab",
+            "desc": "Pick which tab the app opens on.",
+            "keywords": "default tab, home screen, launch screen"
+          },
+          "khatmPlanner": {
+            "title": "Khatm planner or reading goals",
+            "desc": "Not available yet. Continue reading and read history track where you are.",
+            "keywords": "khatam, khatma, completion, reading plan, streak, daily goal, tracker"
+          },
+          "amoled": {
+            "title": "AMOLED black theme",
+            "desc": "A pure black theme for OLED screens.",
+            "keywords": "pure black, oled, true black, battery"
+          },
+          "dynamicColor": {
+            "title": "Dynamic color (Material You)",
+            "desc": "Match the app's colors to your wallpaper.",
+            "keywords": "material you, wallpaper colors, monet"
+          },
+          "copyVerse": {
+            "title": "Copy verses",
+            "desc": "Copy a verse or range with its translations to paste anywhere.",
+            "keywords": "copy text, clipboard, paste"
+          },
+          "exportSelective": {
+            "title": "Choose what to export",
+            "desc": "Export or import only settings, bookmarks, or collections.",
+            "keywords": "selective backup, partial export"
+          },
+          "clearHistory": {
+            "title": "Clear read and search history",
+            "desc": "Delete your reading history or search history anytime.",
+            "keywords": "delete history, privacy, clear recent"
+          },
+          "wifiOnly": {
+            "title": "Download over Wi-Fi only",
+            "desc": "Not available yet. Downloads use whatever connection you're on.",
+            "keywords": "wifi, mobile data, cellular, metered"
+          },
+          "hadith": {
+            "title": "Hadith collections",
+            "desc": "Not in QuranApp. SunnahApp, also by AlfaazPlus, is built for hadith.",
+            "keywords": "bukhari, muslim, sunnah, hadees",
+            "linkText": "Visit SunnahApp"
+          },
+          "tasbih": {
+            "title": "Tasbih counter",
+            "desc": "Not included. QuranApp focuses on reading, listening to, and studying the Quran.",
+            "keywords": "dhikr, zikr, counter, tasbeeh"
+          },
+          "onboarding": {
+            "title": "Guided setup",
+            "desc": "On first launch, choose your language, theme, translations, and tafsir.",
+            "keywords": "first launch, setup, welcome, onboarding"
+          },
+          "reportVerse": {
+            "title": "Report a translation mistake",
+            "desc": "Report a problem in a verse or translation on GitHub.",
+            "keywords": "error, typo, wrong translation, feedback",
+            "linkText": "Report on GitHub"
+          },
+          "appLogs": {
+            "title": "App and crash logs",
+            "desc": "View logs in Advanced settings and copy them into a GitHub issue.",
+            "keywords": "crash, bug report, debug, logs"
+          },
+          "whatsNew": {
+            "title": "What's new",
+            "desc": "See what changed after an app update.",
+            "keywords": "changelog, release notes, updates"
+          },
+          "discord": {
+            "title": "Discord community",
+            "desc": "Join the QuranApp community on Discord from the About screen.",
+            "keywords": "chat, community, support, server",
+            "linkText": "Join on Discord"
+          },
+          "matrix": {
+            "title": "Matrix room",
+            "desc": "Join the QuranApp community on Matrix, an open, decentralized chat network.",
+            "keywords": "chat, community, support, element, decentralized",
+            "linkText": "Join on Matrix"
+          },
+          "telegram": {
+            "title": "Telegram community",
+            "desc": "Join the QuranApp community on Telegram.",
+            "keywords": "chat, community, support, updates, news",
+            "linkText": "Join on Telegram"
+          }
+        },
+        "closestMatches": "No exact match. These features come closest:",
+        "requestLink": "Request it on GitHub",
+        "suggestionsLabel": "Try:",
+        "suggestions": [
+          "tajweed",
+          "offline audio",
+          "Bengali translation",
+          "Android Auto",
+          "sleep timer",
+          "Prophet Yunus"
+        ],
+        "stopwords": "does do did is are there can could will would i you we it its a an the have has with in on of for to my me how what which any some app application quranapp quran feature features support supports supported available option no please use using get list all",
+        "generated": {
+          "translationTitle": "%language translation",
+          "translationDesc": "%n available: %names",
+          "tafsirTitle": "%language tafsir",
+          "tafsirDesc": "%n available: %names",
+          "audioTitle": "%language translation audio",
+          "audioDesc": "Listen to the translation read aloud in %language.",
+          "reciterDesc": "%style recitation with verse-by-verse highlighting.",
+          "reciterDescPlain": "Full Quran recitation with verse-by-verse highlighting.",
+          "wbwTitle": "Word by word in %language",
+          "wbwDesc": "Word meanings in %language.",
+          "wbwDescTranslit": "Word meanings and transliteration in %language.",
+          "scriptDesc": "Arabic script option for reading the Quran.",
+          "scriptTajweedDesc": "Arabic script with color-coded tajweed.",
+          "appLangTitle": "App in %language",
+          "appLangDesc": "Menus and settings in %language.",
+          "prophetDesc": "Find the verses that mention %name.",
+          "prophetKeywords": "prophet, nabi, rasul"
+        },
+        "ctaButton": "Search",
+        "ctaBrowse": "Browse all features"
+      }
     },
     "screenshots": {
       "title": "QuranApp Screenshots – Android UI, Reading View & Dark Mode",
@@ -394,9 +1040,7 @@
       "breadcrumb": "FAQ",
       "h1": "QuranApp Frequently Asked Questions",
       "intro": "Answers about offline use, privacy, APK downloads, open-source code, and platform support.",
-      "keywords": "QuranApp FAQ, offline Quran questions, ad-free Quran privacy, QuranApp iOS status, QuranApp APK",
-      "linksTitle": "Explore More Guides",
-      "linksDesc": "Looking for detailed walkthroughs? Jump straight to a topic below."
+      "keywords": "QuranApp FAQ, offline Quran questions, ad-free Quran privacy, QuranApp iOS status, QuranApp APK"
     },
     "adFree": {
       "title": "Ad-Free Quran App for Android – No Ads, No Tracking | QuranApp",

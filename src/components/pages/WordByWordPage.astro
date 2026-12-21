@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Breadcrumb from "../Breadcrumb.astro";
+import FeatureFinderCta from "../FeatureFinderCta.astro";
 import { localePath, siteStats, type LocaleData } from "../../data/i18n";
 
 interface Props {
@@ -68,6 +69,8 @@ const jsonLd = {
         {p.steps.map((s) => <li>{s}</li>)}
       </ol>
 
+      <FeatureFinderCta t={t} class="mb-12" />
+
       <h2 class="text-2xl sm:text-3xl font-bold mb-6">{t.ui.faqHeading}</h2>
       <div class="space-y-4 mb-10">
         {
@@ -82,9 +85,7 @@ const jsonLd = {
 
       <div class="flex flex-wrap gap-4">
         <a href={localePath(lang, "/download/")} class="btn-primary">{t.ui.downloadCta}</a>
-        <a href={localePath(lang, "/quran-memorization/")} class="btn-secondary">{t.footer.memorization}</a>
-        <a href={localePath(lang, "/offline-quran-app/")} class="btn-secondary">{t.footer.offline}</a>
-      </div>
+        <a href={localePath(lang, "/quran-memorization/")} class="btn-secondary">{t.footer.memorization}</a>      </div>
     </div>
   </section>
 </BaseLayout>

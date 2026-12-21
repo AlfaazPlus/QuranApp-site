@@ -1,0 +1,1176 @@
+{
+  "sourceCommit": "871a906",
+  "translations": [
+    {
+      "lang": "en",
+      "names": [
+        "Hilali & Khan",
+        "Pickthall",
+        "Yusuf Ali",
+        "T.B. Irving",
+        "Taqi Usmani",
+        "Mahmoud Ghali",
+        "Transliteration",
+        "Tafhim-ul-Quran",
+        "Abdul Haleem"
+      ]
+    },
+    {
+      "lang": "bn",
+      "names": [
+        "বাংলা তাফসীর কুরআনুল কারীম"
+      ]
+    },
+    {
+      "lang": "de",
+      "names": [
+        "Abu Reda Muhammad",
+        "Bubenheim and Nadeem"
+      ]
+    },
+    {
+      "lang": "es",
+      "names": [
+        "Sheikh Isa Garcia",
+        "Noor International Center"
+      ]
+    },
+    {
+      "lang": "fa",
+      "names": [
+        "مرکز ترجمه رواد",
+        "حسين تاجي كله داري",
+        "فولادوند",
+        "الهی قمشه‌ای"
+      ]
+    },
+    {
+      "lang": "fil",
+      "names": [
+        "Rowwad Translation Center"
+      ]
+    },
+    {
+      "lang": "fr",
+      "names": [
+        "Hamidullah",
+        "Rachid Maach"
+      ]
+    },
+    {
+      "lang": "gu",
+      "names": [
+        "રબીલા અલ-ઉમરી"
+      ]
+    },
+    {
+      "lang": "ha",
+      "names": [
+        "Abu Bakr Jumi"
+      ]
+    },
+    {
+      "lang": "hi",
+      "names": [
+        "अज़ीज़ुल हक़"
+      ]
+    },
+    {
+      "lang": "id",
+      "names": [
+        "Kompleks Al Quran",
+        "Kemenag RI"
+      ]
+    },
+    {
+      "lang": "it",
+      "names": [
+        "Rowwad Translation Center",
+        "Hamza Roberto Piccardo"
+      ]
+    },
+    {
+      "lang": "ku",
+      "names": [
+        "پوختەی قورئان"
+      ]
+    },
+    {
+      "lang": "ml",
+      "names": [
+        "അബ്ദുൽ ഹമീദ് & പറപ്പൂർ",
+        "മുഹമ്മദ് കാരക്കുന്ന്, വാണിദാസ് എളയാവൂർ"
+      ]
+    },
+    {
+      "lang": "pl",
+      "names": [
+        "Józef Bielawski"
+      ]
+    },
+    {
+      "lang": "pt",
+      "names": [
+        "Dr. Helmi Nasr"
+      ]
+    },
+    {
+      "lang": "ru",
+      "names": [
+        "Abu Adel",
+        "Ministry of Awqaf",
+        "Elmir Kuliev"
+      ]
+    },
+    {
+      "lang": "ky",
+      "names": [
+        "Ыйык Куран",
+        "Ыйык Куран кыргызча котормосу"
+      ]
+    },
+    {
+      "lang": "sd",
+      "names": [
+        "Taj Mehmood Amroti"
+      ]
+    },
+    {
+      "lang": "sq",
+      "names": [
+        "Hasan Efendi Nahi"
+      ]
+    },
+    {
+      "lang": "sw",
+      "names": [
+        "Al-Barwani",
+        "Rowwad Translation Center"
+      ]
+    },
+    {
+      "lang": "ta",
+      "names": [
+        "உமர் ஷரீஃப்",
+        "அப்துல் ஹமீத் பாகவி"
+      ]
+    },
+    {
+      "lang": "tg",
+      "names": [
+        "Khoja Mirov & Khoja Mir",
+        "Rowwad Translation Center",
+        "Tajik"
+      ]
+    },
+    {
+      "lang": "tr",
+      "names": [
+        "Diyanet",
+        "Elmalili Hamdi Yazir",
+        "Rowwad Translation Center",
+        "Turkish Al-Mukhtasar"
+      ]
+    },
+    {
+      "lang": "ur",
+      "names": [
+        "بیان القرآن",
+        "جالندھری",
+        "تفہيم القرآن"
+      ]
+    },
+    {
+      "lang": "uk",
+      "names": [
+        "Dr. Mikhailo Yaqubovic"
+      ]
+    },
+    {
+      "lang": "uz",
+      "names": [
+        "Алоуддин Мансур",
+        "Муҳаммад Содиқ Муҳаммад Юсуф"
+      ]
+    },
+    {
+      "lang": "yo",
+      "names": [
+        "Abu Rahimah Mikael"
+      ]
+    },
+    {
+      "lang": "zh",
+      "names": [
+        "马坚译本",
+        "马坚和苏莱曼"
+      ]
+    }
+  ],
+  "tafsirs": [
+    {
+      "lang": "ar",
+      "names": [
+        "ابن كثير",
+        "تفسير الجلالين",
+        "تفسير السعدي"
+      ]
+    },
+    {
+      "lang": "en",
+      "names": [
+        "Tafsir Ibn Kathir (Abridged)",
+        "Ma'arif al-Qur'an"
+      ]
+    },
+    {
+      "lang": "ur",
+      "names": [
+        "تفسیر ابن کثیر",
+        "تفسیر بیان القرآن",
+        "تفسیر سعدی"
+      ]
+    },
+    {
+      "lang": "bn",
+      "names": [
+        "তাফসির ইবনে কাছের রহ",
+        "Tafsir Ahsanul Bayan"
+      ]
+    },
+    {
+      "lang": "ku",
+      "names": [
+        "تەفسیری ڕێبەر"
+      ]
+    },
+    {
+      "lang": "ru",
+      "names": [
+        "Al-Sa'di"
+      ]
+    },
+    {
+      "lang": "de",
+      "names": [
+        "Tafsīr Al-Qur'ān Al-Karīm"
+      ]
+    },
+    {
+      "lang": "fa",
+      "names": [
+        "تفسیر سعدی"
+      ]
+    },
+    {
+      "lang": "id",
+      "names": [
+        "Tafsir Al-Qur'an Al-Karim"
+      ]
+    },
+    {
+      "lang": "tr",
+      "names": [
+        "Tefsîru’s-Sa’dî"
+      ]
+    },
+    {
+      "lang": "zh",
+      "names": [
+        "赛尔迪经注"
+      ]
+    }
+  ],
+  "reciters": [
+    {
+      "id": "abdul_basit",
+      "names": {
+        "en": "Abdul Basit Abdus-Samad",
+        "ar": "عبد الباسط عبد الصمد",
+        "fr": "Abdelbasset Abdessamad",
+        "id": "Abdul-Basit Abdus-Samad",
+        "ur": "عبد الباسط بن عبد الصمد",
+        "de": "Abdul-Basit Abdus-Samad",
+        "tr": "Abdulbasit Abdussamed"
+      },
+      "style": "Murattal"
+    },
+    {
+      "id": "abdul_basit_mujawwad",
+      "names": {
+        "en": "Abdul Basit Abdus-Samad",
+        "ar": "عبد الباسط عبد الصمد",
+        "fr": "Abdelbasset Abdessamad",
+        "id": "Abdul-Basit Abdus-Samad",
+        "ur": "عبد الباسط بن عبد الصمد",
+        "de": "Abdul-Basit Abdus-Samad",
+        "tr": "Abdulbasit Abdussamed"
+      },
+      "style": "Mujawwad"
+    },
+    {
+      "id": "as_sudais",
+      "names": {
+        "en": "Abdur-Rahman al-Sudais",
+        "ar": "عبد الرحمن السديس",
+        "fr": "Abdul Rahman Al-Sudais",
+        "id": "Abdurrahman as-Sudais",
+        "ur": "عبدالرحمٰن السدیس",
+        "de": "Abdur-Rahman as-Sudais",
+        "tr": "Abdurrahman Sudeysi"
+      },
+      "style": null
+    },
+    {
+      "id": "al_shatri",
+      "names": {
+        "en": "Abu Bakr al-Shatri",
+        "ar": "أبو بكر الشطري",
+        "fr": "Abu Bakr al-Shatri",
+        "id": "Abu Bakr al-Shatri",
+        "ur": "ابوبکر الشطری",
+        "de": "Abu Bakr al-Shatri",
+        "tr": "Ebu Bekir eş-Şatri"
+      },
+      "style": null
+    },
+    {
+      "id": "al_ajmi",
+      "names": {
+        "en": "Ahmad bin Ali al-Ajmi",
+        "ar": "أحمد بن علي العجمي",
+        "fr": "Ahmed bin Ali Al-Ajmi",
+        "id": "Ahmad bin Ali Al-Ajmi",
+        "ur": "احمد بن علی العجمی",
+        "de": "Ahmed bin Ali Al-Ajmi",
+        "tr": "Ahmed bin Ali Al-Ajmi"
+      },
+      "style": null
+    },
+    {
+      "id": "al_hudhaify",
+      "names": {
+        "en": "Ali ibn Abdur-Rahman al-Hudhaify",
+        "ar": "علي بن عبد الرحمن الحذيفي",
+        "fr": "Al Hudhaify",
+        "id": "Ali bin Abdurrahman al-Hudzaifi",
+        "ur": "علی بن عبدالرحمٰن الحذیفی",
+        "de": "Al Hudhaify",
+        "tr": "Al Hudhaify"
+      },
+      "style": null
+    },
+    {
+      "id": "fares_abbad",
+      "names": {
+        "en": "Fares Abbad",
+        "ar": "فارس عباد",
+        "fr": "Fares Abbad",
+        "id": "Fares Abbad",
+        "ur": "فارس عباد",
+        "de": "Fares Abbad",
+        "tr": "Fares Abbad"
+      },
+      "style": null
+    },
+    {
+      "id": "ar_rifai",
+      "names": {
+        "en": "Hani al-Rifai",
+        "ar": "هاني الرفاعي",
+        "fr": "Hani Al-Rifai",
+        "id": "Hani Al-Rifai",
+        "ur": "ہانی الرفاعی",
+        "de": "Hani Al-Rifai",
+        "tr": "Hani Al-Rifai"
+      },
+      "style": null
+    },
+    {
+      "id": "al_tunaiji",
+      "names": {
+        "en": "Khalifa Al Tunaiji",
+        "ar": "خليفة الطنيجي",
+        "fr": "Khalifa Al-Tunaiji",
+        "id": "Khalifa Al-Tunaiji",
+        "ur": "خلیفہ التونیجی",
+        "de": "Khalifa Al-Tunaiji",
+        "tr": "Khalifa Al-Tunaiji"
+      },
+      "style": null
+    },
+    {
+      "id": "al_afasy",
+      "names": {
+        "en": "Mishari Rashid al-Afasy",
+        "ar": "مشاري بن راشد العفاسي",
+        "fr": "Mishary bin Rashid Alafasy",
+        "id": "Misyari Rasyid Al-'Afasi",
+        "ur": "مشاری راشد العفاسی",
+        "de": "Mishari Rashid al-Afasy",
+        "tr": "Mishari Rashid al-Afasy"
+      },
+      "style": "Murattal"
+    },
+    {
+      "id": "al_qatami",
+      "names": {
+        "en": "Nasser al-Qatami",
+        "ar": "ناصر القطامي",
+        "fr": "Naser Al-Katamy",
+        "id": "Naser Al Katamy",
+        "ur": "ناصر القطامی",
+        "de": "Naser Al-Katamy",
+        "tr": "Naser Al Katamy"
+      },
+      "style": null
+    },
+    {
+      "id": "al_ghamdi",
+      "names": {
+        "en": "Saad al-Ghamdi",
+        "ar": "سعد الغامدي",
+        "fr": "Saad Al-Ghamdi",
+        "id": "Saad Al-Ghamdi",
+        "ur": "سعد الغامدی",
+        "de": "Saad Al-Ghamdi",
+        "tr": "Saad Al-Ghamdi"
+      },
+      "style": null
+    },
+    {
+      "id": "sahl_yassin",
+      "names": {
+        "en": "Sahl Yassin",
+        "ar": "سهل ياسين",
+        "fr": "Sahl Yassine",
+        "id": "Sahl Yassin",
+        "ur": "سہل یاسین",
+        "de": "Sahl Yassin",
+        "tr": "Sahl Yassin"
+      },
+      "style": null
+    },
+    {
+      "id": "as_shuraym",
+      "names": {
+        "en": "Saud Al-Shuraim",
+        "ar": "سعود الشريم",
+        "fr": "Saud Al-Shuraim",
+        "id": "Saud Al-Shuraim",
+        "ur": "سعود الشریم",
+        "de": "Saud Al-Schuraim",
+        "tr": "Suud El-Şuraim"
+      },
+      "style": "Murattal"
+    },
+    {
+      "id": "ad_dussary",
+      "names": {
+        "en": "Yasser al-Dussary",
+        "ar": "ياسر الدوسري",
+        "fr": "Yasser ad-Dussary",
+        "id": "Yasser ad-Dussary",
+        "ur": "یاسر الدوسری",
+        "de": "Yasser ad-Dussary",
+        "tr": "Yasser ad-Dussary"
+      },
+      "style": null
+    },
+    {
+      "id": "al_minshawi",
+      "names": {
+        "en": "Muhammad Siddiq Al-Minshawi",
+        "ar": "محمد صديق المنشاوي",
+        "fr": "Muhammad Siddiq Al-Minshawi",
+        "id": "Muhammad Saddiq Al-Minshawi",
+        "ur": "قاری محمد صدیق منشاوی",
+        "de": "Muhammad Siddiq al-Minschawi",
+        "tr": "Muhammed Sıddık el-Minşavi"
+      },
+      "style": "Murattal"
+    },
+    {
+      "id": "al_husary",
+      "names": {
+        "en": "Mahmoud Khalil Al-Husary",
+        "ar": "محمود خليل الحصري",
+        "fr": "Mahmoud Khalil Al-Hussary",
+        "id": "Mahmud Khalil Al-Hussary",
+        "ur": "محمود خليل الحصري",
+        "de": "Mahmoud Khalil Al-Hussary",
+        "tr": "Mahmud Halil el-Husari"
+      },
+      "style": "Murattal"
+    },
+    {
+      "id": "al_husary_muallim",
+      "names": {
+        "en": "Mahmoud Khalil al-Husary",
+        "ar": "محمود الحصري",
+        "fr": "Mahmoud Khalil Al-Hussary",
+        "id": "Mahmud Khalil Al-Hussary",
+        "ur": "محمود خليل الحصري",
+        "de": "Mahmoud Khalil Al-Hussary",
+        "tr": "Mahmud Halil el-Husari"
+      },
+      "style": "Muallim"
+    },
+    {
+      "id": "aziz_alili",
+      "names": {
+        "en": "Aziz Alili",
+        "ar": "عزيز عليلي",
+        "fr": "Aziz Alili",
+        "id": "Aziz Alili",
+        "ur": "عزیز علیلی",
+        "de": "Aziz Alili",
+        "tr": "Aziz Alili"
+      },
+      "style": null
+    },
+    {
+      "id": "muhammad_jibreel",
+      "names": {
+        "en": "Muhammad Jibreel",
+        "ar": "محمد جبريل",
+        "fr": "Muhammad Jibril",
+        "id": "Muhammad Jibreel",
+        "ur": "محمد جبرئیل",
+        "de": "Muhammad Jibreel",
+        "tr": "Muhammed Cibril"
+      },
+      "style": "Murattal"
+    },
+    {
+      "id": "al_luhaidan",
+      "names": {
+        "en": "Muhammad Al-Luhaidan",
+        "ar": "محمد اللحيدان",
+        "fr": "Muhammad Al-Luhaidan",
+        "id": "Muhammad Al-Luhaidan",
+        "ur": "محمد اللحیدان",
+        "de": "Muhammad Al-Luhaidan",
+        "tr": "Muhammed el-Luhaydan"
+      },
+      "style": null
+    },
+    {
+      "id": "al_kurdi",
+      "names": {
+        "en": "Raad Mohammad Al Kurdi",
+        "ar": "رعد محمد الكردي",
+        "fr": "Raad Mohammad Al Kurdi",
+        "id": "Raad Mohammad Al Kurdi",
+        "ur": "رعد محمد الکردی",
+        "de": "Raad Mohammad Al Kurdi",
+        "tr": "Raad Muhammed el-Kürdi"
+      },
+      "style": null
+    }
+  ],
+  "translationAudio": [
+    {
+      "lang": "bn",
+      "names": [
+        "Bengali Quran translation audio"
+      ]
+    },
+    {
+      "lang": "de",
+      "names": [
+        "German Quran translation audio"
+      ]
+    },
+    {
+      "lang": "en",
+      "names": [
+        "Sahih International"
+      ]
+    },
+    {
+      "lang": "es",
+      "names": [
+        "Spanish Quran translation audio"
+      ]
+    },
+    {
+      "lang": "fa",
+      "names": [
+        "Fooladvand Hedayatfar",
+        "مرکز ترجمه رواد"
+      ]
+    },
+    {
+      "lang": "fil",
+      "names": [
+        "Rowwad Translation Center"
+      ]
+    },
+    {
+      "lang": "fr",
+      "names": [
+        "Muhammad Hamidullah",
+        "Rachid Maach"
+      ]
+    },
+    {
+      "lang": "ks",
+      "names": [
+        "Molvi Mohammed Ahmed"
+      ]
+    },
+    {
+      "lang": "pt",
+      "names": [
+        "Dr. Helmi Nasr"
+      ]
+    },
+    {
+      "lang": "ru",
+      "names": [
+        "Russian Quran translation audio"
+      ]
+    },
+    {
+      "lang": "ta",
+      "names": [
+        "ஷேக் உமர் ஷெரீப் பின் அப்துல் சலாம்"
+      ]
+    },
+    {
+      "lang": "tr",
+      "names": [
+        "Turkish Quran translation audio"
+      ]
+    },
+    {
+      "lang": "ur",
+      "names": [
+        "Fateh Muhammad Jalandhari"
+      ]
+    },
+    {
+      "lang": "zh",
+      "names": [
+        "Chinese Quran translation audio",
+        "马坚和苏莱曼译本"
+      ]
+    }
+  ],
+  "wbw": [
+    {
+      "lang": "en",
+      "transliteration": true
+    },
+    {
+      "lang": "bn",
+      "transliteration": false
+    },
+    {
+      "lang": "de",
+      "transliteration": false
+    },
+    {
+      "lang": "fa",
+      "transliteration": false
+    },
+    {
+      "lang": "fr",
+      "transliteration": false
+    },
+    {
+      "lang": "hi",
+      "transliteration": false
+    },
+    {
+      "lang": "id",
+      "transliteration": false
+    },
+    {
+      "lang": "ml",
+      "transliteration": false
+    },
+    {
+      "lang": "ru",
+      "transliteration": false
+    },
+    {
+      "lang": "sd",
+      "transliteration": false
+    },
+    {
+      "lang": "ta",
+      "transliteration": false
+    },
+    {
+      "lang": "tr",
+      "transliteration": false
+    },
+    {
+      "lang": "ur",
+      "transliteration": false
+    },
+    {
+      "lang": "zh",
+      "transliteration": false
+    }
+  ],
+  "scripts": [
+    {
+      "id": "uthmani",
+      "names": {
+        "en": "Uthmani Hafs",
+        "ar": "العثماني حفص",
+        "ur": "عثمانی حفص"
+      },
+      "tajweed": false
+    },
+    {
+      "id": "kfqpc_v1",
+      "names": {
+        "en": "King Fahd Complex V1",
+        "ar": "مجمع الملك فهد V1",
+        "ur": "کنگ فہد کمپلیکس V1"
+      },
+      "tajweed": false
+    },
+    {
+      "id": "kfqpc_v2",
+      "names": {
+        "en": "King Fahd Complex V2",
+        "ar": "مجمع الملك فهد V2",
+        "ur": "کنگ فہد کمپلیکس V2"
+      },
+      "tajweed": false
+    },
+    {
+      "id": "kfqpc_v4_tajweed",
+      "names": {
+        "en": "King Fahd Complex V4 (Tajweed)",
+        "ar": "مجمع الملك فهد V4 (Tajweed)",
+        "ur": "کنگ فہد کمپلیکس V4 (Tajweed)"
+      },
+      "tajweed": true
+    },
+    {
+      "id": "indopak_15",
+      "names": {
+        "en": "Indopak 15 lines",
+        "ar": "إندوباك 15 سطراً",
+        "ur": "انڈو پاک 15 سطریں"
+      },
+      "tajweed": false
+    },
+    {
+      "id": "indopak_16",
+      "names": {
+        "en": "Indopak 16 lines",
+        "ar": "إندوباك 16 سطراً",
+        "ur": "انڈو پاک 16 سطریں"
+      },
+      "tajweed": false
+    }
+  ],
+  "appLanguages": [
+    "en",
+    "ar",
+    "bn",
+    "ckb",
+    "de",
+    "es",
+    "fa",
+    "fil",
+    "fr",
+    "gu",
+    "ha",
+    "hi",
+    "id",
+    "it",
+    "ky",
+    "ml",
+    "pl",
+    "pt",
+    "ru",
+    "sd",
+    "sw",
+    "ta",
+    "tr",
+    "ur",
+    "uz",
+    "zh-CN",
+    "zh-TW"
+  ],
+  "prophets": [
+    {
+      "id": "adam",
+      "names": {
+        "en": "Adam",
+        "ar": "آدم",
+        "fr": "Adam",
+        "id": "Adam",
+        "ur": "آدم",
+        "de": "Adam",
+        "tr": "Adem"
+      },
+      "aliases": []
+    },
+    {
+      "id": "alyasaa",
+      "names": {
+        "en": "Al-Yasaa",
+        "ar": "اليسع",
+        "fr": "Élisée",
+        "id": "Ilyasa",
+        "ur": "الیسع",
+        "de": "Elisa",
+        "tr": "Elyesa"
+      },
+      "aliases": [
+        "Elisha"
+      ]
+    },
+    {
+      "id": "ayyub",
+      "names": {
+        "en": "Ayyub",
+        "ar": "أيوب",
+        "fr": "Ayoub",
+        "id": "Ayub",
+        "ur": "ایوب",
+        "de": "Hiob",
+        "tr": "Eyyub"
+      },
+      "aliases": [
+        "Job"
+      ]
+    },
+    {
+      "id": "dawud",
+      "names": {
+        "en": "Dawud",
+        "ar": "داود",
+        "fr": "Dawud",
+        "id": "Daud",
+        "ur": "داؤد",
+        "de": "David",
+        "tr": "Davud"
+      },
+      "aliases": [
+        "David"
+      ]
+    },
+    {
+      "id": "dhulkifl",
+      "names": {
+        "en": "Dhul-Kifl",
+        "ar": "ذو الكفل",
+        "fr": "Dhû l-kifl",
+        "id": "Zulkifli",
+        "ur": "ذو الکفل",
+        "de": "Dhu-l-Kifl",
+        "tr": "Zülkifl"
+      },
+      "aliases": []
+    },
+    {
+      "id": "harun",
+      "names": {
+        "en": "Harun",
+        "ar": "هارون",
+        "fr": "Aaron",
+        "id": "Harun",
+        "ur": "ہارون",
+        "de": "Aaron",
+        "tr": "Harun"
+      },
+      "aliases": [
+        "Aaron"
+      ]
+    },
+    {
+      "id": "hud",
+      "names": {
+        "en": "Hud",
+        "ar": "هود",
+        "fr": "Hud",
+        "id": "Hud",
+        "ur": "ہود",
+        "de": "Hud",
+        "tr": "Hûd"
+      },
+      "aliases": []
+    },
+    {
+      "id": "ibrahim",
+      "names": {
+        "en": "Ibrahim",
+        "ar": "إبراهيم",
+        "fr": "Ibrahîm",
+        "id": "Ibrahim",
+        "ur": "ابراہیم",
+        "de": "Abraham",
+        "tr": "İbrahim"
+      },
+      "aliases": [
+        "Abraham"
+      ]
+    },
+    {
+      "id": "idrees",
+      "names": {
+        "en": "Idrees",
+        "ar": "إدريس",
+        "fr": "Idrîss",
+        "id": "Idris",
+        "ur": "ادریس",
+        "de": "Henoch",
+        "tr": "İdris"
+      },
+      "aliases": [
+        "Enoch",
+        "Idris"
+      ]
+    },
+    {
+      "id": "iliyas",
+      "names": {
+        "en": "Iliyas",
+        "ar": "إلياس",
+        "fr": "Élie",
+        "id": "Ilyas",
+        "ur": "الیاس",
+        "de": "Elias",
+        "tr": "İlyas"
+      },
+      "aliases": [
+        "Elijah",
+        "Ilyas"
+      ]
+    },
+    {
+      "id": "isa",
+      "names": {
+        "en": "Isa Ibn Maryam",
+        "ar": "عيسى",
+        "fr": "'Isa fils de Maryam",
+        "id": "Isa",
+        "ur": "عیسی ابن مریم",
+        "de": "Jesus",
+        "tr": "İsa"
+      },
+      "aliases": [
+        "Jesus"
+      ]
+    },
+    {
+      "id": "ishaq",
+      "names": {
+        "en": "Ishaq",
+        "ar": "إسحاق",
+        "fr": "Isaac",
+        "id": "Ishak",
+        "ur": "اسحاق",
+        "de": "Isaak",
+        "tr": "İshak"
+      },
+      "aliases": [
+        "Isaac"
+      ]
+    },
+    {
+      "id": "ismail",
+      "names": {
+        "en": "Ismail",
+        "ar": "إسماعيل",
+        "fr": "Ismaël",
+        "id": "Ismail",
+        "ur": "اسماعیل",
+        "de": "Ismael",
+        "tr": "İsmail"
+      },
+      "aliases": [
+        "Ishmael"
+      ]
+    },
+    {
+      "id": "lut",
+      "names": {
+        "en": "Lut",
+        "ar": "لوط",
+        "fr": "Lut",
+        "id": "Luth",
+        "ur": "لوط",
+        "de": "Lot",
+        "tr": "Lut"
+      },
+      "aliases": [
+        "Lot"
+      ]
+    },
+    {
+      "id": "muhammad",
+      "names": {
+        "en": "Muhammad",
+        "ar": "محمد",
+        "fr": "Mohammed",
+        "id": "Muhammad",
+        "ur": "محمد",
+        "de": "Muhammad",
+        "tr": "Muhammed"
+      },
+      "aliases": [
+        "Mohammed"
+      ]
+    },
+    {
+      "id": "musa",
+      "names": {
+        "en": "Musa",
+        "ar": "موسى",
+        "fr": "Moussa",
+        "id": "Musa",
+        "ur": "موسی",
+        "de": "Moses",
+        "tr": "Musa"
+      },
+      "aliases": [
+        "Moses"
+      ]
+    },
+    {
+      "id": "nuh",
+      "names": {
+        "en": "Nuh",
+        "ar": "نوح",
+        "fr": "Noé",
+        "id": "Nuh",
+        "ur": "نوح",
+        "de": "Noah",
+        "tr": "Nuh"
+      },
+      "aliases": [
+        "Noah"
+      ]
+    },
+    {
+      "id": "saleh",
+      "names": {
+        "en": "Saleh",
+        "ar": "صالح",
+        "fr": "Sâlih",
+        "id": "Soleh",
+        "ur": "صالح",
+        "de": "Salih",
+        "tr": "Salih"
+      },
+      "aliases": [
+        "Salih"
+      ]
+    },
+    {
+      "id": "shuaib",
+      "names": {
+        "en": "Shu’aib",
+        "ar": "شعيب",
+        "fr": "Shoaïb",
+        "id": "Syuaib",
+        "ur": "شعیب",
+        "de": "Schu'aib",
+        "tr": "Şuayb"
+      },
+      "aliases": []
+    },
+    {
+      "id": "sulayman",
+      "names": {
+        "en": "Sulayman",
+        "ar": "سليمان",
+        "fr": "Salomon",
+        "id": "Sulaiman",
+        "ur": "سلیمان",
+        "de": "Salomo",
+        "tr": "Süleyman"
+      },
+      "aliases": [
+        "Solomon"
+      ]
+    },
+    {
+      "id": "yahya",
+      "names": {
+        "en": "Yahya",
+        "ar": "يحيى",
+        "fr": "Yahya",
+        "id": "Yahya",
+        "ur": "یحیی بن زکریا",
+        "de": "Johannes",
+        "tr": "Yahya"
+      },
+      "aliases": [
+        "John the Baptist"
+      ]
+    },
+    {
+      "id": "yaqub",
+      "names": {
+        "en": "Yaqub",
+        "ar": "يعقوب",
+        "fr": "Yaaqoub",
+        "id": "Yaqub",
+        "ur": "یعقوب",
+        "de": "Jakob",
+        "tr": "Yakub"
+      },
+      "aliases": [
+        "Jacob"
+      ]
+    },
+    {
+      "id": "yunus",
+      "names": {
+        "en": "Yunus",
+        "ar": "يونس",
+        "fr": "Younès",
+        "id": "Yunus",
+        "ur": "یونس",
+        "de": "Jonas",
+        "tr": "Yunus"
+      },
+      "aliases": [
+        "Jonah"
+      ]
+    },
+    {
+      "id": "yusuf",
+      "names": {
+        "en": "Yusuf",
+        "ar": "يوسف",
+        "fr": "Yusef",
+        "id": "Yusuf",
+        "ur": "یوسف",
+        "de": "Josef",
+        "tr": "Yusuf"
+      },
+      "aliases": [
+        "Joseph"
+      ]
+    },
+    {
+      "id": "zakariyya",
+      "names": {
+        "en": "Zakariyya",
+        "ar": "زكريا",
+        "fr": "Zakariyā",
+        "id": "Zakaria",
+        "ur": "زکریا",
+        "de": "Zaccharias",
+        "tr": "Zekeriya"
+      },
+      "aliases": [
+        "Zechariah",
+        "Zachariah"
+      ]
+    }
+  ]
+}

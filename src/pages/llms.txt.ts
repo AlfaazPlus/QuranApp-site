@@ -37,6 +37,7 @@ export const GET: APIRoute = () => {
 - GitHub: ${siteStats.links.github}
 - Companion app (Hadith): ${siteStats.links.sunnahapp}
 - AlfaazPlus: ${siteStats.links.alfaazplus}
+- Community: Discord ${siteStats.links.discord}, Matrix ${siteStats.links.matrix}, Telegram ${siteStats.links.telegram}
 - Donate: ${siteStats.links.donate}
 
 ## Languages

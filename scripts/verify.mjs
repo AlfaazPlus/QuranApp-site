@@ -30,6 +30,12 @@ const tokenMap = {
   translationLanguages: stats.translationLanguagesCount,
   recitations: stats.recitationsCount,
   surahs: stats.surahsCount,
+  tafsirs: stats.tafsirsCount,
+  tafsirLanguages: stats.tafsirLanguagesCount,
+  translationAudio: stats.translationAudioCount,
+  wbwLanguages: stats.wbwLanguagesCount,
+  appLanguages: stats.appLanguagesCount,
+  themeColors: stats.themeColorsCount,
   devMonths: stats.devMonths,
   license: stats.license,
   ratingValue: String(stats.ratingValue),
@@ -93,7 +99,41 @@ if (!fs.existsSync(distDir)) {
     }
   }
 
-  const tokenRe = /\{(translations|translationLanguages|recitations|surahs|devMonths|license|ratingValue|bestRating|ratingCount)\}/;
+  // Search Console: one permanent redirect per page, slash-only sitemap, robots.txt pointing at it
+  const siteUrl = "https://quran.alfaazplus.com";
+  const pagePaths = htmlFiles.map((f) => "/" + path.relative(distDir, f).replace(/\\/g, "/").replace(/index\.html$/, ""));
+  const redirectsPath = path.join(distDir, "_redirects");
+  const redirects = fs.existsSync(redirectsPath) ? fs.readFileSync(redirectsPath, "utf8").split("\n") : [];
+  if (!redirects.length) errors.push("dist/_redirects not found");
+  for (const page of pagePaths) {
+    if (page !== "/" && !redirects.includes(`${page.slice(0, -1)} ${page} 301`)) {
+      errors.push(`dist/_redirects has no permanent redirect for ${page.slice(0, -1)}`);
+    }
+  }
+
+  const sitemapPath = path.join(distDir, "sitemap-0.xml");
+  if (!fs.existsSync(sitemapPath)) {
+    errors.push("dist/sitemap-0.xml not found");
+  } else {
+    const locs = [...fs.readFileSync(sitemapPath, "utf8").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+    const expected = new Set(pagePaths.map((p) => siteUrl + p));
+    for (const loc of locs) if (!expected.has(loc)) errors.push(`Sitemap URL is not a built page: ${loc}`);
+    if (locs.length !== expected.size) errors.push(`Sitemap lists ${locs.length} URLs, expected ${expected.size}`);
+  }
+
+  const finderItems = (fs.readFileSync(path.join(distDir, "features/index.html"), "utf8").match(/data-finder-item/g) || []).length;
+  for (const page of ["index.html", "offline-quran-app/index.html"]) {
+    if (!fs.readFileSync(path.join(distDir, page), "utf8").includes(`Search ${finderItems} features`)) {
+      errors.push(`Feature finder link on ${page} doesn't show the ${finderItems} entries rendered on /features/`);
+    }
+  }
+
+  const robots = fs.readFileSync(path.join(distDir, "robots.txt"), "utf8");
+  if (!robots.includes(`Sitemap: ${siteUrl}/sitemap-index.xml`)) errors.push("robots.txt does not reference sitemap-index.xml");
+
+  const tokenRe = new RegExp(`\\{(${Object.keys(tokenMap).join("|")})\\}`);
+  const ownUrlRe = /<(?:link|meta)\b[^>]*?(?:href|content)="(https:\/\/quran\.alfaazplus\.com[^"]*)"/g;
+  const anyHrefRe = /\bhref="(\/[^"#?]*)"/g;
   const jsonLdRe = /<script\s+type="application\/ld\+json">([\s\S]*?)<\/script>/g;
   const hrefRe = /\bhref="(\/[^"#?]*)"/g;
   const srcRe = /\bsrc="(\/images\/[^"?#]+)"/g;
@@ -106,6 +146,20 @@ if (!fs.existsSync(distDir)) {
 
     if (tokenRe.test(html)) {
       errors.push(`Un-interpolated {token} found in ${rel}`);
+    }
+
+    // Canonical, hreflang, og:url and internal links must use the trailing-slash URL
+    let u;
+    while ((u = ownUrlRe.exec(html)) !== null) {
+      const urlPathname = new URL(u[1]).pathname;
+      if (!urlPathname.endsWith("/") && !urlPathname.split("/").pop().includes(".")) {
+        errors.push(`URL without trailing slash in <head> of ${rel}: ${u[1]}`);
+      }
+    }
+    while ((u = anyHrefRe.exec(html)) !== null) {
+      if (!u[1].endsWith("/") && !u[1].split("/").pop().includes(".")) {
+        errors.push(`Internal link without trailing slash in ${rel}: ${u[1]}`);
+      }
     }
 
     // Check single <h1>

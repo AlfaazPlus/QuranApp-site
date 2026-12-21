@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Breadcrumb from "../Breadcrumb.astro";
+import FeatureFinderCta from "../FeatureFinderCta.astro";
 import { localePath, siteStats, type LocaleData } from "../../data/i18n";
 
 interface Props {
@@ -70,6 +71,8 @@ const jsonLd = {
       <ul class="list-disc ps-6 space-y-2 text-gray-600 dark:text-gray-300 mb-12">
         {p.contribItems.map((item) => <li>{item}</li>)}
       </ul>
+
+      <FeatureFinderCta t={t} class="mb-12" />
 
       <h2 class="text-2xl sm:text-3xl font-bold mb-6">{t.ui.faqHeading}</h2>
       <div class="space-y-4 mb-10">

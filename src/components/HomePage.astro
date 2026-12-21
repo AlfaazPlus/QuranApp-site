@@ -1,5 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import CommunityLinks from "./CommunityLinks.astro";
+import FeatureFinderCta from "./FeatureFinderCta.astro";
 import { formatFaqAnswer, localePath, resolveStatLink, siteStats, type LocaleData } from "../data/i18n";
 
 interface Props {
@@ -85,7 +87,7 @@ const jsonLd = {
   <section id="home" class="relative overflow-hidden hero-surface pt-32 pb-20 md:pt-44 md:pb-32">
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
-        <div class="flex-1 animate-fade-in-up text-center lg:text-start">
+        <div class="flex-1 text-center lg:text-start">
           <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-tight text-gray-900 dark:text-white mb-6">
             {t.hero.h1Start}
             <span class="text-quran dark:text-quran-300 font-amiri">{t.hero.h1Quran}</span>
@@ -124,7 +126,7 @@ const jsonLd = {
 
           <button id="explore-features"
             type="button"
-            class="inline-flex items-center gap-2 text-sm font-semibold text-quran-700 dark:text-quran-200 hover:text-quran dark:hover:text-white transition-colors">
+            class="inline-flex items-center gap-2 text-sm font-semibold text-quran-700 dark:text-quran-200 hover:text-quran dark:hover:text-white">
             <span>{t.hero.explore}</span>
             <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -134,7 +136,7 @@ const jsonLd = {
           </button>
         </div>
 
-        <div class="flex-1 flex justify-center lg:justify-end animate-scale-in">
+        <div class="flex-1 flex justify-center lg:justify-end">
           <div class="relative w-64 sm:w-72 md:w-80">
             <div class="relative bg-gray-900/95 dark:bg-gray-800 rounded-4xl p-2.5 shadow-2xl ring-1 ring-gray-900/10 dark:ring-white/15">
               <img
@@ -166,7 +168,7 @@ const jsonLd = {
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
         {
           t.features.items.map((item, idx) => (
-            <div class="feature-card" style={`animation-delay: ${idx * 0.08}s`}>
+            <div class="feature-card">
               <div class="icon-badge">
                 {idx === 0 && (
                   <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none"
@@ -227,6 +229,8 @@ const jsonLd = {
           ))
         }
       </div>
+
+      <FeatureFinderCta t={t} headingLevel="h3" class="max-w-3xl mx-auto mt-12 md:mt-14" />
     </div>
   </section>
 
@@ -243,7 +247,7 @@ const jsonLd = {
       <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
         {
           [1, 2, 3, 4].map((num, idx) => (
-            <div class="relative group overflow-hidden rounded-2xl bg-gray-100 dark:bg-gray-800 p-1.5 shadow-lg ring-1 ring-gray-900/5 dark:ring-white/10 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+            <div class="relative group overflow-hidden rounded-2xl bg-gray-100 dark:bg-gray-800 p-1.5 shadow-lg ring-1 ring-gray-900/5 dark:ring-white/10">
               <img
                 src={`/images/screenshots/ss${num}.webp`}
                 alt={t.screenshots.alts[idx]}
@@ -288,7 +292,7 @@ const jsonLd = {
             t.support.faqs.map((faq, idx) => {
               const linkUrl = resolveStatLink(faq.linkKey);
               return (
-              <div class="bg-white dark:bg-gray-800/85 border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden shadow-xs transition-colors hover:border-quran/40 dark:hover:border-quran-300/40">
+              <div class="bg-white dark:bg-gray-800/85 border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden shadow-xs hover:border-quran/40 dark:hover:border-quran-300/40">
                 <button
                   type="button"
                   aria-expanded="false"
@@ -332,7 +336,7 @@ const jsonLd = {
         <div class="space-y-3 guide-container">
           {
             t.support.guides.map((g, idx) => (
-              <div class="bg-white dark:bg-gray-800/85 border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden shadow-xs transition-colors hover:border-quran/40 dark:hover:border-quran-300/40">
+              <div class="bg-white dark:bg-gray-800/85 border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden shadow-xs hover:border-quran/40 dark:hover:border-quran-300/40">
                 <button
                   type="button"
                   aria-expanded="false"
@@ -368,7 +372,7 @@ const jsonLd = {
             <h4 class="text-xl font-medium mb-4">{t.support.reportTitle}</h4>
             <p class="text-gray-600 dark:text-gray-300 mb-4">{t.support.reportDesc}</p>
             <a href={siteStats.links.githubNewIssue} target="_blank" rel="noopener"
-              class="block text-center w-full px-4 py-2 bg-quran hover:bg-quran-600 text-white rounded transition-colors">
+              class="block text-center w-full px-4 py-2 bg-quran hover:bg-quran-600 text-white rounded">
               {t.support.reportBtn}
             </a>
           </div>
@@ -376,13 +380,20 @@ const jsonLd = {
             <h4 class="text-xl font-medium mb-4">{t.support.githubTitle}</h4>
             <p class="text-gray-600 dark:text-gray-300 mb-4">{t.support.githubDesc}</p>
             <a href={siteStats.links.github} target="_blank" rel="noopener"
-              class="w-full px-4 py-2 border border-quran text-quran hover:bg-quran-50 dark:hover:bg-gray-700 rounded flex items-center justify-center gap-2 transition-colors">
+              class="w-full px-4 py-2 border border-quran text-quran hover:bg-quran-50 dark:hover:bg-gray-700 rounded flex items-center justify-center gap-2">
               <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none"
                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
               </svg>
               <span>{t.support.githubBtn}</span>
             </a>
+          </div>
+          <div class="flex-1 p-6 border border-gray-200 dark:border-gray-700 rounded-lg">
+            <h4 class="text-xl font-medium mb-4">{t.support.communityTitle}</h4>
+            <p class="text-gray-600 dark:text-gray-300 mb-4">{t.support.communityDesc}</p>
+            <div class="flex flex-wrap gap-3">
+              <CommunityLinks />
+            </div>
           </div>
         </div>
       </div>

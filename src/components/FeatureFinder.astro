@@ -1,0 +1,644 @@
+---
+import catalog from "../data/featureCatalog.json";
+import inventory from "../data/appInventory.json";
+import { defaultLocale, localePath, resolveStatLink, type LocaleData } from "../data/i18n";
+
+interface Props {
+  t: LocaleData;
+}
+
+type FinderItem = { title: string; desc: string; keywords: string; linkText?: string };
+type Templates = typeof defaultLocale.pages.features.finder.generated;
+type CatalogEntry = { id: string; available: boolean; guide?: string; link?: string; request?: boolean };
+
+interface Entry {
+  available: boolean;
+  title: string;
+  desc: string;
+  guide?: string;
+  link?: { href: string; text: string };
+  requestTitle?: string;
+  primary: string[];
+  secondary: string[];
+  tertiary: string[];
+}
+
+interface Group {
+  id: string;
+  label: string;
+  entries: Entry[];
+}
+
+const { t } = Astro.props;
+const lang = t.meta.code;
+const f = t.pages.features.finder;
+const enF = defaultLocale.pages.features.finder;
+const items = f.items as Record<string, FinderItem>;
+const enItems = enF.items as Record<string, FinderItem>;
+const categories = f.categories as Record<string, string>;
+const enCategories = enF.categories as Record<string, string>;
+const gen: Templates = f.generated;
+const enGen: Templates = enF.generated;
+const isEn = lang === "en";
+
+function statLink(key: string): string {
+  const href = resolveStatLink(key);
+  if (!href) throw new Error(`featureCatalog.json references unknown stats.json link "${key}"`);
+  return href;
+}
+
+const requestBaseUrl = statLink("featureRequest");
+
+// Common names that differ from the CLDR English display name.
+const LANGUAGE_ALIASES: Record<string, string[]> = {
+  bn: ["Bengali"],
+  fa: ["Farsi"],
+  fil: ["Tagalog"],
+  ckb: ["Sorani"],
+  ku: ["Kurmanji"],
+  zh: ["Mandarin"],
+  id: ["Bahasa"],
+};
+const EN_DISPLAY_OVERRIDES: Record<string, string> = { bn: "Bengali" };
+
+const pageLanguageNames = new Intl.DisplayNames([lang], { type: "language" });
+const englishLanguageNames = new Intl.DisplayNames(["en"], { type: "language" });
+const collator = new Intl.Collator(lang);
+
+function languageName(code: string): string {
+  if (isEn && EN_DISPLAY_OVERRIDES[code]) return EN_DISPLAY_OVERRIDES[code];
+  return pageLanguageNames.of(code) ?? code;
+}
+
+function languageTerms(code: string): string[] {
+  const terms = [code, englishLanguageNames.of(code) ?? "", ...(LANGUAGE_ALIASES[code] ?? [])];
+  try {
+    terms.push(new Intl.DisplayNames([code], { type: "language" }).of(code) ?? "");
+  } catch {}
+  return terms;
+}
+
+function fill(template: string, vars: Record<string, string | number>): string {
+  return template.replace(/%(language|names|name|style|n)/g, (_, key) => String(vars[key] ?? ""));
+}
+
+function bySortKey<T>(list: T[], key: (item: T) => string): T[] {
+  return [...list].sort((a, b) => collator.compare(key(a), key(b)));
+}
+
+const handWritten: Group[] = catalog.map((cat) => ({
+  id: cat.id,
+  label: categories[cat.id],
+  entries: (cat.items as CatalogEntry[]).map((entry) => {
+    const item = items[entry.id];
+    const enItem = enItems[entry.id];
+    return {
+      available: entry.available,
+      title: item.title,
+      desc: item.desc,
+      guide: entry.guide,
+      link: entry.link ? { href: statLink(entry.link), text: item.linkText ?? f.guideLink } : undefined,
+      requestTitle: entry.request ? item.title : undefined,
+      primary: [item.title, isEn ? "" : enItem.title],
+      secondary: [item.keywords, isEn ? "" : enItem.keywords],
+      tertiary: [item.desc],
+    };
+  }),
+}));
+
+function languageGroup(
+  id: string,
+  list: { lang: string; names?: string[]; transliteration?: boolean }[],
+  build: (lang: string, names: string[], tpl: Templates, langName: string, extra: { transliteration?: boolean }) => [string, string],
+): Group {
+  const label = categories[id];
+  const entries = bySortKey(list, (row) => languageName(row.lang)).map((row) => {
+    const names = row.names ?? [];
+    const [title, desc] = build(row.lang, names, gen, languageName(row.lang), row);
+    const [enTitle] = build(row.lang, names, enGen, englishLanguageNames.of(row.lang) ?? row.lang, row);
+    return {
+      available: true,
+      title,
+      desc,
+      primary: [title, enTitle, ...languageTerms(row.lang)],
+      secondary: names,
+      tertiary: [desc, label, enCategories[id]],
+    };
+  });
+  return { id, label, entries };
+}
+
+const reciterNameCounts = new Map<string, number>();
+for (const r of inventory.reciters) {
+  const key = r.names.en.toLowerCase();
+  reciterNameCounts.set(key, (reciterNameCounts.get(key) ?? 0) + 1);
+}
+
+const generated: Group[] = [
+  languageGroup("translationLanguages", inventory.translations, (_, names, tpl, language) => [
+    fill(tpl.translationTitle, { language }),
+    fill(tpl.translationDesc, { n: names.length, names: names.join(", ") }),
+  ]),
+  languageGroup("tafsirLanguages", inventory.tafsirs, (_, names, tpl, language) => [
+    fill(tpl.tafsirTitle, { language }),
+    fill(tpl.tafsirDesc, { n: names.length, names: names.join(", ") }),
+  ]),
+  languageGroup("translationAudio", inventory.translationAudio, (_, __, tpl, language) => [
+    fill(tpl.audioTitle, { language }),
+    fill(tpl.audioDesc, { language }),
+  ]),
+  languageGroup("wbwLanguages", inventory.wbw, (_, __, tpl, language, row) => [
+    fill(tpl.wbwTitle, { language }),
+    fill(row.transliteration ? tpl.wbwDescTranslit : tpl.wbwDesc, { language }),
+  ]),
+  {
+    id: "reciters",
+    label: categories.reciters,
+    entries: bySortKey(inventory.reciters, (r) => (r.names as Record<string, string>)[lang] ?? r.names.en).map((r) => {
+      const names = r.names as Record<string, string>;
+      const name = names[lang] ?? names.en;
+      const duplicate = (reciterNameCounts.get(r.names.en.toLowerCase()) ?? 0) > 1;
+      const title = duplicate && r.style ? `${name} (${r.style})` : name;
+      const desc = r.style ? fill(gen.reciterDesc, { style: r.style }) : gen.reciterDescPlain;
+      return {
+        available: true,
+        title,
+        desc,
+        primary: [title, ...Object.values(names)],
+        secondary: [r.style ?? ""],
+        tertiary: [desc, categories.reciters, enCategories.reciters],
+      };
+    }),
+  },
+  {
+    id: "scripts",
+    label: categories.scripts,
+    entries: inventory.scripts.map((s) => {
+      const names = s.names as Record<string, string>;
+      const title = names[lang] ?? names.en;
+      const desc = s.tajweed ? gen.scriptTajweedDesc : gen.scriptDesc;
+      return {
+        available: true,
+        title,
+        desc,
+        primary: [title, ...Object.values(names)],
+        secondary: [s.tajweed ? "tajweed" : ""],
+        tertiary: [desc, s.tajweed ? enGen.scriptTajweedDesc : enGen.scriptDesc, categories.scripts, enCategories.scripts],
+      };
+    }),
+  },
+  languageGroup(
+    "appLanguages",
+    inventory.appLanguages.map((code) => ({ lang: code })),
+    (_, __, tpl, language) => [fill(tpl.appLangTitle, { language }), fill(tpl.appLangDesc, { language })],
+  ),
+  {
+    id: "prophets",
+    label: categories.prophets,
+    entries: bySortKey(inventory.prophets, (p) => (p.names as Record<string, string>)[lang] ?? p.names.en).map((p) => {
+      const names = p.names as Record<string, string>;
+      const name = names[lang] ?? names.en;
+      const desc = fill(gen.prophetDesc, { name });
+      return {
+        available: true,
+        title: name,
+        desc,
+        primary: [name, ...Object.values(names), ...p.aliases],
+        secondary: [gen.prophetKeywords, isEn ? "" : enGen.prophetKeywords],
+        tertiary: [desc, categories.prophets, enCategories.prophets],
+      };
+    }),
+  },
+];
+
+const groups = [...handWritten, ...generated];
+const totalCount = groups.reduce((sum, group) => sum + group.entries.length, 0);
+const stopwords = [f.stopwords, isEn ? "" : enF.stopwords].join(" ");
+const haystack = (parts: string[]) => parts.filter(Boolean).join(" | ");
+---
+
+<div id="feature-finder" class="mb-16 scroll-mt-24" data-finder>
+  <h2 id="feature-finder-heading" class="text-2xl sm:text-3xl font-bold mb-3">{f.heading}</h2>
+  <p class="text-gray-600 dark:text-gray-300 mb-6 max-w-3xl">{f.intro.replace("%n", String(totalCount))}</p>
+
+  <div role="search" aria-labelledby="feature-finder-heading" class="relative max-w-3xl mb-3">
+    <label for="feature-search" class="sr-only">{f.label}</label>
+    <svg
+      class="pointer-events-none absolute top-1/2 -translate-y-1/2 start-4 w-5 h-5 text-gray-400"
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+    >
+      <circle cx="11" cy="11" r="7"></circle>
+      <path d="m20 20-3.5-3.5"></path>
+    </svg>
+    <input
+      id="feature-search"
+      type="search"
+      name="q"
+      autocomplete="off"
+      spellcheck="false"
+      enterkeyhint="search"
+      placeholder={f.placeholder}
+      aria-controls="feature-finder-results"
+      class="w-full rounded-xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 ps-12 pe-12 py-3.5 text-lg shadow-sm placeholder:text-gray-400 focus:outline-none focus:border-quran focus:ring-2 focus:ring-quran/30"
+      data-finder-input
+      data-stopwords={stopwords}
+    />
+    <button
+      type="button"
+      class="absolute top-1/2 -translate-y-1/2 end-3 p-1.5 rounded-md text-gray-500 hover:text-gray-900 hover:bg-gray-100 dark:hover:text-white dark:hover:bg-gray-700"
+      aria-label={f.clear}
+      hidden
+      data-finder-clear
+    >
+      <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M18 6 6 18M6 6l12 12"></path>
+      </svg>
+    </button>
+  </div>
+
+  <div class="flex flex-wrap items-center gap-2 mb-4 max-w-3xl text-sm">
+    <span class="text-gray-500 dark:text-gray-400">{f.suggestionsLabel}</span>
+    {
+      f.suggestions.map((suggestion) => (
+        <button
+          type="button"
+          class="rounded-full border border-gray-300 dark:border-gray-600 px-3 py-1 text-gray-700 dark:text-gray-200 hover:border-quran hover:text-quran dark:hover:text-quran-200"
+          data-finder-suggest
+        >
+          {suggestion}
+        </button>
+      ))
+    }
+  </div>
+
+  <p class="text-sm text-gray-500 dark:text-gray-400 mb-6 min-h-5" aria-live="polite" data-finder-status data-template={f.resultsCount}></p>
+
+  <div class="finder-group mb-6 max-w-3xl" hidden data-finder-empty>
+    <p class="text-lg font-bold mb-1">{f.noMatchTitle}</p>
+    <p class="text-gray-600 dark:text-gray-300 mb-5">{f.noMatchDesc}</p>
+    <a href={requestBaseUrl} target="_blank" rel="noopener" class="btn-primary" data-finder-request data-base={requestBaseUrl}>
+      {f.requestCta}
+    </a>
+    <p class="mt-6 font-semibold" hidden data-finder-closest>{f.closestMatches}</p>
+  </div>
+
+  <div id="feature-finder-results" class="flex flex-col gap-3">
+    {
+      groups.map((group) => {
+        const list = (
+          <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-5">
+            {group.entries.map((entry) => (
+              <li
+                class="flex items-start gap-3"
+                data-finder-item
+                data-s1={haystack(entry.primary)}
+                data-s2={haystack(entry.secondary)}
+                data-s3={haystack(entry.tertiary)}
+              >
+                <span
+                  class:list={[
+                    "shrink-0 inline-flex justify-center min-w-11 mt-0.5 px-2.5 py-0.5 rounded-full text-xs font-semibold",
+                    entry.available
+                      ? "bg-quran-50 text-quran-700 ring-1 ring-quran-100 dark:bg-quran-900/60 dark:text-quran-200 dark:ring-quran-700"
+                      : "bg-gray-100 text-gray-700 ring-1 ring-gray-200 dark:bg-gray-700 dark:text-gray-200 dark:ring-gray-600",
+                  ]}
+                >
+                  {entry.available ? t.ui.yes : t.ui.no}
+                </span>
+                <div class="min-w-0">
+                  <p class="font-semibold">{entry.title}</p>
+                  <p class="text-sm text-gray-600 dark:text-gray-300 break-words">
+                    {entry.desc}
+                    {entry.guide && (
+                      <>
+                        {" "}
+                        <a href={localePath(lang, entry.guide)} class="text-quran dark:text-quran-200 font-medium hover:underline">
+                          {f.guideLink}
+                        </a>
+                      </>
+                    )}
+                    {entry.link && (
+                      <>
+                        {" "}
+                        <a href={entry.link.href} target="_blank" rel="noopener" class="text-quran dark:text-quran-200 font-medium hover:underline">
+                          {entry.link.text}
+                        </a>
+                      </>
+                    )}
+                    {entry.requestTitle && (
+                      <>
+                        {" "}
+                        <a
+                          href={requestBaseUrl + encodeURIComponent(entry.requestTitle)}
+                          target="_blank"
+                          rel="noopener"
+                          class="text-quran dark:text-quran-200 font-medium hover:underline"
+                        >
+                          {f.requestLink}
+                        </a>
+                      </>
+                    )}
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        );
+        return (
+          <details class="finder-group finder-category" data-finder-group>
+            <summary class="flex items-center justify-between gap-3 px-5 py-4 cursor-pointer list-none">
+              <h3 class="text-lg font-bold">{group.label}</h3>
+              <span class="flex shrink-0 items-center gap-2">
+                <span class="rounded-full bg-gray-100 dark:bg-gray-700 px-2.5 py-0.5 text-sm font-semibold text-gray-600 dark:text-gray-300" data-finder-count>
+                  {group.entries.length}
+                </span>
+                <svg
+                  class="finder-chevron w-5 h-5 text-gray-500"
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m6 9 6 6 6-6"></path>
+                </svg>
+              </span>
+            </summary>
+            <div class="px-5 pb-5 pt-1">{list}</div>
+          </details>
+        );
+      })
+    }
+  </div>
+</div>
+
+<script>
+  const LETTER_FOLDS: Record<string, string> = {
+    ı: "i",
+    ß: "ss",
+    ة: "ه",
+    ۃ: "ه",
+    ہ: "ه",
+    ە: "ه",
+    ى: "ي",
+    ی: "ي",
+    ک: "ك",
+    أ: "ا",
+    إ: "ا",
+    آ: "ا",
+    ٱ: "ا",
+  };
+
+  function normalize(value: string): string {
+    return value
+      .normalize("NFC")
+      .replace(/[ıßةۃہەىیکأإآٱ]/g, (ch) => LETTER_FOLDS[ch])
+      .normalize("NFD")
+      .replace(/\p{M}/gu, "")
+      .toLowerCase()
+      .replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660))
+      .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x06f0))
+      .replace(/[\u0640'’`ʼ]/g, "")
+      .replace(/(\p{L})\.(?=\p{L})/gu, "$1")
+      .replace(/[^\p{L}\p{N}:]+/gu, " ")
+      .replace(/ee/g, "i")
+      .replace(/oo/g, "u")
+      .replace(/aa/g, "a")
+      .trim();
+  }
+
+  // Arabic-script words carry attached prefixes (e.g. "ال"), so they match anywhere in a word.
+  const ARABIC_SCRIPT = /[\u0600-\u06FF]/;
+  const SUFFIXES = ["ler", "lar", "nya", "en", "s", "n"];
+  const TIER_WEIGHTS = [3, 2, 1];
+
+  function editDistance(a: string, b: string): number {
+    const prev = Array.from({ length: b.length + 1 }, (_, i) => i);
+    for (let i = 1; i <= a.length; i++) {
+      let diagonal = prev[0];
+      prev[0] = i;
+      for (let j = 1; j <= b.length; j++) {
+        const above = prev[j];
+        prev[j] = Math.min(prev[j] + 1, prev[j - 1] + 1, diagonal + (a[i - 1] === b[j - 1] ? 0 : 1));
+        diagonal = above;
+      }
+    }
+    return prev[b.length];
+  }
+
+  function isTypoOf(token: string, word: string): boolean {
+    const maxDistance = token.length >= 7 ? 2 : 1;
+    if (word.length < token.length - maxDistance) return false;
+    for (let len = token.length - maxDistance; len <= Math.min(word.length, token.length + maxDistance); len++) {
+      if (editDistance(token, word.slice(0, len)) <= maxDistance) return true;
+    }
+    return false;
+  }
+
+  interface Token {
+    raw: string;
+    stems: string[];
+    arabic: boolean;
+  }
+
+  const ARABIC_PREFIXES = ["وبال", "وال", "فال", "بال", "كال", "لل", "ال", "و", "ب", "ل"];
+
+  function makeToken(raw: string): Token {
+    const arabic = ARABIC_SCRIPT.test(raw);
+    const stems = arabic
+      ? ARABIC_PREFIXES.filter((prefix) => raw.startsWith(prefix) && raw.length - prefix.length >= 3).map((prefix) => raw.slice(prefix.length))
+      : SUFFIXES.filter((suffix) => raw.endsWith(suffix) && raw.length - suffix.length >= 4).map((suffix) => raw.slice(0, -suffix.length));
+    return { raw, stems, arabic };
+  }
+
+  function wordQuality(word: string, token: Token): number {
+    if (word === token.raw) return 1;
+    if (token.arabic ? word.includes(token.raw) : word.startsWith(token.raw)) return 0.8;
+    // Latin stems (plural stripped) only count against inflections of the same stem.
+    const stemHit = token.stems.some((stem) =>
+      token.arabic ? word.includes(stem) : word.startsWith(stem) && word.length - stem.length <= 3,
+    );
+    return stemHit ? 0.7 : 0;
+  }
+
+  function initFinder(root: HTMLElement) {
+    const input = root.querySelector<HTMLInputElement>("[data-finder-input]")!;
+    const clearBtn = root.querySelector<HTMLButtonElement>("[data-finder-clear]")!;
+    const status = root.querySelector<HTMLElement>("[data-finder-status]")!;
+    const empty = root.querySelector<HTMLElement>("[data-finder-empty]")!;
+    const closestLabel = root.querySelector<HTMLElement>("[data-finder-closest]")!;
+    const requestLink = root.querySelector<HTMLAnchorElement>("[data-finder-request]")!;
+    const template = status.dataset.template ?? "%n";
+    const requestBase = requestLink.dataset.base ?? requestLink.href;
+    const stopwords = new Set(normalize(input.dataset.stopwords ?? "").split(" "));
+
+    const groups = [...root.querySelectorAll<HTMLDetailsElement>("[data-finder-group]")].map((el) => ({
+      el,
+      count: el.querySelector<HTMLElement>("[data-finder-count]")!,
+      userOpen: false,
+      items: [...el.querySelectorAll<HTMLElement>("[data-finder-item]")].map((itemEl) => {
+        const tiers = [itemEl.dataset.s1, itemEl.dataset.s2, itemEl.dataset.s3].map((raw) => {
+          const text = normalize(raw ?? "");
+          return { text, words: [...new Set(text.split(" "))] };
+        });
+        const nameWords = (tiers[0].text + " " + tiers[1].text).split(" ");
+        return {
+          el: itemEl,
+          tiers,
+          title: tiers[0].text,
+          titleLength: itemEl.querySelector("p")?.textContent?.length ?? 0,
+          joinedFrom: nameWords.map((_, i) => nameWords.slice(i).join("")),
+        };
+      }),
+    }));
+
+    type Item = (typeof groups)[number]["items"][number];
+
+    function tokenScore(item: Item, token: Token): { score: number; typo: boolean } {
+      let best = 0;
+      item.tiers.forEach((tier, i) => {
+        let quality = 0;
+        for (const word of tier.words) {
+          quality = Math.max(quality, wordQuality(word, token));
+          if (quality === 1) break;
+        }
+        best = Math.max(best, quality * TIER_WEIGHTS[i]);
+      });
+      if (best || token.arabic || token.raw.length < 5) return { score: best, typo: false };
+
+      item.tiers.forEach((tier, i) => {
+        if (tier.words.some((word) => isTypoOf(token.raw, word))) best = Math.max(best, 0.4 * TIER_WEIGHTS[i]);
+      });
+      return { score: best, typo: best > 0 };
+    }
+
+    // Ignored words aren't required, but an exact hit in the title still helps ranking ("urdu app language").
+    function optionalBonus(item: Item, optional: string[]): number {
+      return optional.filter((word) => item.tiers[0].words.includes(word)).length;
+    }
+
+    function score(item: Item, tokens: Token[], optional: string[], query: string, compactQuery: string) {
+      const scores = tokens.map((token) => tokenScore(item, token));
+      let total = scores.reduce((sum, s) => sum + s.score, 0) + optionalBonus(item, optional);
+      let matched = scores.filter((s) => s.score > 0).length;
+      let typo = scores.some((s) => s.typo);
+      if (matched < tokens.length && compactQuery.length >= 4 && item.joinedFrom.some((rest) => rest.startsWith(compactQuery))) {
+        matched = tokens.length;
+        total = tokens.length * 2;
+        typo = false;
+      }
+      if (item.title.includes(query)) total += item.title.startsWith(query) ? 4 : 3;
+      else if (tokens.every((token) => item.tiers[0].words.some((word) => wordQuality(word, token) > 0))) total += 2;
+      return { total, matched, typo };
+    }
+
+    let urlTimer: number | undefined;
+    let searching = false;
+
+    function apply(raw: string) {
+      const query = normalize(raw);
+      const allWords = query.split(" ").filter(Boolean);
+      // A single character ("a", "c" from "c++") prefix-matches most of the list.
+      const candidates = allWords.filter((word) => word.length > 1);
+      const meaningful = candidates.filter((word) => !stopwords.has(word));
+      // Bare numbers ("para 30", "surah 36") refer to content, not features.
+      const featureWords = meaningful.filter((word) => !/^[\d:]+$/.test(word));
+      const words = featureWords.length ? featureWords : meaningful.length ? meaningful : candidates;
+      const optional = allWords.filter((word) => !words.includes(word));
+      const tokens = words.map(makeToken);
+      const searchQuery = words.join(" ");
+      const compactQuery = words.join("");
+      searching = tokens.length > 0;
+
+      const results = groups.flatMap((group) =>
+        group.items.map((item) => ({
+          item,
+          ...(searching ? score(item, tokens, optional, searchQuery, compactQuery) : { total: 0, matched: 0, typo: false }),
+        })),
+      );
+      const allMatched = results.filter((r) => searching && r.matched === tokens.length);
+      const withoutTypos = allMatched.filter((r) => !r.typo);
+      const exact = withoutTypos.length ? withoutTypos : allMatched;
+      const closest =
+        searching && !exact.length && tokens.length > 1
+          ? results
+              .filter((r) => r.matched > 0)
+              .sort((a, b) => b.matched - a.matched || b.total - a.total)
+              .slice(0, 6)
+          : [];
+      const shown = new Map((exact.length ? exact : closest).map((r) => [r.item, r.total]));
+
+      for (const group of groups) {
+        let best = -1;
+        let visible = 0;
+        for (const item of group.items) {
+          const itemScore = shown.get(item);
+          if (itemScore !== undefined) visible++;
+          item.el.hidden = searching && itemScore === undefined;
+          // Ties go to the shorter, more specific title.
+          item.el.style.order = itemScore !== undefined ? String(-Math.round(itemScore * 100) * 1000 + item.titleLength) : "";
+          if (itemScore !== undefined) best = Math.max(best, itemScore);
+        }
+        group.el.hidden = searching && best < 0;
+        group.el.style.order = best >= 0 ? String(-Math.round(best * 100)) : "";
+        group.el.open = searching ? best >= 0 : group.userOpen;
+        group.count.textContent = String(searching ? visible : group.items.length);
+      }
+
+      clearBtn.hidden = raw.length === 0;
+      status.textContent = exact.length ? template.replace("%n", String(exact.length)) : "";
+      empty.hidden = !searching || exact.length > 0;
+      closestLabel.hidden = !closest.length;
+      if (!empty.hidden) requestLink.href = requestBase + encodeURIComponent(raw.trim());
+
+      window.clearTimeout(urlTimer);
+      urlTimer = window.setTimeout(() => {
+        const url = new URL(window.location.href);
+        if (raw.trim()) url.searchParams.set("q", raw.trim());
+        else url.searchParams.delete("q");
+        history.replaceState(history.state, "", url);
+      }, 300);
+    }
+
+    for (const group of groups) {
+      group.el.addEventListener("toggle", () => {
+        if (!searching) group.userOpen = group.el.open;
+      });
+    }
+
+    function setQuery(value: string) {
+      input.value = value;
+      apply(value);
+    }
+
+    input.addEventListener("input", () => apply(input.value));
+    input.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && input.value) setQuery("");
+    });
+    clearBtn.addEventListener("click", () => {
+      setQuery("");
+      input.focus();
+    });
+    root.querySelectorAll<HTMLButtonElement>("[data-finder-suggest]").forEach((button) => {
+      button.addEventListener("click", () => {
+        setQuery(button.textContent?.trim() ?? "");
+        input.focus();
+      });
+    });
+
+    const initial = new URLSearchParams(window.location.search).get("q");
+    if (initial) setQuery(initial);
+  }
+
+  document.querySelectorAll<HTMLElement>("[data-finder]").forEach(initFinder);
+</script>

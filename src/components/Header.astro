@@ -41,7 +41,7 @@ const homeHref = localePath(lang, "/");
 <header
   id="header"
   class:list={[
-    "top-0 left-0 right-0 z-50 transition-all duration-300",
+    "top-0 left-0 right-0 z-50",
     isHome
       ? "fixed bg-transparent"
       : "sticky bg-white/90 dark:bg-gray-900/90 backdrop-blur-md shadow-sm border-b border-gray-200/70 dark:border-gray-800/70",
@@ -88,7 +88,7 @@ const homeHref = localePath(lang, "/");
               aria-expanded="false"
               aria-haspopup="menu"
               aria-label={t.footer.languagesLabel}
-              class="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-md text-sm font-medium text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
+              class="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-md text-sm font-medium text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800"
             >
               <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-quran dark:text-quran-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <circle cx="12" cy="12" r="10"></circle>
@@ -113,7 +113,7 @@ const homeHref = localePath(lang, "/");
                     lang={l.meta.code === lang ? undefined : l.meta.code}
                     role="menuitem"
                     class:list={[
-                      "flex items-center px-4 py-2 text-sm transition-colors",
+                      "flex items-center px-4 py-2 text-sm",
                       lang === l.meta.code
                         ? "bg-quran-50 dark:bg-gray-700/60 text-quran dark:text-quran-300 font-semibold"
                         : "text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700",
@@ -127,9 +127,10 @@ const homeHref = localePath(lang, "/");
           </div>
 
           <button
+            type="button"
             id="theme-toggle"
             aria-label={t.ui.toggleTheme}
-            class="p-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 focus:outline-none transition-colors"
+            class="p-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 focus:outline-none"
           >
             <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="5"></circle>
@@ -151,7 +152,7 @@ const homeHref = localePath(lang, "/");
             href={siteStats.links.donate}
             target="_blank"
             rel="noopener"
-            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md bg-quran hover:bg-quran-600 text-white transition-colors text-sm font-medium whitespace-nowrap"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-md bg-quran hover:bg-quran-600 text-white text-sm font-medium whitespace-nowrap"
           >
             <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
@@ -164,9 +165,10 @@ const homeHref = localePath(lang, "/");
       <!-- Mobile / Tablet Controls -->
       <div class="flex shrink-0 items-center gap-1.5 lg:hidden">
         <button
+          type="button"
           id="theme-toggle-mobile"
           aria-label={t.ui.toggleTheme}
-          class="p-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 focus:outline-none transition-colors"
+          class="p-2 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 focus:outline-none"
         >
           <svg id="sun-icon-mobile" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="5"></circle>
@@ -189,7 +191,7 @@ const homeHref = localePath(lang, "/");
           type="button"
           aria-expanded="false"
           aria-controls="mobile-menu"
-          class="p-2 rounded-md text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 focus:outline-none transition-colors"
+          class="p-2 rounded-md text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 focus:outline-none"
           aria-label={t.ui.toggleMenu}
         >
           <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -207,13 +209,13 @@ const homeHref = localePath(lang, "/");
   </div>
 
   <!-- Mobile / Tablet Navigation Drawer -->
-  <div id="mobile-menu" class="lg:hidden bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800 shadow-lg hidden animate-fade-in">
+  <div id="mobile-menu" class="lg:hidden bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800 shadow-lg hidden">
     <div class="px-4 pt-3 pb-4 space-y-1">
       {
         navItems.map((item) => (
           <a
             href={item.href}
-            class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
+            class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-800"
           >
             {item.label}
           </a>
@@ -223,7 +225,7 @@ const homeHref = localePath(lang, "/");
         href={siteStats.links.donate}
         target="_blank"
         rel="noopener"
-        class="flex items-center px-3 py-2 rounded-md text-base font-medium text-quran dark:text-quran-300 hover:bg-quran-50 dark:hover:bg-gray-800 transition-colors"
+        class="flex items-center px-3 py-2 rounded-md text-base font-medium text-quran dark:text-quran-300 hover:bg-quran-50 dark:hover:bg-gray-800"
       >
         {t.nav.donate}
       </a>
@@ -242,7 +244,7 @@ const homeHref = localePath(lang, "/");
                 lang={l.meta.code === lang ? undefined : l.meta.code}
                 dir={l.meta.dir === "rtl" ? "rtl" : undefined}
                 class:list={[
-                  "px-3 py-2 rounded-md text-sm transition-colors text-center",
+                  "px-3 py-2 rounded-md text-sm text-center",
                   lang === l.meta.code
                     ? "bg-quran-50 dark:bg-gray-800 text-quran dark:text-quran-300 font-semibold border border-quran/30"
                     : "text-gray-700 dark:text-gray-300 bg-gray-50 dark:bg-gray-800/50 hover:bg-gray-100 dark:hover:bg-gray-800",
