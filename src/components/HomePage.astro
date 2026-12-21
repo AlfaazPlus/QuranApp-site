@@ -1,5 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Accordion from "./Accordion.astro";
+import AccordionItem from "./AccordionItem.astro";
 import CommunityLinks from "./CommunityLinks.astro";
 import FeatureFinderCta from "./FeatureFinderCta.astro";
 import { formatFaqAnswer, localePath, resolveStatLink, siteStats, type LocaleData } from "../data/i18n";
@@ -19,6 +21,7 @@ const jsonLd = {
       "@id": siteStats.links.alfaazplus,
       name: "AlfaazPlus",
       url: siteStats.links.alfaazplus,
+      logo: `${baseUrl}/images/siteicons/icon-512.png`,
       sameAs: [
         siteStats.links.githubOrg,
         `${baseUrl}/`,
@@ -138,7 +141,7 @@ const jsonLd = {
 
         <div class="flex-1 flex justify-center lg:justify-end">
           <div class="relative w-64 sm:w-72 md:w-80">
-            <div class="relative bg-gray-900/95 dark:bg-gray-800 rounded-4xl p-2.5 shadow-2xl ring-1 ring-gray-900/10 dark:ring-white/15">
+            <div class="relative bg-gray-900 dark:bg-gray-800 rounded-4xl p-2.5 border border-gray-900/10 dark:border-white/15">
               <img
                 src="/images/screenshots/ss1.webp"
                 alt={t.hero.previewAlt}
@@ -247,7 +250,7 @@ const jsonLd = {
       <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
         {
           [1, 2, 3, 4].map((num, idx) => (
-            <div class="relative group overflow-hidden rounded-2xl bg-gray-100 dark:bg-gray-800 p-1.5 shadow-lg ring-1 ring-gray-900/5 dark:ring-white/10">
+            <div class="relative group overflow-hidden rounded-2xl bg-gray-100 dark:bg-gray-800 p-1.5 border border-gray-200 dark:border-gray-700">
               <img
                 src={`/images/screenshots/ss${num}.webp`}
                 alt={t.screenshots.alts[idx]}
@@ -287,100 +290,64 @@ const jsonLd = {
 
       <div class="max-w-3xl mx-auto mb-16">
         <h3 class="text-2xl font-bold mb-6">{t.support.faqTitle}</h3>
-        <div class="space-y-3 faq-container">
+        <Accordion>
           {
-            t.support.faqs.map((faq, idx) => {
+            t.support.faqs.map((faq) => {
               const linkUrl = resolveStatLink(faq.linkKey);
               return (
-              <div class="bg-white dark:bg-gray-800/85 border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden shadow-xs hover:border-quran/40 dark:hover:border-quran-300/40">
-                <button
-                  type="button"
-                  aria-expanded="false"
-                  aria-controls={`faq-answer-${idx}`}
-                  class="faq-question flex justify-between items-center w-full px-6 py-4 text-start font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-quran"
-                >
-                  <span>{faq.q}</span>
-                  <svg class="chevron-down h-5 w-5 text-quran shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="6 9 12 15 18 9"></polyline>
-                  </svg>
-                  <svg class="chevron-up h-5 w-5 text-quran hidden shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="18 15 12 9 6 15"></polyline>
-                  </svg>
-                </button>
-                <div id={`faq-answer-${idx}`} class="faq-answer px-6 pb-4 hidden">
-                  <p class="text-gray-600 dark:text-gray-300">
+                <AccordionItem title={faq.q} headingLevel="h4">
+                  <p>
                     {faq.a}
                     {!faq.linkPrefix && faq.linkText && linkUrl && (
-                      <a href={linkUrl} target="_blank" rel="noopener" class="text-quran hover:underline">{faq.linkText}</a>
+                      <a href={linkUrl} target="_blank" rel="noopener" class="text-quran hover:underline dark:text-quran-200">{faq.linkText}</a>
                     )}
                   </p>
                   {faq.linkPrefix && faq.linkText && linkUrl && (
-                    <p class="mt-3 text-gray-600 dark:text-gray-300">
+                    <p class="mt-3">
                       {faq.linkPrefix}
-                      <a href={linkUrl} target="_blank" rel="noopener" class="text-quran hover:underline">{faq.linkText}</a>.
+                      <a href={linkUrl} target="_blank" rel="noopener" class="text-quran hover:underline dark:text-quran-200">{faq.linkText}</a>.
                     </p>
                   )}
-                </div>
-              </div>
+                </AccordionItem>
               );
             })
           }
-        </div>
+        </Accordion>
       </div>
 
       <div class="max-w-3xl mx-auto mb-16">
         <h3 class="text-2xl font-bold mb-6">{t.support.guideTitle}</h3>
         <p class="text-gray-600 dark:text-gray-300 mb-8">{t.support.guideSubtitle}</p>
-        <div class="space-y-3 guide-container">
+        <Accordion>
           {
-            t.support.guides.map((g, idx) => (
-              <div class="bg-white dark:bg-gray-800/85 border border-gray-200 dark:border-gray-700 rounded-xl overflow-hidden shadow-xs hover:border-quran/40 dark:hover:border-quran-300/40">
-                <button
-                  type="button"
-                  aria-expanded="false"
-                  aria-controls={`guide-answer-${idx}`}
-                  class="guide-question flex justify-between items-center w-full px-6 py-4 text-start font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-quran"
-                >
-                  <span>{g.title}</span>
-                  <svg class="chevron-down h-5 w-5 text-quran shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="6 9 12 15 18 9"></polyline>
-                  </svg>
-                  <svg class="chevron-up h-5 w-5 text-quran hidden shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="18 15 12 9 6 15"></polyline>
-                  </svg>
-                </button>
-                <div id={`guide-answer-${idx}`} class="guide-answer px-6 pb-4 hidden">
-                  <ol class="list-decimal ps-5 text-gray-600 dark:text-gray-300 space-y-2">
-                    {g.steps.map((s) => <li>{s}</li>)}
-                  </ol>
-                </div>
-              </div>
+            t.support.guides.map((g) => (
+              <AccordionItem title={g.title} headingLevel="h4">
+                <ol class="list-decimal ps-5 space-y-2">
+                  {g.steps.map((s) => <li>{s}</li>)}
+                </ol>
+              </AccordionItem>
             ))
           }
-        </div>
+        </Accordion>
       </div>
 
-      <div class="bg-white dark:bg-gray-800 rounded-xl p-8 shadow-md">
+      <div class="bg-white dark:bg-gray-800 rounded-2xl p-6 sm:p-8 border border-gray-200 dark:border-gray-700">
         <h3 class="text-2xl font-bold mb-4">{t.support.helpTitle}</h3>
         <p class="text-gray-600 dark:text-gray-300 mb-6">{t.support.helpSubtitle}</p>
         <div class="flex flex-col md:flex-row gap-6">
-          <div class="flex-1 p-6 border border-gray-200 dark:border-gray-700 rounded-lg">
+          <div class="flex flex-1 flex-col p-6 border border-gray-200 dark:border-gray-700 rounded-xl">
             <h4 class="text-xl font-medium mb-4">{t.support.reportTitle}</h4>
             <p class="text-gray-600 dark:text-gray-300 mb-4">{t.support.reportDesc}</p>
             <a href={siteStats.links.githubNewIssue} target="_blank" rel="noopener"
-              class="block text-center w-full px-4 py-2 bg-quran hover:bg-quran-600 text-white rounded">
+              class="btn-primary mt-auto w-full">
               {t.support.reportBtn}
             </a>
           </div>
-          <div class="flex-1 p-6 border border-gray-200 dark:border-gray-700 rounded-lg">
+          <div class="flex flex-1 flex-col p-6 border border-gray-200 dark:border-gray-700 rounded-xl">
             <h4 class="text-xl font-medium mb-4">{t.support.githubTitle}</h4>
             <p class="text-gray-600 dark:text-gray-300 mb-4">{t.support.githubDesc}</p>
             <a href={siteStats.links.github} target="_blank" rel="noopener"
-              class="w-full px-4 py-2 border border-quran text-quran hover:bg-quran-50 dark:hover:bg-gray-700 rounded flex items-center justify-center gap-2">
+              class="btn-secondary mt-auto w-full">
               <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none"
                 stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
@@ -388,7 +355,7 @@ const jsonLd = {
               <span>{t.support.githubBtn}</span>
             </a>
           </div>
-          <div class="flex-1 p-6 border border-gray-200 dark:border-gray-700 rounded-lg">
+          <div class="flex flex-1 flex-col p-6 border border-gray-200 dark:border-gray-700 rounded-xl">
             <h4 class="text-xl font-medium mb-4">{t.support.communityTitle}</h4>
             <p class="text-gray-600 dark:text-gray-300 mb-4">{t.support.communityDesc}</p>
             <div class="flex flex-wrap gap-3">
@@ -419,7 +386,7 @@ const jsonLd = {
         </div>
         <div>
           <h3 class="text-2xl font-bold mb-4">{t.privacy.notCollectTitle}</h3>
-          <div class="bg-gray-50 dark:bg-gray-800 rounded-lg p-6">
+          <div class="bg-gray-50 dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-6">
             <ul class="list-disc ps-5 text-gray-600 dark:text-gray-300 space-y-2">
               {t.privacy.notCollectItems.map((item) => <li>{item}</li>)}
             </ul>
@@ -433,9 +400,9 @@ const jsonLd = {
           <h3 class="text-2xl font-bold mb-4">{t.privacy.contactTitle}</h3>
           <p class="text-gray-600 dark:text-gray-300">
             {t.privacy.contactPrefix}
-            <a href={siteStats.links.email} class="text-quran hover:underline">{siteStats.contactEmail}</a>
+            <a href={siteStats.links.email} class="text-quran hover:underline dark:text-quran-200">{siteStats.contactEmail}</a>
             {t.privacy.contactOr}
-            <a href={siteStats.links.githubNewIssue} target="_blank" rel="noopener" class="text-quran hover:underline">GitHub</a>{t.privacy.contactSuffix}
+            <a href={siteStats.links.githubNewIssue} target="_blank" rel="noopener" class="text-quran hover:underline dark:text-quran-200">GitHub</a>{t.privacy.contactSuffix}
           </p>
         </div>
       </div>
@@ -451,53 +418,53 @@ const jsonLd = {
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
-        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-md overflow-hidden p-8">
+        <div class="bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-6 sm:p-8">
           <h3 class="text-2xl font-bold mb-6">{t.about.quranTitle}</h3>
           <p class="text-gray-600 dark:text-gray-300 mb-6">{t.about.quranP1}</p>
           <p class="text-gray-600 dark:text-gray-300">{t.about.quranP2}</p>
         </div>
 
-        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-md overflow-hidden p-8">
+        <div class="bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-6 sm:p-8">
           <h3 class="text-2xl font-bold mb-6">{t.about.appTitle}</h3>
           <p class="text-gray-600 dark:text-gray-300 mb-6">{t.about.appP1}</p>
           <p class="text-gray-600 dark:text-gray-300">
             {t.about.appP2Prefix}
-            <a href={siteStats.links.githubLicense} target="_blank" rel="noopener" class="text-quran hover:underline">{t.about.appP2Link}</a>.
+            <a href={siteStats.links.githubLicense} target="_blank" rel="noopener" class="text-quran hover:underline dark:text-quran-200">{t.about.appP2Link}</a>.
           </p>
         </div>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-md overflow-hidden p-8">
+        <div class="bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-6 sm:p-8">
           <h3 class="text-2xl font-bold mb-6">{t.about.creditsTitle}</h3>
           <p class="text-gray-600 dark:text-gray-300 mb-6">{t.about.creditsP1}</p>
           <p class="text-gray-600 dark:text-gray-300 mb-6">
             {t.about.creditsP2Prefix}
-            <a href={siteStats.links.quranEnc} target="_blank" rel="noopener" class="text-quran hover:underline">QuranEnc</a>,
-            <a href={siteStats.links.tanzil} target="_blank" rel="noopener" class="text-quran hover:underline">Tanzil</a>,
-            <a href={siteStats.links.quranCom} target="_blank" rel="noopener" class="text-quran hover:underline">quran.com</a>,
-            <a href={siteStats.links.quranDb} target="_blank" rel="noopener" class="text-quran hover:underline">qurandb.com</a>
+            <a href={siteStats.links.quranEnc} target="_blank" rel="noopener" class="text-quran hover:underline dark:text-quran-200">QuranEnc</a>,
+            <a href={siteStats.links.tanzil} target="_blank" rel="noopener" class="text-quran hover:underline dark:text-quran-200">Tanzil</a>,
+            <a href={siteStats.links.quranCom} target="_blank" rel="noopener" class="text-quran hover:underline dark:text-quran-200">quran.com</a>,
+            <a href={siteStats.links.quranDb} target="_blank" rel="noopener" class="text-quran hover:underline dark:text-quran-200">qurandb.com</a>
             {t.about.creditsP2Suffix}
           </p>
           <p class="text-gray-600 dark:text-gray-300">
             {t.about.creditsP3Prefix}
-            <a href={siteStats.links.githubContributors} target="_blank" rel="noopener" class="text-quran hover:underline">{t.about.creditsP3Link}</a>.
+            <a href={siteStats.links.githubContributors} target="_blank" rel="noopener" class="text-quran hover:underline dark:text-quran-200">{t.about.creditsP3Link}</a>.
           </p>
         </div>
 
-        <div class="bg-white dark:bg-gray-800 rounded-xl shadow-md overflow-hidden p-8">
+        <div class="bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-6 sm:p-8">
           <h3 class="text-2xl font-bold mb-6">{t.about.contribTitle}</h3>
           <p class="text-gray-600 dark:text-gray-300 mb-6">
             {t.about.contribP1Prefix}
-            <a class="text-quran hover:underline" target="_blank" rel="noopener" href={siteStats.links.githubContributing}>{t.about.contribP1Link}</a>{t.about.contribP1Suffix}
+            <a class="text-quran hover:underline dark:text-quran-200" target="_blank" rel="noopener" href={siteStats.links.githubContributing}>{t.about.contribP1Link}</a>{t.about.contribP1Suffix}
           </p>
           <p class="text-gray-600 dark:text-gray-300 mb-6">
             {t.about.contribP2Prefix}
-            <a class="text-quran hover:underline" target="_blank" rel="noopener" href={siteStats.links.githubIssues}>{t.about.contribP2Link}</a>.
+            <a class="text-quran hover:underline dark:text-quran-200" target="_blank" rel="noopener" href={siteStats.links.githubIssues}>{t.about.contribP2Link}</a>.
           </p>
           <p class="text-gray-600 dark:text-gray-300">
             {t.about.contribP3Prefix}
-            <a class="text-quran hover:underline" target="_blank" rel="noopener" href={siteStats.links.verseReport}>{t.about.contribP3Link}</a>{t.about.contribP3Suffix}
+            <a class="text-quran hover:underline dark:text-quran-200" target="_blank" rel="noopener" href={siteStats.links.verseReport}>{t.about.contribP3Link}</a>{t.about.contribP3Suffix}
           </p>
         </div>
       </div>

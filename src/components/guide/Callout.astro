@@ -1,0 +1,18 @@
+---
+interface Props {
+  tone?: "note" | "warning";
+}
+
+const { tone = "warning" } = Astro.props;
+---
+
+<div
+  class:list={[
+    "mb-6 rounded-2xl border p-6 text-gray-700 dark:text-gray-300 [&_p:not(:last-child)]:mb-4 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:ps-6",
+    tone === "warning"
+      ? "border-gold/40 bg-gold-light/60 dark:border-gold/30 dark:bg-gold/10 [&_li]:marker:text-gold-dark"
+      : "border-quran-100 bg-quran-50 dark:border-quran-300/30 dark:bg-quran/10 [&_li]:marker:text-quran",
+  ]}
+>
+  <slot />
+</div>

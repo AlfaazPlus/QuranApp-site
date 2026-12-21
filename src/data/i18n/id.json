@@ -20,12 +20,31 @@
     "allDownloadOptions": "Semua Opsi Unduhan",
     "viewScreenshots": "Lihat Tangkapan Layar",
     "downloadCta": "Unduh QuranApp",
-    "downloadApkCta": "Unduh APK / Play Store",
     "yes": "Ya",
     "no": "Tidak",
     "manual": "Manual",
     "yesFdroid": "Ya (via F-Droid)",
-    "skipToContent": "Langsung ke konten utama"
+    "skipToContent": "Langsung ke konten utama",
+    "guide": {
+      "onThisPage": "Di halaman ini",
+      "atAGlance": "Singkatnya",
+      "updated": "Diperbarui %date",
+      "readTime": "%n menit baca",
+      "ctaTitle": "Unduh QuranApp",
+      "ctaDesc": "Gratis, tanpa iklan, dan bisa dipakai offline.",
+      "relatedTitle": "Panduan lainnya",
+      "reciterStyles": {
+        "Murattal": "Murattal",
+        "Mujawwad": "Mujawwad",
+        "Muallim": "Muallim (pengajaran)"
+      },
+      "allReciters": "Lihat semua %n qari"
+    },
+    "notFound": {
+      "title": "Halaman tidak ditemukan",
+      "text": "Halaman ini tidak ada atau sudah dipindahkan.",
+      "home": "Ke beranda"
+    }
   },
   "nav": {
     "home": "Beranda",
@@ -37,7 +56,8 @@
     "download": "Unduh",
     "faq": "FAQ",
     "donate": "Donasi",
-    "tagline": "Baca & pelajari"
+    "tagline": "Baca & pelajari",
+    "guides": "Panduan"
   },
   "hero": {
     "h1Start": "QuranApp – Baca, Dengarkan, dan Pahami ",
@@ -293,8 +313,8 @@
     "copyright": "QuranApp oleh AlfaazPlus. Hak cipta dilindungi.",
     "privacy": "Kebijakan Privasi",
     "support": "Dukungan",
-    "wordByWord": "Kata per Kata",
-    "memorization": "Hafalan (Hifz)"
+    "guides": "Panduan",
+    "allGuides": "Semua panduan"
   },
   "pages": {
     "download": {
@@ -1036,247 +1056,19 @@
     },
     "faq": {
       "title": "FAQ QuranApp – Offline, Privasi, Unduh APK & Status iOS",
-      "description": "Jawaban seputar QuranApp: mode offline, bebas iklan, APK, dan rencana iOS.",
+      "description": "Jawaban atas pertanyaan umum tentang QuranApp: membaca offline, tanpa iklan dan pelacakan, unduhan APK, kode sumber terbuka, dan rencana iOS.",
       "breadcrumb": "FAQ",
       "h1": "Pertanyaan Umum tentang QuranApp",
       "intro": "Jawaban mengenai penggunaan offline, privasi, APK, dan dukungan platform.",
       "keywords": "FAQ QuranApp, Quran offline, privasi tanpa iklan, status iOS, unduh APK"
     },
-    "adFree": {
-      "title": "Aplikasi Al-Qur'an Tanpa Iklan untuk Android | QuranApp",
-      "description": "Aplikasi Al-Qur'an tanpa iklan dan tanpa pelacakan dengan {translations} terjemahan dan mode offline.",
-      "keywords": "aplikasi quran tanpa iklan, quran bebas iklan android, quran gratis tanpa iklan",
-      "breadcrumb": "Tanpa Iklan",
-      "h1": "Aplikasi Al-Qur'an Tanpa Iklan, Tanpa Pelacakan, dan Tanpa Langganan",
-      "intro": "QuranApp dibangun agar 100% bebas iklan, open source, dan fokus penuh pada membaca Al-Qur'an.",
-      "highlights": [
-        {
-          "title": "Nol Iklan & Nol Paywall",
-          "desc": "{translations} terjemahan, {recitations} murottal, tafsir, dan per kata gratis sepenuhnya."
-        },
-        {
-          "title": "Tanpa Analitik & Akun",
-          "desc": "Tidak ada SDK iklan atau login. Data tetap di perangkat Anda."
-        }
-      ],
-      "tableTitle": "QuranApp vs. Aplikasi Al-Qur'an Beriklan",
-      "colFeature": "Fitur",
-      "colApp": "QuranApp",
-      "colOther": "Aplikasi Gratis Umum",
-      "rows": [
-        [
-          "Iklan banner/video",
-          "Tidak ada (100% bebas iklan)",
-          "Sering muncul iklan"
-        ],
-        [
-          "Pelacak & analitik",
-          "Nol pelacak",
-          "Jaringan iklan"
-        ],
-        [
-          "Wajib akun",
-          "Tidak perlu",
-          "Sering diwajibkan"
-        ],
-        [
-          "Kode sumber",
-          "Open source ({license})",
-          "Tertutup"
-        ],
-        [
-          "Offline",
-          "Dukungan penuh",
-          "Sering berbayar"
-        ]
-      ],
-      "permTitle": "Izin Minimal",
-      "permDesc": "Tidak meminta GPS, kamera, mikrofon, atau kontak.",
-      "faqs": [
-        {
-          "q": "Mengapa QuranApp bebas iklan?",
-          "a": "Proyek open source ({license}) yang didukung donasi sukarela."
-        },
-        {
-          "q": "Apakah ada analitik?",
-          "a": "Tidak."
-        },
-        {
-          "q": "Bagaimana mendukung proyek ini?",
-          "a": "Melalui kontribusi kode, terjemahan, atau donasi."
-        }
-      ]
-    },
-    "openSource": {
-      "title": "Aplikasi Al-Qur'an Open Source ({license} & GitHub) | QuranApp",
-      "description": "QuranApp bersifat open source ({license}). Periksa kode di GitHub atau pasang via IzzyOnDroid.",
-      "keywords": "quran open source, aplikasi quran github, quran fdroid",
-      "breadcrumb": "Open Source",
-      "h1": "Aplikasi Al-Qur'an Open Source untuk Android ({license})",
-      "intro": "Open source di GitHub sejak 26 Januari 2023. Transparan dan dapat diaudit.",
-      "highlights": [
-        {
-          "title": "Transparan & Dapat Diaudit",
-          "desc": "Lisensi {license} tanpa SDK tersembunyi."
-        },
-        {
-          "title": "F-Droid & APK GitHub",
-          "desc": "Tersedia di IzzyOnDroid dan GitHub Releases."
-        }
-      ],
-      "sourcesTitle": "Sumber Data Terverifikasi",
-      "sourcesDesc": "Menggunakan QuranEnc, Tanzil, quran.com, dan qurandb.com.",
-      "contribTitle": "Cara Berkontribusi",
-      "contribItems": [
-        "Pull request dan perbaikan bug di GitHub.",
-        "Terjemahan antarmuka aplikasi.",
-        "Laporan terjemahan melalui Verse Report."
-      ],
-      "githubBtn": "Lihat di GitHub",
-      "izzyBtn": "Dapatkan di IzzyOnDroid",
-      "faqs": [
-        {
-          "q": "Lisensi apa yang digunakan?",
-          "a": "{license}."
-        },
-        {
-          "q": "Bisa dipasang tanpa Google Play?",
-          "a": "Ya, melalui IzzyOnDroid atau APK GitHub."
-        },
-        {
-          "q": "Bagaimana melaporkan kesalahan ayat?",
-          "a": "Gunakan template Verse Report di GitHub."
-        }
-      ]
-    },
-    "offline": {
-      "title": "Aplikasi Al-Qur'an Offline Android – Audio & Tafsir | QuranApp",
-      "description": "Baca dan dengarkan Al-Qur'an offline dengan {translations} terjemahan dan {recitations} murottal.",
-      "keywords": "quran offline android, baca quran tanpa internet, aplikasi quran offline",
-      "breadcrumb": "Al-Qur'an Offline",
-      "h1": "Aplikasi Baca & Audio Al-Qur'an Offline",
-      "intro": "Unduh terjemahan, tafsir, dan murottal sekali lalu gunakan sepenuhnya tanpa internet.",
-      "highlights": [
-        {
-          "title": "Terjemahan & Tafsir",
-          "desc": "Pilih dari {translations} terjemahan dalam {translationLanguages} bahasa."
-        },
-        {
-          "title": "Audio Offline",
-          "desc": "{recitations} qari dengan sorotan ayat dan pengulangan."
-        },
-        {
-          "title": "Cadangan Lokal",
-          "desc": "Ekspor bookmark ke file lokal kapan saja."
-        }
-      ],
-      "stepsTitle": "Langkah Pengaturan Mode Offline",
-      "steps": [
-        "Pengaturan > Pembaca > Terjemahan > Unduh.",
-        "Pengaturan > Pembaca > Tafsir.",
-        "Pengaturan > Pembaca > Skrip.",
-        "Pengaturan > Lainnya > Unduh Murottal."
-      ],
-      "faqs": [
-        {
-          "q": "Apakah teks Arab bisa offline langsung?",
-          "a": "Ya."
-        },
-        {
-          "q": "Bisa mengunduh surah tertentu saja?",
-          "a": "Ya, selektif sesuai kebutuhan."
-        },
-        {
-          "q": "Apakah bookmark tersimpan offline?",
-          "a": "Ya, lokal di perangkat."
-        }
-      ]
-    },
-    "wordByWord": {
-      "title": "Al-Qur’an Kata per Kata & Tafsir | QuranApp",
-      "description": "Pahami Al-Qur’an kata per kata di Android dengan terjemahan, transliterasi, audio, dan tafsir offline. Gratis tanpa iklan.",
-      "keywords": "quran kata per kata, aplikasi tafsir android, transliterasi quran, belajar kata arab quran",
-      "breadcrumb": "Kata per Kata",
-      "h1": "Terjemahan Al-Qur’an Kata per Kata, Audio & Tafsir",
-      "intro": "Pelajari makna setiap kata dalam ayat Al-Qur’an lengkap dengan transliterasi, audio pelafalan, dan tafsir yang bisa diakses offline.",
-      "highlights": [
-        {
-          "title": "Audio per Kata",
-          "desc": "Ketuk kata bahasa Arab untuk mendengar pelafalannya secara langsung."
-        },
-        {
-          "title": "Transliterasi Fleksibel",
-          "desc": "Atur tampilan terjemahan dan transliterasi sesuai kebutuhan belajar."
-        },
-        {
-          "title": "Terjemahan & Tafsir",
-          "desc": "Akses {translations} terjemahan dalam {translationLanguages} bahasa beserta catatan kaki."
-        }
-      ],
-      "stepsTitle": "Cara Mengaktifkan Mode Kata per Kata",
-      "steps": [
-        "Buka menu kanan atas lalu ketuk Pengaturan.",
-        "Di bawah Pengaturan Pembaca, ketuk Kata per Kata.",
-        "Pilih bahasa yang diinginkan.",
-        "Aktifkan atau nonaktifkan terjemahan, transliterasi, atau audio kata."
-      ],
-      "faqs": [
-        {
-          "q": "Apakah mode kata per kata bisa offline?",
-          "a": "Ya, setelah data dan tafsir diunduh, semuanya dapat digunakan tanpa internet."
-        },
-        {
-          "q": "Bisakah mendengar pelafalan satu kata?",
-          "a": "Ya, aktifkan audio kata lalu ketuk kata mana pun saat membaca."
-        },
-        {
-          "q": "Apakah mendukung tulisan Uthmani dan IndoPak?",
-          "a": "Ya, pilih jenis huruf melalui Pengaturan Pembaca → Script."
-        }
-      ]
-    },
-    "memorization": {
-      "title": "Aplikasi Hafalan Al-Qur’an (Hifz) | QuranApp",
-      "description": "Hafalkan Al-Qur’an tanpa gangguan dengan fitur ulang ayat, sorotan tilawah, mode sorotan, dan audio offline. Gratis tanpa iklan.",
-      "keywords": "aplikasi hafalan quran, hifz android, murottal ulang ayat, menghafal quran offline",
-      "breadcrumb": "Hafalan (Hifz)",
-      "h1": "Hafalan Al-Qur’an (Hifz) Tanpa Gangguan",
-      "intro": "Jaga fokus saat menghafal dan muraja’ah dengan ulang ayat, sorotan tilawah per ayat, mode fokus, bookmark khusus, dan audio offline dari {recitations} qari.",
-      "highlights": [
-        {
-          "title": "Ulang & Sorotan Ayat",
-          "desc": "Ulangi ayat bersama {recitations} qari dengan sorotan yang sinkron."
-        },
-        {
-          "title": "Mode Sorotan",
-          "desc": "Tampilkan satu ayat secara fokus untuk memudahkan hafalan."
-        },
-        {
-          "title": "Bookmark & Koleksi",
-          "desc": "Atur daftar muraja’ah lengkap dengan catatan dan cadangan lokal."
-        }
-      ],
-      "stepsTitle": "Alur Hafalan yang Disarankan",
-      "steps": [
-        "Unduh qari pilihan melalui Pengaturan → Unduh Murottal.",
-        "Pilih jenis huruf (Uthmani/IndoPak) dan ukuran teks yang nyaman.",
-        "Gunakan ulang audio dan sorotan ayat untuk menguatkan hafalan.",
-        "Simpan ayat yang perlu diulang ke dalam koleksi khusus beserta catatan."
-      ],
-      "faqs": [
-        {
-          "q": "Apakah audio bisa diputar offline saat menghafal?",
-          "a": "Ya, unduh surah yang diinginkan sekali saja untuk diputar tanpa internet."
-        },
-        {
-          "q": "Apakah ada iklan saat sesi hafalan?",
-          "a": "Tidak pernah. QuranApp bebas iklan 100%."
-        },
-        {
-          "q": "Perlukah akun untuk menyimpan bookmark?",
-          "a": "Tidak. Semua tersimpan di perangkat dengan ekspor dan cadangan file lokal."
-        }
-      ]
+    "guides": {
+      "title": "Panduan QuranApp: Offline, Kata per Kata, dan Lainnya",
+      "description": "Panduan singkat dan praktis untuk QuranApp: membaca offline, arti kata per kata, menghafal, dan apa yang dilakukan aplikasi dengan data Anda.",
+      "keywords": "panduan aplikasi quran, cara memakai aplikasi quran, quran offline, quran kata per kata",
+      "breadcrumb": "Panduan",
+      "h1": "Panduan QuranApp",
+      "intro": "Panduan praktis untuk memaksimalkan QuranApp, dari membaca tanpa internet sampai mempelajari Al-Qur'an kata per kata."
     }
   }
 }

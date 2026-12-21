@@ -1,0 +1,38 @@
+---
+import inventory from "../../data/appInventory.json";
+import { localeData, localePath } from "../../data/i18n";
+
+interface Props {
+  /** Reciter ids from appInventory.json to show before the "see all" link. */
+  featured?: string[];
+}
+
+const { featured = ["al_afasy", "al_husary_muallim", "al_minshawi", "abdul_basit", "as_sudais", "al_ghamdi"] } = Astro.props;
+const t = localeData(Astro.currentLocale);
+const lang = t.meta.code;
+const g = t.ui.guide;
+
+const byId = new Map(inventory.reciters.map((r) => [r.id, r]));
+const shown = featured
+  .map((id) => byId.get(id))
+  .filter((r) => r !== undefined)
+  .map((r) => ({
+    name: r.names[lang as keyof typeof r.names] ?? r.names.en,
+    style: r.style ? (g.reciterStyles[r.style as keyof typeof g.reciterStyles] ?? r.style) : null,
+  }));
+const allHref = `${localePath(lang, "/features/")}?q=${encodeURIComponent(t.pages.features.finder.categories.reciters)}#feature-finder`;
+---
+
+<div class="mb-6 flex flex-wrap items-center gap-2">
+  {
+    shown.map((r) => (
+      <span class="inline-flex items-center gap-2 rounded-full border border-gray-200 bg-white px-3 py-1.5 text-sm font-medium dark:border-gray-700 dark:bg-gray-800">
+        {r.name}
+        {r.style && <span class="text-xs text-quran-700 dark:text-quran-200">{r.style}</span>}
+      </span>
+    ))
+  }
+  <a href={allHref} class="px-1 text-sm font-semibold text-quran hover:underline dark:text-quran-200">
+    {g.allReciters.replace("%n", String(inventory.reciters.length))}
+  </a>
+</div>

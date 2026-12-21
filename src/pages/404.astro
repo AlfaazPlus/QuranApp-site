@@ -1,0 +1,68 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { defaultLocale, localePath, localizedPages } from "../data/i18n";
+import { listGuides } from "../data/guideList";
+
+const t = defaultLocale;
+const nf = t.ui.notFound;
+const pages = [
+  { href: localePath("en", "/features/"), label: t.footer.features },
+  { href: localePath("en", "/screenshots/"), label: t.footer.screenshots },
+  { href: localePath("en", "/download/"), label: t.footer.downloadApk },
+  { href: localePath("en", "/faq/"), label: t.footer.faq },
+];
+const guides = await listGuides("en");
+const linkClass = "block py-2.5 text-gray-700 hover:text-quran dark:text-gray-300 dark:hover:text-quran-200";
+---
+
+<BaseLayout title={`${nf.title} | QuranApp`} description={nf.text} canonicalPath="/" t={t} noindex>
+  <section class="hero-surface border-b border-gray-200 dark:border-gray-800">
+    <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 text-center">
+      <p class="text-7xl sm:text-8xl font-bold leading-none text-quran-200 dark:text-quran-300/40 mb-6" aria-hidden="true">404</p>
+      <h1 class="text-3xl sm:text-4xl font-bold mb-4 leading-tight">{nf.title}</h1>
+      <p class="text-xl text-gray-700 dark:text-gray-300 mb-8">{nf.text}</p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href={localePath("en", "/")} class="btn-primary">{nf.home}</a>
+        <a href={localePath("en", "/guides/")} class="btn-secondary">{t.footer.allGuides}</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+    <div class="grid gap-6 sm:grid-cols-2">
+      <nav aria-labelledby="nf-pages" class="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-gray-800">
+        <h2 id="nf-pages" class="text-sm font-semibold text-gray-500 dark:text-gray-400 mb-2">QuranApp</h2>
+        <ul class="divide-y divide-gray-100 dark:divide-gray-700">
+          {pages.map((l) => <li><a href={l.href} class={linkClass}>{l.label}</a></li>)}
+        </ul>
+      </nav>
+      <nav aria-labelledby="nf-guides" class="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-700 dark:bg-gray-800">
+        <h2 id="nf-guides" class="text-sm font-semibold text-gray-500 dark:text-gray-400 mb-2">{t.footer.guides}</h2>
+        <ul class="divide-y divide-gray-100 dark:divide-gray-700">
+          {guides.map((g) => <li><a href={localePath("en", g.path)} class={linkClass}>{g.shortTitle}</a></li>)}
+        </ul>
+      </nav>
+    </div>
+
+    <nav aria-labelledby="nf-languages" class="mt-12">
+      <h2 id="nf-languages" class="text-sm font-semibold text-gray-500 dark:text-gray-400 mb-4 text-center">
+        {t.footer.languagesLabel.replace(/[:：]\s*$/, "")}
+      </h2>
+      <ul class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          localizedPages.map((l) => (
+            <li lang={l.meta.code} dir={l.meta.dir}>
+              <a
+                href={localePath(l.meta.code, "/")}
+                class="block h-full rounded-xl border border-gray-200 bg-gray-50 px-4 py-3 text-start hover:border-quran hover:bg-quran-50 dark:border-gray-700 dark:bg-gray-800/60 dark:hover:border-quran-300 dark:hover:bg-gray-800"
+              >
+                <span class="block text-sm text-gray-500 dark:text-gray-400">{l.meta.label}</span>
+                <span class="block font-medium text-quran dark:text-quran-200">{l.ui.notFound.home}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+</BaseLayout>

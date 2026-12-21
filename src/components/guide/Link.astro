@@ -1,0 +1,21 @@
+---
+import { localeData, localePath, siteStats } from "../../data/i18n";
+
+type StatLink = keyof typeof siteStats.links;
+
+interface Props {
+  /** Key in stats.json `links` for an external URL. */
+  to?: StatLink;
+  /** Site path such as "/features/"; the current locale prefix is added. */
+  href?: string;
+}
+
+const { to, href } = Astro.props;
+if (!to && !href) throw new Error("<Link> needs `to` or `href`");
+if (to && !(to in siteStats.links)) throw new Error(`<Link to="${to}"> is not a key in stats.json links`);
+
+const external = Boolean(to);
+const url = to ? siteStats.links[to] : localePath(localeData(Astro.currentLocale).meta.code, href);
+---
+
+{external ? <a href={url} target="_blank" rel="noopener"><slot /></a> : <a href={url}><slot /></a>}

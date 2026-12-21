@@ -25,24 +25,7 @@ function collectKeys(obj, prefix = "") {
 
 const enData = JSON.parse(fs.readFileSync(path.join(i18nDir, "en.json"), "utf8"));
 const stats = JSON.parse(fs.readFileSync(path.join(root, "src/data/stats.json"), "utf8"));
-const tokenMap = {
-  translations: stats.translationsCount,
-  translationLanguages: stats.translationLanguagesCount,
-  recitations: stats.recitationsCount,
-  surahs: stats.surahsCount,
-  tafsirs: stats.tafsirsCount,
-  tafsirLanguages: stats.tafsirLanguagesCount,
-  translationAudio: stats.translationAudioCount,
-  wbwLanguages: stats.wbwLanguagesCount,
-  appLanguages: stats.appLanguagesCount,
-  themeColors: stats.themeColorsCount,
-  devMonths: stats.devMonths,
-  license: stats.license,
-  ratingValue: String(stats.ratingValue),
-  bestRating: String(stats.bestRating),
-  ratingCount: String(stats.ratingCount),
-};
-const interp = (s) => s.replace(/\{(\w+)\}/g, (m, k) => tokenMap[k] ?? m);
+const { tokenMap, fillTokens: interp } = await import(path.join(root, "src/data/tokens.mjs"));
 const enKeys = new Set(collectKeys(enData));
 
 for (const lang of locales) {
@@ -70,6 +53,22 @@ for (const lang of locales) {
   }
 }
 
+// Guides: one MDX file per locale, no hardcoded store/repo URLs
+const guides = JSON.parse(fs.readFileSync(path.join(root, "src/data/guides.json"), "utf8"));
+for (const key of Object.keys(guides)) {
+  for (const rel of guides[key].related ?? []) {
+    if (rel === key || !guides[rel]) errors.push(`guides.json: "${key}" lists an invalid related guide "${rel}"`);
+  }
+  for (const lang of locales) {
+    const file = path.join(root, "src/content/guides", key, `${lang}.mdx`);
+    if (!fs.existsSync(file)) {
+      errors.push(`Missing guide content src/content/guides/${key}/${lang}.mdx`);
+    } else if (/https?:\/\//.test(fs.readFileSync(file, "utf8"))) {
+      errors.push(`Hardcoded URL found in src/content/guides/${key}/${lang}.mdx`);
+    }
+  }
+}
+
 // 2. Collect built HTML files
 function walkHtml(dir) {
   const files = [];
@@ -84,9 +83,21 @@ function walkHtml(dir) {
 if (!fs.existsSync(distDir)) {
   errors.push("dist/ directory not found. Run npm run build first.");
 } else {
-  const htmlFiles = walkHtml(distDir);
-  if (htmlFiles.length !== 70) {
-    errors.push(`Expected 70 built HTML pages, found ${htmlFiles.length}`);
+  const notFoundPath = path.join(distDir, "404.html");
+  const htmlFiles = walkHtml(distDir).filter((f) => f !== notFoundPath);
+  if (htmlFiles.length !== 77) {
+    errors.push(`Expected 77 built HTML pages, found ${htmlFiles.length}`);
+  }
+  if (!/"not_found_handling"\s*:\s*"404-page"/.test(fs.readFileSync(path.join(root, "wrangler.jsonc"), "utf8"))) {
+    errors.push('wrangler.jsonc must set assets.not_found_handling to "404-page" so unknown URLs get 404.html');
+  }
+  if (!fs.existsSync(notFoundPath)) {
+    errors.push("dist/404.html not found (wrangler.jsonc serves it for unknown URLs via not_found_handling: 404-page)");
+  } else {
+    const notFound = fs.readFileSync(notFoundPath, "utf8");
+    if (!notFound.includes('name="robots" content="noindex') || notFound.includes('rel="canonical"')) {
+      errors.push("dist/404.html must be noindex and have no canonical");
+    }
   }
 
   const llmsPath = path.join(distDir, "llms.txt");
@@ -115,17 +126,23 @@ if (!fs.existsSync(distDir)) {
   if (!fs.existsSync(sitemapPath)) {
     errors.push("dist/sitemap-0.xml not found");
   } else {
-    const locs = [...fs.readFileSync(sitemapPath, "utf8").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+    const sitemap = fs.readFileSync(sitemapPath, "utf8");
+    const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+    for (const g of Object.values(guides)) {
+      for (const lang of locales) {
+        const loc = `${siteUrl}${lang === "en" ? "" : `/${lang}`}${g.path}`;
+        const lastmod = sitemap.match(new RegExp(`<loc>${loc}</loc><lastmod>([^<]+)</lastmod>`))?.[1];
+        if (!lastmod?.startsWith(g.updated)) errors.push(`Sitemap lastmod for ${loc} should be ${g.updated}, found ${lastmod}`);
+      }
+    }
     const expected = new Set(pagePaths.map((p) => siteUrl + p));
     for (const loc of locs) if (!expected.has(loc)) errors.push(`Sitemap URL is not a built page: ${loc}`);
     if (locs.length !== expected.size) errors.push(`Sitemap lists ${locs.length} URLs, expected ${expected.size}`);
   }
 
   const finderItems = (fs.readFileSync(path.join(distDir, "features/index.html"), "utf8").match(/data-finder-item/g) || []).length;
-  for (const page of ["index.html", "offline-quran-app/index.html"]) {
-    if (!fs.readFileSync(path.join(distDir, page), "utf8").includes(`Search ${finderItems} features`)) {
-      errors.push(`Feature finder link on ${page} doesn't show the ${finderItems} entries rendered on /features/`);
-    }
+  if (!fs.readFileSync(path.join(distDir, "index.html"), "utf8").includes(`Search ${finderItems} features`)) {
+    errors.push(`Feature finder link on index.html doesn't show the ${finderItems} entries rendered on /features/`);
   }
 
   const robots = fs.readFileSync(path.join(distDir, "robots.txt"), "utf8");
@@ -159,6 +176,24 @@ if (!fs.existsSync(distDir)) {
     while ((u = anyHrefRe.exec(html)) !== null) {
       if (!u[1].endsWith("/") && !u[1].split("/").pop().includes(".")) {
         errors.push(`Internal link without trailing slash in ${rel}: ${u[1]}`);
+      }
+    }
+
+    // Search snippets: check the rendered title/description on every page
+    const decode = (s) => s.replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&");
+    const title = decode(html.match(/<title>([^<]*)<\/title>/)?.[1] ?? "");
+    const desc = decode(html.match(/<meta name="description" content="([^"]*)"/)?.[1] ?? "");
+    if (title.length > 65) errors.push(`Title > 65 chars in ${rel}: ${title}`);
+    if (desc.length < 70 || desc.length > 160) errors.push(`Description should be 70-160 chars in ${rel} (${desc.length})`);
+    if (!html.includes('rel="canonical"')) errors.push(`Missing canonical in ${rel}`);
+
+    if (Object.values(guides).some((g) => urlPath.replace(nonEnPathRe, "/") === g.path)) {
+      if (!html.includes('property="og:type" content="article"') || !html.includes('property="article:modified_time"')) {
+        errors.push(`Guide ${rel} should be og:type article with article:modified_time`);
+      }
+      const featuresPath = `${urlPath.match(nonEnPathRe)?.[0] ?? "/"}features/#feature-finder`;
+      if (!html.includes('id="guide-finder-input"') || !html.includes(`action="${featuresPath}"`)) {
+        errors.push(`Guide ${rel} is missing the feature search pointing at ${featuresPath}`);
       }
     }
 

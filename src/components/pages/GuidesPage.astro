@@ -1,0 +1,120 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumb from "../Breadcrumb.astro";
+import FeatureFinderCta from "../FeatureFinderCta.astro";
+import StoreButtons from "../StoreButtons.astro";
+import { listGuides } from "../../data/guideList";
+import { localePath, siteStats, type LocaleData } from "../../data/i18n";
+
+interface Props {
+  t: LocaleData;
+}
+
+const { t } = Astro.props;
+const p = t.pages.guides;
+const lang = t.meta.code;
+const canonicalPath = localePath(lang, "/guides/");
+const baseUrl = siteStats.baseUrl;
+const pageUrl = `${baseUrl}${canonicalPath}`;
+const items = await listGuides(lang);
+const dateFormat = new Intl.DateTimeFormat(lang, { dateStyle: "long", timeZone: "UTC" });
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: t.nav.home, item: `${baseUrl}${localePath(lang, "/")}` },
+        { "@type": "ListItem", position: 2, name: p.breadcrumb, item: pageUrl },
+      ],
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": pageUrl,
+      url: pageUrl,
+      name: p.h1,
+      description: p.description,
+      inLanguage: lang,
+      mainEntity: {
+        "@type": "ItemList",
+        itemListElement: items.map((g, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          url: `${baseUrl}${localePath(lang, g.path)}`,
+          name: g.title,
+        })),
+      },
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title={p.title}
+  description={p.description}
+  keywords={p.keywords}
+  canonicalPath={canonicalPath}
+  lang={lang}
+  dir={t.meta.dir as "ltr" | "rtl"}
+  ogLocale={t.meta.ogLocale}
+  jsonLd={jsonLd}
+  t={t}
+>
+  <section class="hero-surface border-b border-gray-200 dark:border-gray-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+      <Breadcrumb t={t} currentLabel={p.breadcrumb} />
+      <h1 class="text-3xl sm:text-5xl font-bold mb-5 leading-tight">{p.h1}</h1>
+      <p class="max-w-2xl text-xl leading-relaxed text-gray-700 dark:text-gray-300">{p.intro}</p>
+    </div>
+  </section>
+
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+    <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        items.map((g) => (
+          <li>
+            <article class="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-gray-200 bg-white hover:border-quran has-[:focus-visible]:border-quran has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-quran/40 dark:border-gray-700 dark:bg-gray-800 dark:hover:border-quran-300">
+              <div class="flex h-48 items-start justify-center overflow-hidden border-b border-gray-200 bg-quran-50 px-6 pt-8 dark:border-gray-700 dark:bg-gray-900">
+                <img
+                  src={g.image}
+                  width="720"
+                  height="1280"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                  class="h-auto w-36 rounded-t-2xl border-x border-t border-gray-300 dark:border-gray-600"
+                />
+              </div>
+              <div class="flex flex-1 flex-col p-6">
+                <h2 class="text-xl font-bold leading-snug mb-2">
+                  <a
+                    href={localePath(lang, g.path)}
+                    class="text-gray-900 group-hover:text-quran after:absolute after:inset-0 focus-visible:outline-none dark:text-white dark:group-hover:text-quran-200"
+                  >
+                    {g.title}
+                  </a>
+                </h2>
+                <p class="text-gray-600 dark:text-gray-300 mb-5">{g.description}</p>
+                <p class="mt-auto flex flex-wrap gap-x-2 text-sm text-gray-500 dark:text-gray-400">
+                  <span>{t.ui.guide.readTime.replace("%n", String(g.readMinutes))}</span>
+                  <span aria-hidden="true">·</span>
+                  <time datetime={g.updated}>{dateFormat.format(new Date(g.updated))}</time>
+                </p>
+              </div>
+            </article>
+          </li>
+        ))
+      }
+    </ul>
+
+    <div class="mt-16 grid gap-6 lg:grid-cols-[3fr_2fr]">
+      <FeatureFinderCta t={t} />
+      <section class="rounded-2xl border border-quran-100 bg-quran-50 p-6 dark:border-quran-300/30 dark:bg-gray-800">
+        <h2 class="text-2xl font-bold mb-2">{t.ui.guide.ctaTitle}</h2>
+        <p class="text-gray-600 dark:text-gray-300 mb-5">{t.ui.guide.ctaDesc}</p>
+        <StoreButtons t={t} />
+      </section>
+    </div>
+  </div>
+</BaseLayout>

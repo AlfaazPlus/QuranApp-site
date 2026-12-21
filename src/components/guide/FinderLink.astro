@@ -1,0 +1,17 @@
+---
+import { localeData, localePath } from "../../data/i18n";
+
+type Category = keyof ReturnType<typeof localeData>["pages"]["features"]["finder"]["categories"];
+
+interface Props {
+  /** Feature finder category whose localized name is used as the search query. */
+  category: Category;
+}
+
+const { category } = Astro.props;
+const t = localeData(Astro.currentLocale);
+const query = t.pages.features.finder.categories[category];
+const href = `${localePath(t.meta.code, "/features/")}?q=${encodeURIComponent(query)}#feature-finder`;
+---
+
+<a href={href}><slot /></a>

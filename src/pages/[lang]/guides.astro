@@ -1,0 +1,19 @@
+---
+import GuidesPage from "../../components/pages/GuidesPage.astro";
+import { localizedPages, type LocaleData } from "../../data/i18n";
+
+export function getStaticPaths() {
+  return localizedPages.map((t) => ({
+    params: { lang: t.meta.code },
+    props: { t },
+  }));
+}
+
+interface Props {
+  t: LocaleData;
+}
+
+const { t } = Astro.props;
+---
+
+<GuidesPage t={t} />

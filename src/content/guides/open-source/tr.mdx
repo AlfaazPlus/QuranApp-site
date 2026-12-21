@@ -1,0 +1,71 @@
+---
+title: "Android için Açık Kaynaklı Kur'an Uygulaması | QuranApp"
+description: "QuranApp'in kaynak kodu {license} lisansıyla GitHub'da. Google Play, IzzyOnDroid veya GitHub'dan kurun; koda, çevirilere ya da hata bildirimlerine katkı verin."
+keywords: "açık kaynak kuran uygulaması, kuran github, kuran f-droid, kuran izzyondroid, google play olmadan kuran, özgür kuran uygulaması"
+breadcrumb: "Açık Kaynak Kur'an"
+h1: "Android için Açık Kaynaklı Bir Kur'an Uygulaması"
+summary: "QuranApp'in bütün kodu Ocak 2023'ten beri {license} lisansıyla GitHub'da herkese açık. Kodu okuyabilir, uygulamayı kendiniz derleyebilir, Google Play olmadan kurabilir ve düzeltme ya da çeviri gönderebilirsiniz."
+takeaways:
+  - "{license} lisanslı: herkes kodu okuyabilir, değiştirebilir ve aynı lisansla paylaşabilir."
+  - "Google Play'den, IzzyOnDroid'den veya GitHub'dan APK olarak kurun."
+  - "Uygulamanın arayüzünü gönüllüler Weblate'te çeviriyor."
+  - "Kendi meal veya tefsir dosyanızı içe aktarabilirsiniz."
+faqs:
+  - q: "QuranApp hangi lisansla dağıtılıyor?"
+    a: "GNU Genel Kamu Lisansı, sürüm 3 ({license}). Paylaştığınız şey aynı lisansla kaldığı sürece kodu kullanabilir, inceleyebilir, değiştirebilir ve paylaşabilirsiniz."
+  - q: "Google Play olmadan kurabilir miyim?"
+    a: "Evet. Bir F-Droid istemcisiyle IzzyOnDroid'den alın ya da APK'yı GitHub Releases'tan indirin."
+  - q: "Google Play Hizmetleri gerekir mi?"
+    a: "Hayır. QuranApp hiçbir Google Play Hizmetleri kütüphanesi kullanmaz, bu yüzden onlar olmayan telefonlarda da çalışır."
+  - q: "Ana F-Droid deposunda var mı?"
+    a: "Şu an için yok. Birkaç dokunuşla F-Droid ve benzeri uygulamalara ekleyebileceğiniz IzzyOnDroid'de bulunuyor."
+  - q: "Bir ayetteki veya mealdeki hatayı nasıl bildiririm?"
+    a: "GitHub'daki ayet bildirim formunu kullanın. Hangi ayet, hangi meal ve neyin yanlış olduğunu yazın ki kaynağıyla karşılaştırılabilsin."
+---
+
+## Burada açık kaynak ne demek
+
+Uygulamanın tüm kodu <Link to="github">GitHub</Link>'da. Kotlin ve Compose Multiplatform ile yazıldı. {license} lisansı, paylaştığınız her şey aynı lisansla kaldığı sürece kodu okumanıza, değiştirmenize ve paylaşmanıza izin verir.
+
+Çoğu kişi için işin pratik tarafı güven. Kur'an uygulaması her gün açtığınız bir şey ve kod açık olduğu için içinde gizlenmiş reklam veya takip aracı olmadığını herkes kontrol edebilir. Uygulamanın neleri toplayıp neleri toplamadığı <Link href="/ad-free-quran-app/">reklamsız uygulama rehberinde</Link> anlatılıyor.
+
+## Nereden edinilir
+
+| Kaynak | Kimin için uygun |
+| --- | --- |
+| <Link to="playStore">Google Play</Link> | Otomatik güncellemelerle en kolay kurulum |
+| <Link to="izzyOnDroid">IzzyOnDroid</Link> | F-Droid veya Droid-ify gibi bir istemciyle, Google'sız telefonlar |
+| <Link to="githubReleases">GitHub Releases</Link> | APK dosyasını indirip kendiniz kurmak |
+
+Üçünde de aynı uygulama, aynı özellikler var. QuranApp Google Play Hizmetleri kullanmadığı için onlar olmayan telefonlarda da sorunsuz çalışır.
+
+## Kur'an verileri nereden geliyor
+
+Arapça metin, mealler, tefsirler ve sesler yıllardır bu işi yapan projelerden geliyor. Uygulamanın teşekkür ettikleri arasında <Link to="quranEnc">QuranEnc</Link>, <Link to="tanzil">Tanzil</Link>, <Link to="quranCom">quran.com</Link>, <Link to="quranDb">qurandb.com</Link>, <Link to="tarteel">tarteel.ai</Link>, <Link to="quranicaudio">quranicaudio.com</Link> ve <Link to="everyayah">everyayah.com</Link> var.
+
+Bir ayette veya mealde hata görürseniz kaynağıyla karşılaştırılabilmesi için bir <Link to="verseReport">ayet bildirimi</Link> gönderin.
+
+## Nasıl yardım edebilirsiniz
+
+Yardım etmek için kod yazmanız gerekmiyor:
+
+- **Uygulamayı çevirin.** Arayüz <Link to="weblate">Weblate</Link> üzerinde çevriliyor. Mevcut bir dili iyileştirebilir veya yeni bir dil isteyebilirsiniz.
+- **Hataları bildirin.** <Link to="githubNewIssue">GitHub formları</Link> yazılım hatalarını, ayet veya meal hatalarını, özellik fikirlerini ve soruları kapsıyor.
+- **Meal, tefsir veya tilavet önerin.** <Link to="githubContributing">Katkı rehberi</Link> dosya biçimlerini ve nelerin gerektiğini açıklıyor.
+- **Kod yazın.** Depoyu fork'layın, değişikliğinizi yapın ve bir pull request açın. Kurulum adımları katkı rehberinde.
+
+Sorular ve fikirler için <Link to="discord">Discord</Link>, <Link to="matrix">Matrix</Link> ve <Link to="telegram">Telegram</Link> da açık.
+
+## Kendi meal veya tefsirinizi kullanmak
+
+Uygulamada olmayan bir meal veya tefsiriniz varsa kendiniz yükleyebilirsiniz:
+
+<Steps>
+  <Step title="Developer mode'u açın">Ayarlar → Diğer ayarlar → Gelişmiş ayarlar bölümüne gidip Developer mode'u açın (seçenek İngilizce yazılıdır).</Step>
+  <Step title="Dosyayı hazırlayın">Meali veya tefsiri, GitHub'daki özel çeviri rehberinde anlatılan JSON biçimine getirin.</Step>
+  <Step title="İçe aktarın">Dosyayı Ayarlar → Okuyucu ayarları → Mealler veya Tefsir bölümünden içe aktarın. Aynı dosyayı tekrar içe aktarmak eski kopyanın yerini alır.</Step>
+</Steps>
+
+Biçimin tamamı <Link to="githubCustomTranslation">özel çeviri rehberinde</Link>.
+
+<FeatureCheck />

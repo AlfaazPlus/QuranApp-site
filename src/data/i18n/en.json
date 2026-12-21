@@ -20,12 +20,31 @@
     "allDownloadOptions": "All Download Options",
     "viewScreenshots": "View Screenshots",
     "downloadCta": "Download QuranApp",
-    "downloadApkCta": "Download APK / Play Store",
     "yes": "Yes",
     "no": "No",
     "manual": "Manual",
     "yesFdroid": "Yes (via F-Droid client)",
-    "skipToContent": "Skip to main content"
+    "skipToContent": "Skip to main content",
+    "guide": {
+      "onThisPage": "On this page",
+      "atAGlance": "In short",
+      "updated": "Updated %date",
+      "readTime": "%n min read",
+      "ctaTitle": "Get QuranApp",
+      "ctaDesc": "Free, with no ads. Works offline too.",
+      "relatedTitle": "Other guides",
+      "reciterStyles": {
+        "Murattal": "Murattal",
+        "Mujawwad": "Mujawwad",
+        "Muallim": "Muallim (teaching)"
+      },
+      "allReciters": "See all %n reciters"
+    },
+    "notFound": {
+      "title": "Page not found",
+      "text": "This page doesn't exist or has moved.",
+      "home": "Go to the home page"
+    }
   },
   "nav": {
     "home": "Home",
@@ -37,7 +56,8 @@
     "download": "Download",
     "faq": "FAQ",
     "donate": "Donate",
-    "tagline": "Read & explore"
+    "tagline": "Read & explore",
+    "guides": "Guides"
   },
   "hero": {
     "h1Start": "QuranApp – Read, Listen, and Understand the ",
@@ -293,8 +313,8 @@
     "copyright": "QuranApp by AlfaazPlus. All rights reserved.",
     "privacy": "Privacy Policy",
     "support": "Support",
-    "wordByWord": "Word by Word",
-    "memorization": "Memorization (Hifz)"
+    "guides": "Guides",
+    "allGuides": "All guides"
   },
   "pages": {
     "download": {
@@ -1042,241 +1062,13 @@
       "intro": "Answers about offline use, privacy, APK downloads, open-source code, and platform support.",
       "keywords": "QuranApp FAQ, offline Quran questions, ad-free Quran privacy, QuranApp iOS status, QuranApp APK"
     },
-    "adFree": {
-      "title": "Ad-Free Quran App for Android – No Ads, No Tracking | QuranApp",
-      "description": "100% ad-free, open-source Quran app for Android with zero tracking, {translations} translations, tafsir, and offline audio.",
-      "keywords": "quran app with no ads, quran app without ads, ad free quran app, privacy quran app, AlfaazPlus",
-      "breadcrumb": "Ad-Free Quran App",
-      "h1": "Quran App With No Ads, No Tracking, and No Subscriptions",
-      "intro": "Many popular Quran apps interrupt recitation with banner ads, full-screen video popups, or hidden analytics trackers. QuranApp by AlfaazPlus is built from the ground up to be 100% ad-free, open-source, and focused entirely on reading and understanding the Qur'an.",
-      "highlights": [
-        {
-          "title": "Zero Ads & Zero Paywalls",
-          "desc": "Every feature—{translations} translations in {translationLanguages} languages, {recitations} recitations, tafsir, and word-by-word—is unlocked from day one with no in-app purchases."
-        },
-        {
-          "title": "No Analytics or Accounts",
-          "desc": "No sign-in required, no telemetry, and no third-party ad SDKs. Your bookmarks, notes, and reading history stay on your device."
-        }
-      ],
-      "tableTitle": "QuranApp vs. Typical Ad-Supported Quran Apps",
-      "colFeature": "Feature",
-      "colApp": "QuranApp",
-      "colOther": "Typical Free Quran Apps",
-      "rows": [
-        [
-          "Banner or video ads",
-          "None (100% ad-free)",
-          "Frequent ads unless you pay"
-        ],
-        [
-          "Analytics & ad trackers",
-          "Zero trackers",
-          "Ad networks & usage profiling"
-        ],
-        [
-          "Account / sign-in required",
-          "No account needed",
-          "Often required for sync"
-        ],
-        [
-          "Source code",
-          "Open-source ({license})",
-          "Closed source"
-        ],
-        [
-          "Offline translations & audio",
-          "Full offline support",
-          "Often gated behind premium"
-        ]
-      ],
-      "permTitle": "Minimal Permissions & Network Transparency",
-      "permDesc": "QuranApp does not request GPS location, camera, microphone, or contacts access. Network access is used strictly when you choose to download a translation, tafsir, script font, or recitation audio file. The only optional runtime permission is notifications, if you enable the daily Verse of the Day reminder.",
-      "faqs": [
-        {
-          "q": "Why does QuranApp have zero ads or subscriptions?",
-          "a": "QuranApp is a community-supported, open-source project licensed under {license}. It is funded by voluntary donations rather than advertising or paywalls."
-        },
-        {
-          "q": "Does QuranApp include Firebase Analytics or Crashlytics?",
-          "a": "No. QuranApp does not include ad networks, analytics SDKs, or behavioral tracking frameworks."
-        },
-        {
-          "q": "How does QuranApp make money without ads?",
-          "a": "It doesn't sell data or show ads. Development is supported by open-source contributors and optional user donations."
-        }
-      ]
-    },
-    "openSource": {
-      "title": "Open-Source Quran App for Android ({license} & GitHub) | QuranApp",
-      "description": "Open-source ({license}) Quran app for Android. Inspect the code on GitHub, install via IzzyOnDroid (F-Droid), or grab the signed APK.",
-      "keywords": "open source quran app, open source quran, quran open source, quran app github, fdroid quran app",
-      "breadcrumb": "Open Source Quran App",
-      "h1": "Open-Source Quran App for Android ({license})",
-      "intro": "QuranApp by AlfaazPlus has been open-source on GitHub since January 26, 2023. Every screen, network call, and resource loader is public—so you never have to guess how your Quran app handles your privacy.",
-      "highlights": [
-        {
-          "title": "Transparent & Auditable Code",
-          "desc": "Licensed under {license}. Verify for yourself that there are no hidden analytics, ad SDKs, or telemetry endpoints."
-        },
-        {
-          "title": "F-Droid (IzzyOnDroid) & GitHub APK",
-          "desc": "Install via IzzyOnDroid for privacy-focused Android setups, or download signed APKs directly from GitHub Releases."
-        }
-      ],
-      "sourcesTitle": "Verified Data Sources",
-      "sourcesDesc": "QuranApp relies on established, community-verified Quranic data projects including QuranEnc, Tanzil, quran.com, and qurandb.com.",
-      "contribTitle": "How You Can Contribute",
-      "contribItems": [
-        "Code & Bug Fixes: Read the contribution guidelines and open a pull request on GitHub.",
-        "App Interface Translations: Help translate QuranApp's UI into more languages so Muslims worldwide can navigate comfortably.",
-        "Report Issues & Verse Reports: File bugs on GitHub Issues or submit translation/text corrections via the Verse Report template."
-      ],
-      "githubBtn": "View Source on GitHub",
-      "izzyBtn": "Get on IzzyOnDroid",
-      "faqs": [
-        {
-          "q": "What license does QuranApp use?",
-          "a": "QuranApp is licensed under the GNU General Public License v3.0 ({license}). Anyone can inspect, fork, and contribute to the source code."
-        },
-        {
-          "q": "Can I install QuranApp without Google Play Services?",
-          "a": "Yes. You can install QuranApp via the IzzyOnDroid F-Droid repository or download the signed APK directly from GitHub Releases."
-        },
-        {
-          "q": "How can I report a translation or verse issue?",
-          "a": "You can use the dedicated Verse Report issue template on the AlfaazPlus/QuranApp GitHub repository."
-        }
-      ]
-    },
-    "offline": {
-      "title": "Offline Quran App for Android – Tafsir & Audio | QuranApp",
-      "description": "Read and listen to the Qur'an offline on Android. Download {translations} translations, tafsirs, and {recitations} recitations once.",
-      "keywords": "offline quran app, quran reading app, free quran reading app, read quran offline android",
-      "breadcrumb": "Offline Quran App",
-      "h1": "Offline Quran Reading & Audio App for Android",
-      "intro": "Whether you are on a flight, in a masjid without Wi-Fi, or simply prefer an offline-first phone, QuranApp lets you download exactly the translations, tafsirs, fonts, and recitations you want—then works 100% offline.",
-      "highlights": [
-        {
-          "title": "Selective Translations & Tafsir",
-          "desc": "Download only the languages and tafsirs you need from {translations} options across {translationLanguages} languages."
-        },
-        {
-          "title": "Offline Audio Recitations",
-          "desc": "Save Surahs from {recitations} reciters with verse-by-verse highlighting and repeat loops for memorization."
-        },
-        {
-          "title": "Local Backups",
-          "desc": "Bookmarks, notes, and collections never require cloud sync—export or auto-backup to a file anytime."
-        }
-      ],
-      "stepsTitle": "How to Set Up QuranApp for Full Offline Use",
-      "steps": [
-        "Download Translations: Open the top-right menu → Settings → Reader Settings → Translations → tap Download on your preferred languages.",
-        "Download Tafsir: Go to Settings → Reader Settings → Tafsir and download the tafsir you want available offline.",
-        "Download Arabic Script Fonts: Under Reader Settings → Scripts, choose Uthmani or IndoPak (downloaded fonts stay cached locally).",
-        "Download Recitations: Go to Settings → Other Settings → Download Recitations and save audio for offline listening."
-      ],
-      "faqs": [
-        {
-          "q": "Does the Arabic Qur'an text work offline immediately?",
-          "a": "Yes. Core Mushaf navigation and reading work offline, and you can download additional Arabic script fonts, translations, tafsirs, and audio recitations for full offline access."
-        },
-        {
-          "q": "Can I download just specific Surahs instead of the entire Qur'an audio?",
-          "a": "Yes. You can download recitations selectively so you don't waste phone storage."
-        },
-        {
-          "q": "Are bookmarks and notes stored offline?",
-          "a": "Yes. All bookmarks, notes, and verse collections are stored locally on your device, and you can export or auto-backup them to a local file."
-        }
-      ]
-    },
-    "wordByWord": {
-      "title": "Word-by-Word Quran App & Tafsir Guide | QuranApp",
-      "description": "Learn the Qur'an word by word on Android with translation, transliteration, audio pronunciation, and offline tafsir. Free, ad-free, and open-source.",
-      "keywords": "word by word quran app, quran transliteration app, quran tafsir app, learn arabic quran words",
-      "breadcrumb": "Word-by-Word Quran",
-      "h1": "Word-by-Word Quran Translation, Audio & Tafsir",
-      "intro": "Understand every verse at the word level with parallel translations, transliteration, tap-to-hear pronunciation, and multiple offline tafsirs—all inside a fast, ad-free Android app.",
-      "highlights": [
-        {
-          "title": "Tap-to-Hear Word Audio",
-          "desc": "Tap any Arabic word to hear its pronunciation clearly while reading."
-        },
-        {
-          "title": "Transliteration & Meaning",
-          "desc": "Toggle word-by-word translation and transliteration independently to match your level."
-        },
-        {
-          "title": "Side-by-Side Translations",
-          "desc": "Combine up to {translations} translations across {translationLanguages} languages with footnotes and tafsir."
-        }
-      ],
-      "stepsTitle": "How to Enable Word-by-Word Study",
-      "steps": [
-        "Open the top-right menu in QuranApp and tap Settings.",
-        "Under Reader Settings, tap Word by Word.",
-        "Choose your preferred language for word meanings.",
-        "Toggle Translation, Transliteration, or Word Audio on or off anytime."
-      ],
-      "faqs": [
-        {
-          "q": "Can I use word-by-word translation offline?",
-          "a": "Yes. Download the word-by-word data and tafsirs once, then study anywhere without internet."
-        },
-        {
-          "q": "Can I hear how an individual Arabic word is pronounced?",
-          "a": "Yes. Enable word audio in Reader Settings and tap any word in the reading view."
-        },
-        {
-          "q": "Does it support both Uthmani and IndoPak scripts?",
-          "a": "Yes. Switch Arabic scripts anytime under Settings → Reader Settings → Scripts."
-        }
-      ]
-    },
-    "memorization": {
-      "title": "Quran Memorization (Hifz) App for Android | QuranApp",
-      "description": "Memorize the Qur'an without distractions using repeat loops, verse highlighting, spotlight mode, and offline recitations. Free and ad-free.",
-      "keywords": "quran memorization app, hifz app android, quran repeat audio, memorize quran offline",
-      "breadcrumb": "Quran Memorization",
-      "h1": "Distraction-Free Quran Memorization (Hifz)",
-      "intro": "Stay focused while memorizing and revising Surahs with verse-by-verse audio highlighting, repeat options, spotlight mode, custom bookmarks, and offline recitations from {recitations} reciters.",
-      "highlights": [
-        {
-          "title": "Repeat & Verse Highlighting",
-          "desc": "Loop verses while listening to {recitations} reciters with synchronized highlighting."
-        },
-        {
-          "title": "Spotlight Reading Mode",
-          "desc": "Isolate a single verse in distraction-free mode for focused memorization and revision."
-        },
-        {
-          "title": "Bookmarks & Collections",
-          "desc": "Organize revision sets with notes and custom collections—backed up locally."
-        }
-      ],
-      "stepsTitle": "Recommended Hifz Workflow in QuranApp",
-      "steps": [
-        "Download your preferred reciter under Settings → Other Settings → Download Recitations.",
-        "Choose your Arabic script (Uthmani or IndoPak) and comfortable text size for easy visual recall.",
-        "Use audio repeat and verse-by-verse highlighting to lock in each ayah.",
-        "Save tricky verses in a custom collection or bookmark with notes for daily revision."
-      ],
-      "faqs": [
-        {
-          "q": "Can I listen to recitations offline while memorizing?",
-          "a": "Yes. Download individual Surahs or reciters once and replay them without internet."
-        },
-        {
-          "q": "Does QuranApp interrupt Hifz sessions with ads?",
-          "a": "Never. QuranApp is 100% ad-free with zero popups, banners, or tracking."
-        },
-        {
-          "q": "Will my bookmarks and revision lists sync without an account?",
-          "a": "No account is needed—everything stays on your device, with manual export and auto-backup to a local file."
-        }
-      ]
+    "guides": {
+      "title": "QuranApp Guides: Offline Reading, Word by Word & More",
+      "description": "Short, practical guides to QuranApp: reading offline, word-by-word meanings, memorizing, and what the app does and doesn't do with your data.",
+      "keywords": "quran app guide, how to use quran app, quran app help, offline quran, word by word quran",
+      "breadcrumb": "Guides",
+      "h1": "QuranApp Guides",
+      "intro": "Practical guides to getting more out of QuranApp, from reading without internet to studying the Quran word by word."
     }
   }
 }

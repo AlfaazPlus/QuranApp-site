@@ -1,0 +1,41 @@
+---
+import { localePath, siteStats, type LocaleData } from "../data/i18n";
+
+interface Props {
+  t: LocaleData;
+  compact?: boolean;
+}
+
+const { t, compact = false } = Astro.props;
+const lang = t.meta.code;
+---
+
+<div class:list={["flex gap-3", compact ? "flex-col" : "flex-wrap"]}>
+  <a target="_blank" rel="noopener" href={siteStats.links.playStore} class="btn-primary">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658L16.802 8.99l-2.303 2.303-8.635-8.635z" />
+    </svg>
+    <span>{t.hero.play}</span>
+  </a>
+  {
+    compact ? (
+      <a href={localePath(lang, "/download/")} class="btn-secondary">
+        {t.ui.allDownloadOptions}
+      </a>
+    ) : (
+      <>
+        <a target="_blank" rel="noopener" href={siteStats.links.izzyOnDroid} class="btn-secondary">
+          <span>{t.hero.izzy}</span>
+        </a>
+        <a target="_blank" rel="noopener" href={siteStats.links.githubReleases} class="btn-secondary">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>{t.hero.apk}</span>
+        </a>
+      </>
+    )
+  }
+</div>

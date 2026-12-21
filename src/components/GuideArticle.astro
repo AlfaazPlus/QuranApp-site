@@ -1,0 +1,247 @@
+---
+import { getEntry, render } from "astro:content";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Accordion from "./Accordion.astro";
+import AccordionItem from "./AccordionItem.astro";
+import Breadcrumb from "./Breadcrumb.astro";
+import StoreButtons from "./StoreButtons.astro";
+import { guideComponents } from "./guide";
+import guides from "../data/guides.json";
+import { guideKeysByRecency, listGuides, readMinutesFor, type GuideKey } from "../data/guideList";
+import { interpolate, localePath, siteStats, type LocaleData } from "../data/i18n";
+
+interface Props {
+  t: LocaleData;
+  guide: keyof typeof guides;
+}
+
+const { t, guide } = Astro.props;
+const lang = t.meta.code;
+const g = t.ui.guide;
+const meta = guides[guide];
+
+const entry = await getEntry("guides", `${guide}/${lang}`);
+if (!entry) throw new Error(`Missing guide content: src/content/guides/${guide}/${lang}.mdx`);
+const { Content, headings } = await render(entry);
+const p = interpolate(entry.data);
+
+const baseUrl = siteStats.baseUrl;
+const canonicalPath = localePath(lang, meta.path);
+const pageUrl = `${baseUrl}${canonicalPath}`;
+
+const faqId = t.ui.faqHeading
+  .toLowerCase()
+  .replace(/[^\p{L}\p{M}\p{N}]+/gu, "-")
+  .replace(/^-+|-+$/g, "");
+const toc = [
+  ...headings.filter((h) => h.depth === 2).map((h) => ({ id: h.slug, title: h.text })),
+  ...(p.faqs.length ? [{ id: faqId, title: t.ui.faqHeading }] : []),
+];
+
+// Hand-picked related guides first, then the most recently updated ones.
+const RELATED_LIMIT = 3;
+const relatedKeys = [...new Set([...((meta as { related?: GuideKey[] }).related ?? []), ...guideKeysByRecency])]
+  .filter((key) => key !== guide)
+  .slice(0, RELATED_LIMIT);
+const related = await listGuides(lang, relatedKeys);
+const hub = t.pages.guides;
+
+const readMinutes = readMinutesFor(p, entry.body);
+const updatedLabel = new Intl.DateTimeFormat(lang, { dateStyle: "long", timeZone: "UTC" }).format(new Date(meta.updated));
+
+const author = {
+  "@type": "Organization",
+  "@id": siteStats.links.alfaazplus,
+  name: "AlfaazPlus",
+  url: siteStats.links.alfaazplus,
+  logo: `${baseUrl}/images/siteicons/icon-512.png`,
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: t.nav.home, item: `${baseUrl}${localePath(lang, "/")}` },
+        { "@type": "ListItem", position: 2, name: hub.breadcrumb, item: `${baseUrl}${localePath(lang, "/guides/")}` },
+        { "@type": "ListItem", position: 3, name: p.breadcrumb, item: pageUrl },
+      ],
+    },
+    {
+      "@type": "Article",
+      "@id": `${pageUrl}#article`,
+      headline: p.h1,
+      description: p.description,
+      inLanguage: lang,
+      url: pageUrl,
+      mainEntityOfPage: pageUrl,
+      datePublished: meta.published,
+      dateModified: meta.updated,
+      image: { "@type": "ImageObject", url: `${baseUrl}${meta.image}`, width: meta.imageWidth, height: meta.imageHeight },
+      author,
+      publisher: author,
+      about: {
+        "@type": "SoftwareApplication",
+        name: "QuranApp",
+        operatingSystem: "Android",
+        applicationCategory: "EducationApplication",
+        url: `${baseUrl}${localePath(lang, "/")}`,
+      },
+    },
+    ...(p.faqs.length
+      ? [
+          {
+            "@type": "FAQPage",
+            mainEntity: p.faqs.map((f) => ({
+              "@type": "Question",
+              name: f.q,
+              acceptedAnswer: { "@type": "Answer", text: f.a },
+            })),
+          },
+        ]
+      : []),
+  ],
+};
+---
+
+<BaseLayout
+  title={p.title}
+  description={p.description}
+  keywords={p.keywords}
+  canonicalPath={canonicalPath}
+  lang={lang}
+  dir={t.meta.dir as "ltr" | "rtl"}
+  ogLocale={t.meta.ogLocale}
+  jsonLd={jsonLd}
+  t={t}
+  ogType="article"
+  articlePublished={meta.published}
+  articleModified={meta.updated}
+>
+  <div class="hero-surface py-12 md:py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Breadcrumb t={t} currentLabel={p.breadcrumb} parents={[{ label: hub.breadcrumb, path: "/guides/" }]} />
+      <div class="grid gap-12 lg:grid-cols-[minmax(0,1fr)_17rem]">
+        <article class="min-w-0 max-w-3xl">
+          <header class="mb-8">
+            <h1 class="text-3xl sm:text-5xl font-bold mb-5 leading-tight">{p.h1}</h1>
+            <p class="text-xl leading-relaxed text-gray-700 dark:text-gray-300 mb-4">{p.summary}</p>
+            <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-gray-500 dark:text-gray-400">
+              <time datetime={meta.updated}>{g.updated.replace("%date", updatedLabel)}</time>
+              <span aria-hidden="true">·</span>
+              <span>{g.readTime.replace("%n", String(readMinutes))}</span>
+              <span aria-hidden="true">·</span>
+              <span class="font-medium text-gold-dark dark:text-gold">{t.ui.ratingBadge}</span>
+            </p>
+            <div class="mt-6 lg:hidden">
+              <StoreButtons t={t} />
+            </div>
+          </header>
+
+          {
+            p.takeaways.length > 0 && (
+              <div class="rounded-2xl border border-quran-100 bg-quran-50 p-6 mb-6 dark:border-quran-300/30 dark:bg-quran/10">
+                <h2 class="text-lg font-bold mb-4">{g.atAGlance}</h2>
+                <ul class="space-y-3">
+                  {p.takeaways.map((item) => (
+                    <li class="flex gap-3 text-gray-700 dark:text-gray-300">
+                      <svg class="mt-1 h-5 w-5 shrink-0 text-quran dark:text-quran-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5 13l4 4L19 7" />
+                      </svg>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )
+          }
+
+          <details class="group lg:hidden mb-12 rounded-2xl border border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-800">
+            <summary class="flex cursor-pointer list-none items-center justify-between px-5 py-4 font-semibold [&::-webkit-details-marker]:hidden">
+              {g.onThisPage}
+              <svg class="h-5 w-5 text-gray-400 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </summary>
+            <nav aria-label={g.onThisPage} class="border-t border-gray-200 px-5 py-4 dark:border-gray-700">
+              <ol class="list-decimal ps-5 space-y-1.5 text-quran dark:text-quran-200">
+                {toc.map((item) => <li><a href={`#${item.id}`} class="hover:underline">{item.title}</a></li>)}
+              </ol>
+            </nav>
+          </details>
+
+          <div class="guide-prose mb-14">
+            <Content components={guideComponents} />
+          </div>
+
+          {
+            p.faqs.length > 0 && (
+              <section id={faqId} class="mb-14">
+                <h2 class="text-2xl sm:text-3xl font-bold mb-4 leading-tight">{t.ui.faqHeading}</h2>
+                <Accordion>
+                  {p.faqs.map((item) => (
+                    <AccordionItem title={item.q}>
+                      <p>{item.a}</p>
+                    </AccordionItem>
+                  ))}
+                </Accordion>
+              </section>
+            )
+          }
+
+          <section class="mb-14 lg:hidden rounded-2xl border border-quran-100 bg-white p-6 dark:border-quran-300/30 dark:bg-gray-800">
+            <p class="text-xl font-bold mb-1">{g.ctaTitle}</p>
+            <p class="text-gray-600 dark:text-gray-300 mb-5">{g.ctaDesc}</p>
+            <StoreButtons t={t} />
+          </section>
+
+          <nav aria-labelledby="related-guides" class="border-t border-gray-200 pt-8 dark:border-gray-700">
+            <h2 id="related-guides" class="text-xl font-bold mb-2">{g.relatedTitle}</h2>
+            <ul class="divide-y divide-gray-200 dark:divide-gray-700">
+              {
+                related.map((c) => (
+                  <li>
+                    <a href={localePath(lang, c.path)} class="group flex items-center gap-4 py-4">
+                      <span class="min-w-0 flex-1">
+                        <span class="block text-lg font-semibold text-gray-900 group-hover:text-quran dark:text-gray-100 dark:group-hover:text-quran-200">{c.title}</span>
+                        <span class="mt-0.5 block text-gray-600 dark:text-gray-400">{c.description}</span>
+                      </span>
+                      <svg class="h-5 w-5 shrink-0 text-gray-400 group-hover:text-quran rtl:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                      </svg>
+                    </a>
+                  </li>
+                ))
+              }
+            </ul>
+          </nav>
+        </article>
+
+        <aside class="hidden lg:block">
+          <div class="sticky top-24 space-y-6">
+            <nav aria-label={g.onThisPage}>
+              <p class="text-sm font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-3">{g.onThisPage}</p>
+              <ol class="space-y-2 border-s border-gray-200 dark:border-gray-700 text-sm">
+                {
+                  toc.map((item) => (
+                    <li>
+                      <a href={`#${item.id}`} class="block -ms-px border-s-2 border-transparent ps-4 text-gray-600 hover:border-quran hover:text-quran dark:text-gray-300 dark:hover:text-quran-200">
+                        {item.title}
+                      </a>
+                    </li>
+                  ))
+                }
+              </ol>
+            </nav>
+            <div class="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-800">
+              <p class="font-bold mb-1">{g.ctaTitle}</p>
+              <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">{g.ctaDesc}</p>
+              <StoreButtons t={t} compact />
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

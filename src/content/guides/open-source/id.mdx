@@ -1,0 +1,71 @@
+---
+title: "Aplikasi Al-Qur'an Open Source untuk Android | QuranApp"
+description: "Kode sumber QuranApp ada di GitHub dengan lisensi {license}. Pasang dari Google Play, IzzyOnDroid, atau GitHub, dan bantu lewat kode, terjemahan, atau laporan."
+keywords: "aplikasi quran open source, quran github, quran f-droid, quran izzyondroid, aplikasi quran tanpa google play, aplikasi quran sumber terbuka"
+breadcrumb: "Al-Qur'an Open Source"
+h1: "Aplikasi Al-Qur'an Open Source untuk Android"
+summary: "Seluruh kode QuranApp terbuka di GitHub sejak Januari 2023, dengan lisensi {license}. Anda bisa membacanya, membangun aplikasinya sendiri, memasangnya tanpa Google Play, dan mengirim perbaikan atau terjemahan."
+takeaways:
+  - "Berlisensi {license}: siapa pun boleh membaca, mengubah, dan membagikan kodenya dengan lisensi yang sama."
+  - "Pasang dari Google Play, IzzyOnDroid, atau sebagai APK dari GitHub."
+  - "Tampilan aplikasi diterjemahkan oleh relawan di Weblate."
+  - "Anda bisa mengimpor file terjemahan atau tafsir sendiri."
+faqs:
+  - q: "QuranApp memakai lisensi apa?"
+    a: "GNU General Public License versi 3 ({license}). Anda boleh memakai, mempelajari, mengubah, dan membagikan kodenya, asalkan yang Anda bagikan memakai lisensi yang sama."
+  - q: "Bisakah dipasang tanpa Google Play?"
+    a: "Bisa. Ambil dari IzzyOnDroid dengan klien F-Droid, atau unduh APK dari GitHub Releases."
+  - q: "Apakah butuh Google Play Services?"
+    a: "Tidak. QuranApp tidak memakai pustaka Google Play Services, jadi bisa jalan di ponsel yang tidak memilikinya."
+  - q: "Apakah ada di repositori utama F-Droid?"
+    a: "Untuk saat ini belum. Aplikasi ini ada di IzzyOnDroid, yang bisa ditambahkan ke F-Droid dan aplikasi serupa dengan beberapa ketukan."
+  - q: "Bagaimana cara melaporkan kesalahan pada ayat atau terjemahan?"
+    a: "Gunakan formulir laporan ayat di GitHub. Sebutkan ayat mana, terjemahan apa, dan apa yang salah, supaya bisa dicek dengan sumbernya."
+---
+
+## Arti sumber terbuka di sini
+
+Kode seluruh aplikasi ada di <Link to="github">GitHub</Link>. Aplikasi ini ditulis dengan Kotlin dan Compose Multiplatform. Lisensi {license} membolehkan Anda membaca, mengubah, dan membagikan kodenya, selama apa yang Anda bagikan tetap memakai lisensi yang sama.
+
+Bagi kebanyakan orang, manfaat nyatanya adalah kepercayaan. Aplikasi Al-Qur'an dibuka setiap hari, dan karena kodenya terbuka, siapa pun bisa memastikan tidak ada iklan atau pelacak yang disembunyikan. <Link href="/ad-free-quran-app/">Panduan tanpa iklan</Link> menjelaskan apa yang dikumpulkan aplikasi dan apa yang tidak.
+
+## Tempat mendapatkannya
+
+| Sumber | Cocok untuk |
+| --- | --- |
+| <Link to="playStore">Google Play</Link> | Cara pasang paling mudah, dengan pembaruan otomatis |
+| <Link to="izzyOnDroid">IzzyOnDroid</Link> | Ponsel tanpa Google, lewat klien seperti F-Droid atau Droid-ify |
+| <Link to="githubReleases">GitHub Releases</Link> | Mengunduh file APK dan memasangnya sendiri |
+
+Dari ketiganya Anda mendapat aplikasi yang sama dengan fitur yang sama. QuranApp tidak memakai Google Play Services, jadi tetap lancar di ponsel yang tidak memilikinya.
+
+## Asal data Al-Qur'an
+
+Teks Arab, terjemahan, tafsir, dan audio berasal dari proyek-proyek yang sudah bertahun-tahun mengerjakannya. Di antara yang disebut dalam ucapan terima kasih aplikasi ini ada <Link to="quranEnc">QuranEnc</Link>, <Link to="tanzil">Tanzil</Link>, <Link to="quranCom">quran.com</Link>, <Link to="quranDb">qurandb.com</Link>, <Link to="tarteel">tarteel.ai</Link>, <Link to="quranicaudio">quranicaudio.com</Link>, dan <Link to="everyayah">everyayah.com</Link>.
+
+Kalau Anda menemukan kesalahan pada ayat atau terjemahan, kirim <Link to="verseReport">laporan ayat</Link> supaya bisa dicek dengan sumbernya.
+
+## Cara membantu
+
+Anda tidak harus bisa koding untuk membantu:
+
+- **Menerjemahkan aplikasi.** Tampilan aplikasi diterjemahkan di <Link to="weblate">Weblate</Link>. Anda bisa memperbaiki bahasa yang sudah ada atau meminta bahasa baru.
+- **Melaporkan bug dan kesalahan.** <Link to="githubNewIssue">Formulir di GitHub</Link> mencakup bug, kesalahan ayat atau terjemahan, usulan fitur, dan pertanyaan.
+- **Mengusulkan terjemahan, tafsir, atau murattal.** <Link to="githubContributing">Panduan kontribusi</Link> menjelaskan format file dan apa saja yang diperlukan.
+- **Menulis kode.** Fork repositorinya, buat perubahan, lalu buka pull request. Langkah persiapannya ada di panduan kontribusi.
+
+Pertanyaan dan ide juga bisa disampaikan di <Link to="discord">Discord</Link>, <Link to="matrix">Matrix</Link>, dan <Link to="telegram">Telegram</Link>.
+
+## Memakai terjemahan atau tafsir sendiri
+
+Kalau Anda punya terjemahan atau tafsir yang belum ada di aplikasi, Anda bisa memuatnya sendiri:
+
+<Steps>
+  <Step title="Nyalakan Developer mode">Buka Pengaturan → Pengaturan Lainnya → Pengaturan lanjutan lalu nyalakan Developer mode (opsinya berbahasa Inggris).</Step>
+  <Step title="Siapkan file">Susun terjemahan atau tafsir dalam format JSON yang dijelaskan di panduan terjemahan kustom di GitHub.</Step>
+  <Step title="Impor">Impor file dari Pengaturan → Pengaturan Pembaca → Terjemahan, atau dari Tafsir. Mengimpor file yang sama lagi akan menggantikan salinan lama.</Step>
+</Steps>
+
+Format lengkapnya ada di <Link to="githubCustomTranslation">panduan terjemahan kustom</Link>.
+
+<FeatureCheck />

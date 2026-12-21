@@ -7,29 +7,11 @@ import ur from "./ur.json";
 import de from "./de.json";
 import tr from "./tr.json";
 
-const tokenMap: Record<string, string> = {
-  translations: stats.translationsCount,
-  translationLanguages: stats.translationLanguagesCount,
-  recitations: stats.recitationsCount,
-  surahs: stats.surahsCount,
-  tafsirs: stats.tafsirsCount,
-  tafsirLanguages: stats.tafsirLanguagesCount,
-  translationAudio: stats.translationAudioCount,
-  wbwLanguages: stats.wbwLanguagesCount,
-  appLanguages: stats.appLanguagesCount,
-  themeColors: stats.themeColorsCount,
-  devMonths: stats.devMonths,
-  license: stats.license,
-  ratingValue: String(stats.ratingValue),
-  bestRating: String(stats.bestRating),
-  ratingCount: String(stats.ratingCount),
-};
+import { fillTokens } from "../tokens.mjs";
 
-function interpolate<T>(value: T): T {
+export function interpolate<T>(value: T): T {
   if (typeof value === "string") {
-    return value.replace(/\{(\w+)\}/g, (match, key) =>
-      key in tokenMap ? tokenMap[key] : match
-    ) as T;
+    return fillTokens(value) as T;
   }
   if (Array.isArray(value)) {
     return value.map((item) => interpolate(item)) as T;
@@ -58,6 +40,11 @@ export const localizedPages: LocaleData[] = [
 ];
 export const allLocales: LocaleData[] = [defaultLocale, ...localizedPages];
 export const localeCodes = allLocales.map((l) => l.meta.code);
+
+/** Locale data for a code such as `Astro.currentLocale`, falling back to English. */
+export function localeData(code?: string): LocaleData {
+  return allLocales.find((l) => l.meta.code === code) ?? defaultLocale;
+}
 
 /**
  * Strip a leading locale prefix (e.g. "/ar/download/" -> "/download/", "/fr/" -> "/").

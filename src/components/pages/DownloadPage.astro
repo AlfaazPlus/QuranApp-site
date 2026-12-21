@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Breadcrumb from "../Breadcrumb.astro";
+import DataTable from "../DataTable.astro";
 import { localePath, siteStats, type LocaleData } from "../../data/i18n";
 
 interface Props {
@@ -68,53 +69,51 @@ const jsonLd = {
       </div>
 
       <h2 class="text-2xl font-bold mb-4">{p.tableTitle}</h2>
-      <div class="overflow-x-auto mb-12 border border-gray-200 dark:border-gray-700 rounded-xl">
-        <table class="w-full text-start border-collapse">
-          <thead>
-            <tr class="bg-gray-50 dark:bg-gray-800 border-b border-gray-200 dark:border-gray-700">
-              <th class="p-4 text-start font-semibold">{p.colSource}</th>
-              <th class="p-4 text-start font-semibold">{p.colUpdates}</th>
-              <th class="p-4 text-start font-semibold">{p.colNoGms}</th>
-              <th class="p-4 text-start font-semibold">{p.colBestFor}</th>
-            </tr>
-          </thead>
-          <tbody class="divide-y divide-gray-200 dark:divide-gray-700 text-sm sm:text-base">
-            <tr>
-              <td class="p-4 font-medium">{t.hero.play}</td>
-              <td class="p-4">{t.ui.yes}</td>
-              <td class="p-4">{t.ui.no}</td>
-              <td class="p-4">{p.bestPlay}</td>
-            </tr>
-            <tr>
-              <td class="p-4 font-medium">{t.hero.izzy}</td>
-              <td class="p-4">{t.ui.yesFdroid}</td>
-              <td class="p-4">{t.ui.yes}</td>
-              <td class="p-4">{p.bestIzzy}</td>
-            </tr>
-            <tr>
-              <td class="p-4 font-medium">{t.hero.apk}</td>
-              <td class="p-4">{t.ui.manual}</td>
-              <td class="p-4">{t.ui.yes}</td>
-              <td class="p-4">{p.bestApk}</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+      <DataTable>
+        <thead>
+          <tr>
+            <th>{p.colSource}</th>
+            <th>{p.colUpdates}</th>
+            <th>{p.colNoGms}</th>
+            <th>{p.colBestFor}</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>{t.hero.play}</td>
+            <td>{t.ui.yes}</td>
+            <td>{t.ui.no}</td>
+            <td>{p.bestPlay}</td>
+          </tr>
+          <tr>
+            <td>{t.hero.izzy}</td>
+            <td>{t.ui.yesFdroid}</td>
+            <td>{t.ui.yes}</td>
+            <td>{p.bestIzzy}</td>
+          </tr>
+          <tr>
+            <td>{t.hero.apk}</td>
+            <td>{t.ui.manual}</td>
+            <td>{t.ui.yes}</td>
+            <td>{p.bestApk}</td>
+          </tr>
+        </tbody>
+      </DataTable>
 
-      <div class="bg-gray-50 dark:bg-gray-800 rounded-xl p-8 mb-8">
+      <div class="bg-gray-50 dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-6 sm:p-8 mb-8">
         <h2 class="text-2xl font-bold mb-4">{p.backupTitle}</h2>
         <p class="text-gray-600 dark:text-gray-300">{p.backupDesc}</p>
       </div>
 
-      <div class="bg-gray-50 dark:bg-gray-800 rounded-xl p-8">
+      <div class="bg-gray-50 dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-6 sm:p-8">
         <h2 class="text-2xl font-bold mb-4">{p.iosTitle}</h2>
         <p class="text-gray-600 dark:text-gray-300 mb-4">
           {p.iosDesc}{" "}
-          <a href={siteStats.links.donate} target="_blank" rel="noopener" class="text-quran hover:underline">{p.iosDonate}</a>.
+          <a href={siteStats.links.donate} target="_blank" rel="noopener" class="text-quran hover:underline dark:text-quran-200">{p.iosDonate}</a>.
         </p>
         <p class="text-gray-600 dark:text-gray-300">
           {p.sunnahNote}
-          <a href={siteStats.links.sunnahapp} class="text-quran hover:underline">SunnahApp</a>.
+          <a href={siteStats.links.sunnahapp} class="text-quran hover:underline dark:text-quran-200">SunnahApp</a>.
         </p>
       </div>
     </div>

@@ -1,0 +1,62 @@
+{
+  "offline": {
+    "path": "/offline-quran-app/",
+    "image": "/images/screenshots/ss3.webp",
+    "imageWidth": 720,
+    "imageHeight": 1280,
+    "published": "2026-12-18",
+    "updated": "2026-12-22",
+    "related": [
+      "word-by-word",
+      "memorization"
+    ]
+  },
+  "word-by-word": {
+    "path": "/word-by-word-quran/",
+    "image": "/images/screenshots/ss2.webp",
+    "imageWidth": 720,
+    "imageHeight": 1280,
+    "published": "2026-12-18",
+    "updated": "2026-12-22",
+    "related": [
+      "memorization",
+      "offline"
+    ]
+  },
+  "ad-free": {
+    "path": "/ad-free-quran-app/",
+    "image": "/images/screenshots/ss1.webp",
+    "imageWidth": 720,
+    "imageHeight": 1280,
+    "published": "2026-12-18",
+    "updated": "2026-12-20",
+    "related": [
+      "open-source",
+      "offline"
+    ]
+  },
+  "open-source": {
+    "path": "/open-source-quran-app/",
+    "image": "/images/screenshots/ss5.webp",
+    "imageWidth": 720,
+    "imageHeight": 1280,
+    "published": "2026-12-18",
+    "updated": "2026-12-21",
+    "related": [
+      "ad-free",
+      "offline"
+    ]
+  },
+  "memorization": {
+    "path": "/quran-memorization/",
+    "image": "/images/screenshots/ss8.webp",
+    "imageWidth": 720,
+    "imageHeight": 1280,
+    "published": "2026-12-18",
+    "updated": "2026-12-22",
+    "related": [
+      "word-by-word",
+      "offline"
+    ]
+  }
+}

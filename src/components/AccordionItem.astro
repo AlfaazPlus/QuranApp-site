@@ -1,0 +1,23 @@
+---
+interface Props {
+  title: string;
+  headingLevel?: "h2" | "h3" | "h4";
+}
+
+const { title, headingLevel = "h3" } = Astro.props;
+const Heading = headingLevel;
+---
+
+<details class="group">
+  <summary
+    class="flex cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 hover:bg-quran-50/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-quran dark:hover:bg-gray-700/40 [&::-webkit-details-marker]:hidden"
+  >
+    <Heading class="text-base font-semibold">{title}</Heading>
+    <svg class="h-5 w-5 shrink-0 text-gray-400 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+    </svg>
+  </summary>
+  <div class="px-5 pb-5 text-gray-700 dark:text-gray-300">
+    <slot />
+  </div>
+</details>

@@ -1,0 +1,12 @@
+---
+import inventory from "../../data/appInventory.json";
+import { localeData } from "../../data/i18n";
+
+const lang = localeData(Astro.currentLocale).meta.code;
+const names = new Intl.DisplayNames([lang], { type: "language" });
+const list = inventory.wbw
+  .map((w) => names.of(w.lang) ?? w.lang)
+  .sort((a, b) => a.localeCompare(b, lang));
+---
+
+{new Intl.ListFormat(lang, { style: "long", type: "conjunction" }).format(list)}

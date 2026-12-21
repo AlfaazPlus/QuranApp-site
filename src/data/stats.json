@@ -40,7 +40,12 @@
     "quranEnc": "https://quranenc.com/en/home",
     "tanzil": "https://tanzil.net/",
     "quranCom": "https://www.quran.com/",
-    "quranDb": "https://qurandb.com/"
+    "quranDb": "https://qurandb.com/",
+    "githubCustomTranslation": "https://github.com/AlfaazPlus/QuranApp/blob/master/docs/custom-translation/README.md",
+    "weblate": "https://hosted.weblate.org/projects/QuranApp/",
+    "everyayah": "https://everyayah.com/",
+    "quranicaudio": "https://quranicaudio.com/",
+    "tarteel": "https://tarteel.ai/"
   },
   "contactEmail": "alfaazplus@gmail.com"
 }

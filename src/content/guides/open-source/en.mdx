@@ -1,0 +1,71 @@
+---
+title: "Open-Source Quran App for Android ({license}) | QuranApp"
+description: "QuranApp's source code is on GitHub under {license}. Install it from Google Play, IzzyOnDroid or GitHub, and help with code, translations or bug reports."
+keywords: "open source quran app, quran app github, fdroid quran app, izzyondroid quran, quran app without google play, gpl quran app"
+breadcrumb: "Open Source Quran App"
+h1: "An Open-Source Quran App for Android"
+summary: "All of QuranApp's code has been public on GitHub since January 2023, under the {license} license. You can read it, build it yourself, install the app without Google Play, and send fixes or translations back."
+takeaways:
+  - "Licensed under {license}. Anyone can read, change and share the code under the same license."
+  - "Install it from Google Play, IzzyOnDroid or as an APK from GitHub."
+  - "The app's interface is translated by volunteers on Weblate."
+  - "You can import your own translation or tafsir file."
+faqs:
+  - q: "What license is QuranApp under?"
+    a: "The GNU General Public License, version 3 ({license}). You can use, study, change and share the code, as long as what you share is under the same license."
+  - q: "Can I install it without Google Play?"
+    a: "Yes. Get it from IzzyOnDroid with an F-Droid client, or download the APK from GitHub Releases."
+  - q: "Does it need Google Play Services?"
+    a: "No. QuranApp doesn't use any Google Play Services libraries, so it works on phones without them."
+  - q: "Is it in the main F-Droid repository?"
+    a: "Not at the moment. It's in IzzyOnDroid, which you can add to F-Droid and similar apps in a couple of taps."
+  - q: "How do I report a mistake in a verse or translation?"
+    a: "Use the verse report form on GitHub. Say which verse it is, which translation, and what's wrong, so it can be checked against the source."
+---
+
+## What open source means here
+
+The code for the whole app is on <Link to="github">GitHub</Link>. It's written in Kotlin with Compose Multiplatform. The {license} license lets you read it, change it and share it, as long as anything you share stays under the same license.
+
+For most people the practical part is trust. A Quran app is something you open every day, and with the code public, anyone can check that there are no ads or trackers hidden in it. The <Link href="/ad-free-quran-app/">ad-free guide</Link> goes through what the app does and doesn't collect.
+
+## Where to get it
+
+| Source | Good for |
+| --- | --- |
+| <Link to="playStore">Google Play</Link> | The easiest install, with automatic updates |
+| <Link to="izzyOnDroid">IzzyOnDroid</Link> | Phones without Google, using an F-Droid client like F-Droid or Droid-ify |
+| <Link to="githubReleases">GitHub Releases</Link> | Downloading the APK file and installing it yourself |
+
+It's the same app with the same features from all three. QuranApp doesn't use Google Play Services, so it runs fine on phones without them.
+
+## Where the Quran data comes from
+
+The Arabic text, translations, tafsir and audio come from projects that have been doing this work for years. The app's credits include <Link to="quranEnc">QuranEnc</Link>, <Link to="tanzil">Tanzil</Link>, <Link to="quranCom">quran.com</Link>, <Link to="quranDb">qurandb.com</Link>, <Link to="tarteel">tarteel.ai</Link>, <Link to="quranicaudio">quranicaudio.com</Link> and <Link to="everyayah">everyayah.com</Link>.
+
+If you spot a mistake in a verse or translation, send a <Link to="verseReport">verse report</Link> so it can be checked against the source.
+
+## Ways to help
+
+You don't need to write code to help:
+
+- **Translate the app.** The interface is translated on <Link to="weblate">Weblate</Link>. You can improve a language that's already there or ask for a new one.
+- **Report bugs and errors.** The <Link to="githubNewIssue">GitHub issue forms</Link> cover bugs, verse or translation errors, feature ideas and questions.
+- **Suggest a translation, tafsir or recitation.** The <Link to="githubContributing">contributing guide</Link> explains the file formats and what's needed.
+- **Write code.** Fork the repository, make your change and open a pull request. The contributing guide has the setup steps.
+
+Questions and ideas are also welcome on <Link to="discord">Discord</Link>, <Link to="matrix">Matrix</Link> and <Link to="telegram">Telegram</Link>.
+
+## Using your own translation or tafsir
+
+If you have a translation or tafsir that isn't in the app, you can load it yourself:
+
+<Steps>
+  <Step title="Turn on Developer mode">Go to Settings → Other Settings → Advanced settings and switch on Developer mode.</Step>
+  <Step title="Prepare the file">Put the translation or tafsir in the JSON format described in the custom translation guide on GitHub.</Step>
+  <Step title="Import it">Import the file from Settings → Reader Settings → Translations, or from Tafsir. Importing the same one again replaces the old copy.</Step>
+</Steps>
+
+The full format is in the <Link to="githubCustomTranslation">custom translation guide</Link>.
+
+<FeatureCheck />

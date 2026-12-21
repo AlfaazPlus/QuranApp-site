@@ -1,0 +1,28 @@
+---
+import { localeData, localePath } from "../../data/i18n";
+
+const t = localeData(Astro.currentLocale);
+const finder = t.pages.features.finder;
+---
+
+<form
+  action={`${localePath(t.meta.code, "/features/")}#feature-finder`}
+  method="get"
+  role="search"
+  class="mb-6 rounded-2xl border border-gray-200 bg-white p-4 dark:border-gray-700 dark:bg-gray-800"
+>
+  <label for="guide-finder-input" class="mb-3 block font-semibold">{finder.heading}</label>
+  <div class="flex gap-3">
+    <input
+      id="guide-finder-input"
+      type="search"
+      name="q"
+      required
+      autocomplete="off"
+      enterkeyhint="search"
+      placeholder={finder.placeholder}
+      class="min-w-0 flex-1 rounded-xl border border-gray-300 bg-white px-4 py-3 placeholder:text-gray-400 focus:border-quran focus:outline-none focus:ring-2 focus:ring-quran/30 dark:border-gray-600 dark:bg-gray-800"
+    />
+    <button type="submit" class="btn-primary">{finder.ctaButton}</button>
+  </div>
+</form>

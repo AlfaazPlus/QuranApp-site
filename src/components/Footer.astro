@@ -6,6 +6,7 @@ import {
   siteStats,
   type LocaleData,
 } from "../data/i18n";
+import { guideKeysByRecency, listGuides } from "../data/guideList";
 
 interface Props {
   t?: LocaleData;
@@ -18,6 +19,9 @@ const {
   currentLang = t.meta.code,
 } = Astro.props;
 
+const FOOTER_GUIDES = 4;
+const footerGuides = await listGuides(currentLang, guideKeysByRecency.slice(0, FOOTER_GUIDES));
+const linkClass = "text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300";
 const homeHref = localePath(currentLang, "/");
 const privacyHref = `${homeHref}#privacy`;
 const supportHref = `${homeHref}#support`;
@@ -25,9 +29,9 @@ const supportHref = `${homeHref}#support`;
 
 <footer class="bg-gray-50 dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr] gap-10">
+    <div class="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-[2fr_1fr_1fr_1fr] gap-10">
       <!-- Brand Column -->
-      <div class="sm:col-span-2 lg:col-span-1">
+      <div class="sm:col-span-3 lg:col-span-1">
         <a href={homeHref} class="inline-flex items-center gap-2.5 mb-3">
           <img src="/images/siteicons/icon.svg" alt="QuranApp" width="32" height="32" class="h-8 w-8 shrink-0" />
           <span class="text-quran dark:text-quran-300 font-bold text-2xl font-amiri">QuranApp</span>
@@ -67,6 +71,15 @@ const supportHref = `${homeHref}#support`;
           <li><a href={localePath(currentLang, "/features/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">{t.footer.features}</a></li>
           <li><a href={localePath(currentLang, "/screenshots/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">{t.footer.screenshots}</a></li>
           <li><a href={localePath(currentLang, "/faq/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">{t.footer.faq}</a></li>
+        </ul>
+      </div>
+
+      <!-- Guides Column -->
+      <div>
+        <h3 class="text-sm font-semibold text-gray-900 dark:text-white mb-4">{t.footer.guides}</h3>
+        <ul class="space-y-2.5 text-sm">
+          {footerGuides.map((g) => <li><a href={localePath(currentLang, g.path)} class={linkClass}>{g.shortTitle}</a></li>)}
+          <li><a href={localePath(currentLang, "/guides/")} class="font-medium text-quran dark:text-quran-300 hover:underline">{t.footer.allGuides}</a></li>
         </ul>
       </div>
 

@@ -1,0 +1,16 @@
+---
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<li
+  class="flex gap-4 px-5 py-4 [counter-increment:step] before:flex before:h-8 before:w-8 before:shrink-0 before:items-center before:justify-center before:rounded-full before:bg-quran before:text-sm before:font-bold before:text-white before:content-[counter(step)]"
+>
+  <div>
+    <h3 class="font-bold">{title}</h3>
+    <div class="text-gray-700 dark:text-gray-300"><slot /></div>
+  </div>
+</li>

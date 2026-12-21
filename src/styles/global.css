@@ -43,7 +43,7 @@ body {
   background-color: #111827;
 }
 
-/* Section heading with refined emerald-to-gold rounded bar */
+/* Section heading with a short emerald bar */
 .section-title {
   position: relative;
   margin-bottom: 1.25rem;
@@ -79,24 +79,21 @@ body {
   background-color: #5ca68a;
 }
 
-/* Refined cards with soft elevation & emerald hover border */
+/* Flat cards: depth comes from borders and surface contrast, not shadows */
 .feature-card {
   border-radius: 1rem;
   border: 1px solid #e5e7eb;
   background-color: #ffffff;
   padding: 1.75rem;
-  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.03);
 }
 
 .feature-card:hover {
   border-color: rgb(0 139 91 / 0.35);
-  box-shadow: 0 12px 24px -8px rgb(0 139 91 / 0.12), 0 4px 8px -4px rgb(0 0 0 / 0.05);
 }
 
 .dark .feature-card {
   border-color: #374151;
   background-color: rgb(31 41 55 / 0.85);
-  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.25);
 }
 
 .finder-group {
@@ -104,7 +101,6 @@ body {
   border: 1px solid #e5e7eb;
   background-color: #ffffff;
   padding: 1.5rem;
-  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.03);
 }
 
 .dark .finder-group {
@@ -139,7 +135,6 @@ body {
 
 .dark .feature-card:hover {
   border-color: rgb(92 166 138 / 0.45);
-  box-shadow: 0 14px 28px -8px rgb(0 0 0 / 0.45);
 }
 
 .icon-badge {
@@ -172,12 +167,10 @@ body {
   background-color: #008b5b;
   color: #ffffff;
   font-weight: 600;
-  box-shadow: 0 4px 14px -4px rgb(0 139 91 / 0.45);
 }
 
 .btn-primary:hover {
   background-color: #006f4a;
-  box-shadow: 0 8px 20px -6px rgb(0 139 91 / 0.55);
 }
 
 .btn-secondary {
@@ -258,19 +251,48 @@ body {
   color: #8fcdb0;
 }
 
-/* Language-specific font families and line heights */
+/* Language-specific font families and line heights.
+   Tailwind's text-* and leading-* utilities set their own line-height from these theme variables,
+   so taller scripts override the variables instead of individual selectors. */
+html[lang="ar"] {
+  --text-xs--line-height: 1.8;
+  --text-sm--line-height: 1.8;
+  --text-base--line-height: 1.9;
+  --text-lg--line-height: 1.9;
+  --text-xl--line-height: 1.85;
+  --text-2xl--line-height: 1.6;
+  --text-3xl--line-height: 1.5;
+  --text-4xl--line-height: 1.5;
+  --text-5xl--line-height: 1.45;
+  --leading-tight: 1.5;
+  --leading-snug: 1.6;
+  --leading-normal: 1.8;
+  --leading-relaxed: 1.95;
+}
+
 html[lang="ar"] body {
   font-family: "Noto Naskh Arabic", "Amiri", "Outfit", sans-serif;
   line-height: 1.9;
 }
 
-html[lang="ar"] h1,
-html[lang="ar"] h2,
-html[lang="ar"] h3,
-html[lang="ar"] h4,
-html[lang="ar"] .leading-tight,
-html[lang="ar"] .leading-snug {
+html[lang="ar"] :where(h1, h2, h3, h4) {
   line-height: 1.5;
+}
+
+html[lang="ur"] {
+  --text-xs--line-height: 2.2;
+  --text-sm--line-height: 2.2;
+  --text-base--line-height: 2.3;
+  --text-lg--line-height: 2.3;
+  --text-xl--line-height: 2.2;
+  --text-2xl--line-height: 2;
+  --text-3xl--line-height: 1.9;
+  --text-4xl--line-height: 1.9;
+  --text-5xl--line-height: 1.85;
+  --leading-tight: 1.9;
+  --leading-snug: 2;
+  --leading-normal: 2.2;
+  --leading-relaxed: 2.4;
 }
 
 html[lang="ur"] body {
@@ -278,18 +300,76 @@ html[lang="ur"] body {
   line-height: 2.3;
 }
 
-html[lang="ur"] h1,
-html[lang="ur"] h2,
-html[lang="ur"] h3,
-html[lang="ur"] h4,
-html[lang="ur"] .leading-tight,
-html[lang="ur"] .leading-snug {
+html[lang="ur"] :where(h1, h2, h3, h4) {
   line-height: 1.9;
 }
 
 /* Offset anchored sections below fixed header */
 section[id] {
   scroll-margin-top: 5.5rem;
+}
+
+/* Guide MDX body. Only class-less direct children (plain Markdown output) are styled, so components keep their own look. */
+.guide-prose > h2:not([class]) {
+  @apply mt-14 mb-4 scroll-mt-[5.5rem] text-2xl font-bold leading-tight first:mt-0 sm:text-3xl;
+}
+
+.guide-prose > h3:not([class]) {
+  @apply mt-8 mb-3 scroll-mt-[5.5rem] text-xl font-bold;
+}
+
+.guide-prose > p:not([class]) {
+  @apply mb-4 text-lg leading-relaxed text-gray-700 dark:text-gray-300;
+}
+
+.guide-prose > :where(ul, ol):not([class]) {
+  @apply mb-6 space-y-2 ps-6 text-lg leading-relaxed text-gray-700 marker:text-quran dark:text-gray-300;
+}
+
+.guide-prose > ul:not([class]) {
+  @apply list-disc;
+}
+
+.guide-prose > ol:not([class]) {
+  @apply list-decimal;
+}
+
+.guide-prose :where(p, li, td) > a {
+  @apply font-medium text-quran underline underline-offset-2 hover:no-underline dark:text-quran-200;
+}
+
+.guide-prose :where(p, li) > strong {
+  @apply font-semibold text-gray-900 dark:text-white;
+}
+
+.guide-prose > blockquote:not([class]) {
+  @apply mb-6 border-s-4 border-quran-100 ps-4 text-gray-600 italic dark:border-quran-300/30 dark:text-gray-400;
+}
+
+/* Every table on the site (DataTable.astro, also used for Markdown tables in guides).
+   Cells keep a minimum width so wide tables scroll inside .table-wrap on phones instead of squashing. */
+.table-wrap {
+  @apply mb-8 overflow-x-auto rounded-2xl border border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-800;
+}
+
+.data-table {
+  @apply w-full border-collapse text-base text-gray-700 dark:text-gray-300;
+}
+
+.data-table :where(th, td) {
+  @apply min-w-36 px-4 py-3 text-start align-top;
+}
+
+.data-table thead th {
+  @apply bg-gray-50 text-sm font-semibold text-gray-900 dark:bg-gray-900/40 dark:text-white;
+}
+
+.data-table tbody tr {
+  @apply border-t border-gray-200 dark:border-gray-700;
+}
+
+.data-table tbody td:first-child {
+  @apply font-medium text-gray-900 dark:text-white;
 }
 
 /* Refined selection colors */

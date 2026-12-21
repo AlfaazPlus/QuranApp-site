@@ -1,0 +1,71 @@
+---
+title: "Application Coran sans publicité ni pistage | QuranApp"
+description: "QuranApp n'a ni publicité, ni achat intégré, ni outil d'analyse, et aucun compte n'est nécessaire. Voici comment c'est possible et comment vérifier une appli."
+keywords: "application coran sans pub, coran sans publicité, application coran gratuite sans pub, coran vie privée, AlfaazPlus"
+breadcrumb: "Coran sans publicité"
+h1: "Une application Coran sans publicité ni pistage"
+summary: "QuranApp n'affiche pas de publicité, ne vend rien dans l'application et ne suit pas la façon dont vous l'utilisez. Pas besoin de compte non plus. Le code est public, vous n'avez donc pas à nous croire sur parole."
+takeaways:
+  - "Pas de publicité, pas d'achat intégré, pas de version premium. Tout est gratuit."
+  - "Aucune bibliothèque d'analyse ou de rapport de plantage, et aucune connexion à un compte."
+  - "Aucun accès à votre position, appareil photo, micro, contacts ou fichiers."
+  - "Signets, notes et historique de lecture restent sur votre téléphone."
+faqs:
+  - q: "QuranApp est-il vraiment gratuit ?"
+    a: "Oui. Pas de publicité, pas d'achat intégré, pas d'abonnement. Chaque traduction, tafsir et récitation se télécharge gratuitement."
+  - q: "Comment est-il financé ?"
+    a: "Par les dons. QuranApp est un projet open source d'AlfaazPlus, et ceux qui le trouvent utile peuvent le soutenir s'ils le souhaitent."
+  - q: "Utilise-t-il Firebase ou Google Analytics ?"
+    a: "Non. L'application ne contient aucune bibliothèque d'analyse, de publicité ou de rapport de plantage. La liste des bibliothèques se trouve dans le code source sur GitHub si vous voulez vérifier."
+  - q: "Faut-il créer un compte ?"
+    a: "Non, il n'y a rien à créer. Pour transférer vos signets sur un autre téléphone, exportez-les dans un fichier et importez-le là-bas."
+  - q: "Que se passe-t-il quand l'application plante ?"
+    a: "Le journal du plantage est enregistré sur votre téléphone. À la prochaine ouverture, l'application vous demande si vous voulez le signaler sur GitHub. Rien n'est envoyé si vous ne le faites pas vous-même."
+---
+
+## Pourquoi il n'y a pas de publicité
+
+<Screenshot src="/images/screenshots/ss1.webp" alt="Écran d'accueil de QuranApp avec le verset du jour, l'historique de lecture récent et le lecteur audio, sans publicité" caption="L'écran d'accueil est le même pour tout le monde. Il n'y a pas de version payante." />
+
+QuranApp est développé par AlfaazPlus comme projet gratuit et open source, sous licence {license}. Il est financé par des dons, pas par la publicité ni par des abonnements.
+
+C'est aussi pour cela que rien n'est verrouillé. Les {translations} traductions, les {recitations} récitations et les {tafsirs} tafsirs se téléchargent tous gratuitement, et aucune offre premium ne vous attend derrière un bouton.
+
+## Ce que l'application ne collecte pas
+
+QuranApp ne contient aucun code d'analyse, de publicité ou de rapport de plantage. Donc pas de Firebase, pas de Google Analytics et pas de régie publicitaire. Il n'y a pas non plus de connexion à un compte, donc aucun profil à construire.
+
+Vos signets, notes, collections et historique de lecture sont enregistrés sur votre téléphone. Si vous voulez une copie ailleurs, c'est vous qui l'exportez dans un fichier, depuis le menu, dans « Importer & Exporter ».
+
+L'application se connecte pour télécharger les traductions, tafsirs, écritures et fichiers audio que vous choisissez, et pour vérifier s'ils ont des mises à jour. En cas de plantage, le journal reste sur votre téléphone, et l'application vous demande à la prochaine ouverture si vous voulez le signaler sur GitHub.
+
+## Autorisations
+
+Voici toutes les autorisations de QuranApp, et à quoi chacune sert :
+
+| Autorisation | À quoi elle sert |
+| --- | --- |
+| Internet et état du réseau | Télécharger traductions, tafsir, écritures et audio |
+| Notifications | Le rappel du verset du jour et la progression des téléchargements |
+| Service de premier plan | Continuer l'audio et les téléchargements quand vous quittez l'application |
+| Maintien de l'activité | Ne pas couper la lecture quand l'écran s'éteint |
+| Vibreur | Les alertes de notification |
+
+La seule qu'Android vous demande est celle des notifications, et vous pouvez refuser. QuranApp ne demande ni votre position, ni l'appareil photo, ni le micro, ni vos contacts, ni l'accès au stockage.
+
+## Comment vérifier n'importe quelle application Coran
+
+Vous pouvez examiner n'importe quelle application avant de l'installer, pas seulement celle-ci :
+
+- Sur sa page Google Play, regardez sous le nom de l'application si « Contient des annonces » ou « Achats via l'appli » apparaissent.
+- Lisez la section « Sécurité des données ». Elle indique ce que l'application collecte et avec qui elle le partage.
+- Regardez les autorisations. Une application pour lire le Coran n'a aucune raison de vouloir votre position ou vos contacts.
+- Vérifiez si le code source est public. S'il l'est, n'importe qui peut contrôler ce que fait vraiment l'application.
+
+Le code de QuranApp est sur <Link to="github">GitHub</Link>. L'application est aussi sur <Link to="izzyOnDroid">IzzyOnDroid</Link>, un dépôt F-Droid qui analyse les applications et signale celles qui contiennent de la publicité ou du pistage. Le <Link href="/open-source-quran-app/">guide open source</Link> en dit plus.
+
+## Soutenir l'application
+
+Si QuranApp vous est utile et que vous voulez l'aider à rester gratuit, vous pouvez <Link to="donate">faire un don</Link>. Le noter sur Google Play ou en parler à un ami aide aussi.
+
+<FeatureCheck />

@@ -1,0 +1,71 @@
+---
+title: "Reklamsız ve Takipsiz Kur'an Uygulaması | QuranApp"
+description: "QuranApp'te reklam, uygulama içi satın alma ve analiz aracı yok, hesap da gerekmiyor. Nasıl böyle kaldığını ve bir uygulamayı nasıl kontrol edeceğinizi görün."
+keywords: "reklamsız kuran uygulaması, reklamsız kuran, ücretsiz reklamsız kuran, kuran uygulaması gizlilik, AlfaazPlus"
+breadcrumb: "Reklamsız Kur'an"
+h1: "Reklamsız ve Takipsiz Bir Kur'an Uygulaması"
+summary: "QuranApp reklam göstermez, uygulama içinde bir şey satmaz ve onu nasıl kullandığınızı takip etmez. Hesaba da gerek yok. Kodu herkese açık, yani bunların hiçbirine sadece bizim sözümüze dayanarak inanmanız gerekmiyor."
+takeaways:
+  - "Reklam, uygulama içi satın alma ve premium sürüm yok. Her özellik ücretsiz."
+  - "Analiz veya çökme raporlama kütüphanesi yok, oturum açma da yok."
+  - "Konumunuza, kameranıza, mikrofonunuza, kişilerinize veya dosyalarınıza erişmez."
+  - "Yer imleri, notlar ve okuma geçmişi telefonunuzda kalır."
+faqs:
+  - q: "QuranApp gerçekten ücretsiz mi?"
+    a: "Evet. Reklam, uygulama içi satın alma ve abonelik yok. Her meal, tefsir ve tilavet ücretsiz indirilir."
+  - q: "Masrafları nasıl karşılanıyor?"
+    a: "Bağışlarla. QuranApp, AlfaazPlus'ın açık kaynaklı bir projesi; faydalı bulanlar isterlerse destek olabilir."
+  - q: "Firebase veya Google Analytics kullanıyor mu?"
+    a: "Hayır. Uygulamada analiz, reklam veya çökme raporlama kütüphanesi yok. Kütüphanelerin listesi GitHub'daki kaynak kodda, kontrol etmek isterseniz bakabilirsiniz."
+  - q: "Hesap açmam gerekiyor mu?"
+    a: "Hayır, kaydolunacak bir şey yok. Yer imlerinizi başka bir telefona taşımak için bir dosyaya aktarıp orada içe aktarın."
+  - q: "Uygulama çökerse ne olur?"
+    a: "Çökme kaydı telefonunuza kaydedilir. Uygulamayı bir sonraki açışınızda, bunu GitHub'da bildirmek isteyip istemediğiniz sorulur. Siz kendiniz göndermedikçe hiçbir şey gönderilmez."
+---
+
+## Neden reklam yok
+
+<Screenshot src="/images/screenshots/ss1.webp" alt="Günün ayeti, son okuma geçmişi ve ses çalarla QuranApp ana ekranı, reklamsız" caption="Ana ekran herkes için aynı. Ücretli bir sürüm yok." />
+
+QuranApp, AlfaazPlus tarafından {license} lisanslı, ücretsiz ve açık kaynaklı bir proje olarak geliştiriliyor. Masrafları reklam veya abonelikle değil, bağışlarla karşılanıyor.
+
+Hiçbir şeyin kilitli olmamasının sebebi de bu. {translations} mealin, {recitations} tilavetin ve {tafsirs} tefsirin hepsi ücretsiz indirilir; hiçbir düğmenin arkasında sizi bekleyen bir premium paket yok.
+
+## Uygulamanın toplamadıkları
+
+QuranApp'te analiz, reklam veya çökme raporlama kodu yok. Yani Firebase yok, Google Analytics yok, reklam ağı yok. Oturum açma da olmadığı için oluşturulacak bir profil de yok.
+
+Yer imleriniz, notlarınız, koleksiyonlarınız ve okuma geçmişiniz telefonunuzda saklanır. Başka bir yerde kopyasını isterseniz, menüdeki Dışa Aktar & İçe Aktar bölümünden kendiniz bir dosyaya aktarırsınız.
+
+Uygulama yalnızca seçtiğiniz meal, tefsir, hat ve ses dosyalarını indirmek ve bunların güncellemesi olup olmadığını kontrol etmek için internete bağlanır. Çökerse kayıt telefonunuzda kalır, uygulama da bir sonraki açılışta bunu GitHub'da bildirmek isteyip istemediğinizi sorar.
+
+## İzinler
+
+QuranApp'in tüm izinleri ve her birinin ne işe yaradığı:
+
+| İzin | Ne için |
+| --- | --- |
+| İnternet ve ağ durumu | Meal, tefsir, hat ve ses indirmek |
+| Bildirimler | Günün ayeti hatırlatması ve indirme ilerlemesi |
+| Ön plan hizmeti | Uygulamadan çıktığınızda sesin ve indirmelerin devam etmesi |
+| Uyanık tutma (wake lock) | Ekran kapandığında çalmanın durmaması |
+| Titreşim | Bildirim uyarıları |
+
+Android'in size sorduğu tek izin bildirimlerdir ve reddedebilirsiniz. QuranApp konumunuzu, kameranızı, mikrofonunuzu, kişilerinizi veya depolama erişimini istemez.
+
+## Herhangi bir Kur'an uygulamasını nasıl kontrol edersiniz
+
+Yalnızca bunu değil, her uygulamayı kurmadan önce inceleyebilirsiniz:
+
+- Google Play sayfasında uygulama adının altında “Reklam içerir” veya “Uygulama içi satın alma” yazıp yazmadığına bakın.
+- Veri güvenliği bölümünü okuyun. Uygulamanın neler topladığı ve kimlerle paylaştığı orada yazar.
+- İzinlere bakın. Kur'an okuma uygulamasının konumunuzu veya kişilerinizi istemesi için bir sebep yok.
+- Kaynak kodunun açık olup olmadığına bakın. Açıksa, uygulamanın gerçekte ne yaptığını herkes kontrol edebilir.
+
+QuranApp'in kodu <Link to="github">GitHub</Link>'da. Uygulama ayrıca uygulamaları tarayıp reklam veya takip içerenleri işaretleyen bir F-Droid deposu olan <Link to="izzyOnDroid">IzzyOnDroid</Link>'de de var. Daha fazlası <Link href="/open-source-quran-app/">açık kaynak rehberinde</Link>.
+
+## Uygulamaya destek olmak
+
+QuranApp işinize yarıyorsa ve ücretsiz kalmasına yardım etmek isterseniz <Link to="donate">bağış yapabilirsiniz</Link>. Google Play'de puan vermek veya bir arkadaşınıza anlatmak da destek olur.
+
+<FeatureCheck />

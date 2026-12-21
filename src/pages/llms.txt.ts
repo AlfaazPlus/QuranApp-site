@@ -1,8 +1,10 @@
 import type { APIRoute } from "astro";
 import { allLocales, localePath, siteStats } from "../data/i18n";
+import { listGuides } from "../data/guideList";
 
-export const GET: APIRoute = () => {
+export const GET: APIRoute = async () => {
   const baseUrl = siteStats.baseUrl;
+  const guideLines = (await listGuides("en")).map((g) => `- [${g.title}](${baseUrl}${g.path}): ${g.description}`).join("\n");
   const languagesList = allLocales
     .map((l) => `${l.meta.label} (\`${localePath(l.meta.code, "/")}\`)`)
     .join(", ");
@@ -25,11 +27,10 @@ export const GET: APIRoute = () => {
 - Features: ${baseUrl}/features/
 - Screenshots: ${baseUrl}/screenshots/
 - FAQ: ${baseUrl}/faq/
-- Ad-Free Quran App: ${baseUrl}/ad-free-quran-app/
-- Open-Source Quran App: ${baseUrl}/open-source-quran-app/
-- Offline Quran App: ${baseUrl}/offline-quran-app/
-- Word-by-Word Quran: ${baseUrl}/word-by-word-quran/
-- Quran Memorization (Hifz): ${baseUrl}/quran-memorization/
+- Guides: ${baseUrl}/guides/
+
+## Guides
+${guideLines}
 
 ## External Links
 - Google Play: ${siteStats.links.playStore}
