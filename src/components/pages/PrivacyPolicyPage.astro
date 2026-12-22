@@ -1,0 +1,88 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumb from "../Breadcrumb.astro";
+import { localePath, siteStats, type LocaleData } from "../../data/i18n";
+
+interface Props {
+  t: LocaleData;
+}
+
+const { t } = Astro.props;
+const p = t.pages.privacyPolicy;
+const lang = t.meta.code;
+const canonicalPath = localePath(lang, "/privacy-policy/");
+const baseUrl = siteStats.baseUrl;
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: t.nav.home, item: `${baseUrl}${localePath(lang, "/")}` },
+        { "@type": "ListItem", position: 2, name: p.breadcrumb, item: `${baseUrl}${canonicalPath}` },
+      ],
+    },
+    {
+      "@type": "WebPage",
+      name: p.h1,
+      description: p.description,
+      url: `${baseUrl}${canonicalPath}`,
+      inLanguage: lang,
+      dateModified: "2023-02-13",
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title={p.title}
+  description={p.description}
+  keywords={p.keywords}
+  canonicalPath={canonicalPath}
+  lang={lang}
+  dir={t.meta.dir as "ltr" | "rtl"}
+  ogLocale={t.meta.ogLocale}
+  jsonLd={jsonLd}
+  t={t}
+>
+  <section class="hero-surface py-16 md:py-24">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Breadcrumb t={t} currentLabel={p.breadcrumb} />
+      <h1 class="text-3xl sm:text-5xl font-bold mb-4">{p.h1}</h1>
+      <p class="text-lg text-gray-600 dark:text-gray-300 mb-12">{t.privacy.updated}</p>
+
+      <div class="space-y-12">
+        <div>
+          <h2 class="text-2xl font-bold mb-4">{t.privacy.permissionsTitle}</h2>
+          <p class="text-gray-600 dark:text-gray-300">{t.privacy.permissionsDesc}</p>
+        </div>
+        <div>
+          <h2 class="text-2xl font-bold mb-4">{t.privacy.safetyTitle}</h2>
+          <p class="text-gray-600 dark:text-gray-300">{t.privacy.safetyDesc}</p>
+        </div>
+        <div>
+          <h2 class="text-2xl font-bold mb-4">{t.privacy.notCollectTitle}</h2>
+          <div class="bg-gray-50 dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-6">
+            <ul class="list-disc ps-5 text-gray-600 dark:text-gray-300 space-y-2">
+              {t.privacy.notCollectItems.map((item) => <li>{item}</li>)}
+            </ul>
+          </div>
+        </div>
+        <div>
+          <h2 class="text-2xl font-bold mb-4">{t.privacy.thirdPartyTitle}</h2>
+          <p class="text-gray-600 dark:text-gray-300">{t.privacy.thirdPartyDesc}</p>
+        </div>
+        <div>
+          <h2 class="text-2xl font-bold mb-4">{t.privacy.contactTitle}</h2>
+          <p class="text-gray-600 dark:text-gray-300">
+            {t.privacy.contactPrefix}
+            <a href={siteStats.links.email} class="text-quran hover:underline dark:text-quran-200">{siteStats.contactEmail}</a>
+            {t.privacy.contactOr}
+            <a href={siteStats.links.githubNewIssue} target="_blank" rel="noopener" class="text-quran hover:underline dark:text-quran-200">GitHub</a>{t.privacy.contactSuffix}
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -85,8 +85,8 @@ if (!fs.existsSync(distDir)) {
 } else {
   const notFoundPath = path.join(distDir, "404.html");
   const htmlFiles = walkHtml(distDir).filter((f) => f !== notFoundPath);
-  if (htmlFiles.length !== 77) {
-    errors.push(`Expected 77 built HTML pages, found ${htmlFiles.length}`);
+  if (htmlFiles.length !== 84) {
+    errors.push(`Expected 84 built HTML pages, found ${htmlFiles.length}`);
   }
   if (!/"not_found_handling"\s*:\s*"404-page"/.test(fs.readFileSync(path.join(root, "wrangler.jsonc"), "utf8"))) {
     errors.push('wrangler.jsonc must set assets.not_found_handling to "404-page" so unknown URLs get 404.html');

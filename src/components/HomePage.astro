@@ -289,13 +289,12 @@ const jsonLd = {
       </div>
 
       <div class="max-w-3xl mx-auto mb-16">
-        <h3 class="text-2xl font-bold mb-6">{t.support.faqTitle}</h3>
         <Accordion>
           {
             t.support.faqs.map((faq) => {
               const linkUrl = resolveStatLink(faq.linkKey);
               return (
-                <AccordionItem title={faq.q} headingLevel="h4">
+                <AccordionItem title={faq.q} headingLevel="h3">
                   <p>
                     {faq.a}
                     {!faq.linkPrefix && faq.linkText && linkUrl && (
@@ -311,22 +310,6 @@ const jsonLd = {
                 </AccordionItem>
               );
             })
-          }
-        </Accordion>
-      </div>
-
-      <div class="max-w-3xl mx-auto mb-16">
-        <h3 class="text-2xl font-bold mb-6">{t.support.guideTitle}</h3>
-        <p class="text-gray-600 dark:text-gray-300 mb-8">{t.support.guideSubtitle}</p>
-        <Accordion>
-          {
-            t.support.guides.map((g) => (
-              <AccordionItem title={g.title} headingLevel="h4">
-                <ol class="list-decimal ps-5 space-y-2">
-                  {g.steps.map((s) => <li>{s}</li>)}
-                </ol>
-              </AccordionItem>
-            ))
           }
         </Accordion>
       </div>
@@ -367,50 +350,8 @@ const jsonLd = {
     </div>
   </section>
 
-  <!-- Privacy Section -->
-  <section id="privacy" class="py-20">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center mb-16">
-        <h2 class="section-title mx-auto">{t.privacy.title}</h2>
-        <p class="mt-4 text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">{t.privacy.updated}</p>
-      </div>
-
-      <div class="max-w-3xl mx-auto space-y-12">
-        <div>
-          <h3 class="text-2xl font-bold mb-4">{t.privacy.permissionsTitle}</h3>
-          <p class="text-gray-600 dark:text-gray-300">{t.privacy.permissionsDesc}</p>
-        </div>
-        <div>
-          <h3 class="text-2xl font-bold mb-4">{t.privacy.safetyTitle}</h3>
-          <p class="text-gray-600 dark:text-gray-300">{t.privacy.safetyDesc}</p>
-        </div>
-        <div>
-          <h3 class="text-2xl font-bold mb-4">{t.privacy.notCollectTitle}</h3>
-          <div class="bg-gray-50 dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-6">
-            <ul class="list-disc ps-5 text-gray-600 dark:text-gray-300 space-y-2">
-              {t.privacy.notCollectItems.map((item) => <li>{item}</li>)}
-            </ul>
-          </div>
-        </div>
-        <div>
-          <h3 class="text-2xl font-bold mb-4">{t.privacy.thirdPartyTitle}</h3>
-          <p class="text-gray-600 dark:text-gray-300">{t.privacy.thirdPartyDesc}</p>
-        </div>
-        <div>
-          <h3 class="text-2xl font-bold mb-4">{t.privacy.contactTitle}</h3>
-          <p class="text-gray-600 dark:text-gray-300">
-            {t.privacy.contactPrefix}
-            <a href={siteStats.links.email} class="text-quran hover:underline dark:text-quran-200">{siteStats.contactEmail}</a>
-            {t.privacy.contactOr}
-            <a href={siteStats.links.githubNewIssue} target="_blank" rel="noopener" class="text-quran hover:underline dark:text-quran-200">GitHub</a>{t.privacy.contactSuffix}
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- About Section -->
-  <section id="about" class="py-20 bg-gray-50 dark:bg-gray-900">
+  <section id="about" class="py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-16">
         <h2 class="section-title mx-auto">{t.about.title}</h2>

@@ -50,7 +50,7 @@
     "home": "Home",
     "features": "Features",
     "screenshots": "Screenshots",
-    "support": "Support",
+    "support": "FAQ",
     "privacy": "Privacy",
     "about": "About",
     "download": "Download",
@@ -127,7 +127,7 @@
     ]
   },
   "support": {
-    "title": "Support",
+    "title": "FAQ",
     "subtitle": "Find answers to common questions or reach out for help.",
     "faqTitle": "Frequently Asked Questions",
     "faqs": [
@@ -168,78 +168,306 @@
     "guides": [
       {
         "title": "App Language",
+        "summary": "Switch the language of menus, buttons, and settings. Languages with multiple digit sets also let you pick the numeral style.",
         "steps": [
-          "Tap the menu icon in the top right corner.",
-          "Tap Settings.",
+          "Open the top-right menu and tap Settings.",
           "Under App Settings, tap App Language.",
-          "Tap the language you want. The change applies immediately.",
-          "If numeral styles are shown, tap the one you want."
+          "Select your language — it applies immediately without restarting.",
+          "If numeral style options appear, pick your preferred format."
         ]
       },
       {
-        "title": "Theme",
+        "title": "Appearance",
+        "summary": "Choose light, dark, or system theme mode, pick from 8 Material colors (including AMOLED), or turn on Dynamic color on supported Android devices.",
         "steps": [
-          "Tap the menu icon in the top right corner.",
-          "Tap Settings.",
-          "Under App Settings, tap Theme.",
-          "Tap Theme Mode and choose System Default, Light, or Dark.",
-          "Choose a theme color, or turn on Dynamic color to follow your system colors."
+          "Open the top-right menu and tap Settings.",
+          "Under App Settings, tap Appearance.",
+          "Tap Theme Mode to choose System Default, Light, or Dark.",
+          "Turn on Dynamic color to match your wallpaper, or pick a color swatch below."
+        ]
+      },
+      {
+        "title": "Start Tab",
+        "summary": "Choose which bottom-bar tab opens when you launch QuranApp (Home, Quran, or Library).",
+        "steps": [
+          "Open the top-right menu and tap Settings.",
+          "Under App Settings, tap Appearance.",
+          "Tap Start Home Tab and choose your default tab."
         ]
       },
       {
         "title": "Verse of the Day",
+        "summary": "Turn the daily Quran verse notification on or off.",
         "steps": [
-          "Tap the menu icon in the top right corner.",
-          "Tap Settings.",
-          "Under App Settings, tap Verse of The Day.",
-          "Choose On or Off.",
-          "Turning it on may ask for notification permission."
+          "Open the top-right menu and tap Settings.",
+          "Under App Settings, tap Verse of the Day.",
+          "Choose On or Off and allow notification permission if Android prompts you."
+        ]
+      },
+      {
+        "title": "Arabic Text",
+        "summary": "Show or hide the Arabic Quran text in the reader if you want a translation-only view.",
+        "steps": [
+          "Open the top-right menu and tap Settings.",
+          "Under App Settings, toggle the Arabic text switch on or off."
+        ]
+      },
+      {
+        "title": "Verse-by-Verse Layout",
+        "summary": "Read each verse with its Arabic script, one or more translations, superscript footnotes, and quick action buttons right beside it.",
+        "steps": [
+          "Open any chapter, juz, hizb, or page in the reader.",
+          "Tap the first icon (list) in the top layout switcher.",
+          "Use the translation icon on the sub-bar to pick which translations appear under each verse."
+        ]
+      },
+      {
+        "title": "Mushaf Layout",
+        "summary": "Read the Quran in a classic page-by-page Arabic mushaf view with adjustable lines per page.",
+        "steps": [
+          "Open any chapter, juz, hizb, or page in the reader.",
+          "Tap the middle icon (open book) in the top layout switcher.",
+          "Use the lines icon on the sub-bar to adjust how many lines fit comfortably per page."
+        ]
+      },
+      {
+        "title": "Translation Layout",
+        "summary": "Read continuous flowing translation grouped by page, juz, and hizb with numbered verses and inline footnotes.",
+        "steps": [
+          "Open any chapter, juz, hizb, or page in the reader.",
+          "Tap the third icon (A) in the top layout switcher.",
+          "Tap the translation name on the sub-bar to switch which translation is displayed."
+        ]
+      },
+      {
+        "title": "Text Sizes",
+        "summary": "Scale Arabic and translation font sizes independently for comfortable reading.",
+        "steps": [
+          "Open the top-right menu and tap Settings.",
+          "Under Reader Settings, tap Text Sizes.",
+          "Drag the sliders to adjust Arabic and translation percentages."
         ]
       },
       {
         "title": "Translations",
+        "summary": "Choose one or more Quran translations to read together and download additional ones for offline use.",
         "steps": [
-          "Tap the menu icon in the top right corner.",
-          "Tap Settings.",
+          "Open the top-right menu and tap Settings.",
           "Under Reader Settings, tap Translations.",
-          "Select the translations you want to read.",
-          "Tap Download to get more. Downloaded translations work offline."
+          "Check the translations you want to show while reading.",
+          "Tap Download to add more — downloaded translations work offline."
         ]
       },
       {
         "title": "Tafsir",
+        "summary": "Pick which tafsir (Quran commentary) opens for verse explanations, save it offline, and adjust tafsir text size independently.",
         "steps": [
-          "Tap the menu icon in the top right corner.",
-          "Tap Settings.",
+          "Open the top-right menu and tap Settings.",
           "Under Reader Settings, tap Tafsir.",
-          "Select a tafsir. Download it first if it is not on the device."
+          "Select a tafsir and download it first if it is not saved locally.",
+          "While reading a tafsir, open its text-size sheet from the reader bar to resize comfortably."
         ]
       },
       {
-        "title": "Scripts",
+        "title": "Arabic Script",
+        "summary": "Switch between Arabic scripts including Uthmani Hafs, IndoPak, and KFQPC (v1, v2, and v4).",
         "steps": [
-          "Tap the menu icon in the top right corner.",
-          "Tap Settings.",
+          "Open the top-right menu and tap Settings.",
           "Under Reader Settings, tap Scripts.",
-          "Select a script. Some scripts download their font before they can be used."
+          "Select your preferred script and variant.",
+          "Wait for the font download to finish if prompted."
         ]
       },
       {
         "title": "Word by Word",
+        "summary": "Configure word-level translation, transliteration, audio, tooltip display, text size, and language.",
         "steps": [
-          "Tap the menu icon in the top right corner.",
-          "Tap Settings.",
+          "Open the top-right menu and tap Settings.",
           "Under Reader Settings, tap Word by Word.",
-          "Choose a language, then turn translation, transliteration, or word audio on or off."
+          "Toggle word audio (and tap Download to save audio offline).",
+          "Choose what appears in tooltips and below each word, adjust WBW text size, and pick a downloaded language."
         ]
       },
       {
-        "title": "Recitations",
+        "title": "Auto-Scroll",
+        "summary": "Scroll the reader smoothly and hands-free at a comfortable pace.",
         "steps": [
-          "Tap the menu icon in the top right corner.",
-          "Tap Settings.",
+          "Open a chapter or juz in the reader.",
+          "Open the Auto-Scroll option from the reader controls.",
+          "Start scrolling and adjust speed whenever needed."
+        ]
+      },
+      {
+        "title": "Keep Screen On",
+        "summary": "Prevent your phone display from dimming or turning off while reading.",
+        "steps": [
+          "Open the top-right menu and tap Settings.",
+          "Under Reader Settings, toggle Keep Screen On while reading."
+        ]
+      },
+      {
+        "title": "Verse Options",
+        "summary": "Access footnotes, similar verses, collections, copying, sharing, and issue reporting for any verse.",
+        "steps": [
+          "While reading, open the options menu for a verse.",
+          "Choose Footnotes, Similar Verses, Add to Collection, Copy, Share, Share as Image, or Report."
+        ]
+      },
+      {
+        "title": "Footnotes & References",
+        "summary": "Preview footnotes, referenced verses, and chapter info in place without losing your spot.",
+        "steps": [
+          "Tap the superscript footnote number (e.g. ¹, ²) next to a word in a translation to open the footnote inline.",
+          "Tap a referenced verse link inside the translation or footnote to preview that verse in place.",
+          "To read chapter background and revelation context, open Chapter Info from the reader top bar."
+        ]
+      },
+      {
+        "title": "Browse Quran",
+        "summary": "Open or jump directly to any chapter (surah), juz, hizb, page, or verse.",
+        "steps": [
+          "Tap the Quran tab in the bottom navigation bar.",
+          "Switch between Chapters, Juz, Hizb, or Pages.",
+          "Inside the reader, use the navigator bar to jump straight to another verse or section."
+        ]
+      },
+      {
+        "title": "Search",
+        "summary": "Search translations, Arabic Quran text, or chapter names with filters, voice search, and search history.",
+        "steps": [
+          "Tap the Search icon in the top bar.",
+          "Type a word, phrase, or surah name (or use voice search).",
+          "Use filters to pick translations or matching strategies."
+        ]
+      },
+      {
+        "title": "Bookmarks & Collections",
+        "summary": "Find your reading history, single or range bookmarks with notes, and personal verse collections.",
+        "steps": [
+          "Tap the Library tab in the bottom navigation bar.",
+          "Browse Read History, Bookmarks, or Collections.",
+          "Tap any saved item to jump to those verses or edit notes."
+        ]
+      },
+      {
+        "title": "Quranic Topics",
+        "summary": "Explore the ontology of Quranic topics organized by theme and search across them.",
+        "steps": [
+          "From the Home tab, open Quranic Topics.",
+          "Browse themes or tap search to find specific topics and linked verses."
+        ]
+      },
+      {
+        "title": "Featured Collections",
+        "summary": "Read curated collections from the Quran including Duas, Prophets, Etiquette, Solutions, Major Sins, and Quran & Science.",
+        "steps": [
+          "Open the Home tab and scroll to the featured reading and collections sections.",
+          "Tap any topic card to read its collected verses."
+        ]
+      },
+      {
+        "title": "Audio Options",
+        "summary": "Switch reciters, play Quran only, translation only, or both together, and set how many verses play per group.",
+        "steps": [
+          "Start playing a verse or open the recitation player sheet.",
+          "Tap the reciter selector to change qari.",
+          "Open Audio Options to choose Quran only, Translation only, or Both, and set the verse group size (1, 2, 3, 5, or 10) when playing both."
+        ]
+      },
+      {
+        "title": "Playback Speed",
+        "summary": "Slow down or speed up recitation audio without leaving the player.",
+        "steps": [
+          "Expand the recitation player sheet.",
+          "Open Playback Speed and pick your preferred speed."
+        ]
+      },
+      {
+        "title": "Repeat & End Behaviour",
+        "summary": "Repeat each verse 1, 2, 3, 5, or 10 times for memorization, and choose what happens when playback ends.",
+        "steps": [
+          "Expand the recitation player sheet.",
+          "Open Repeat Options (available when playing Quran only) to pick repeat count.",
+          "Open End Behaviour to decide whether playback stops or continues to the next chapter."
+        ]
+      },
+      {
+        "title": "Spotlight Mode",
+        "summary": "Display the active verse in a focused full-screen view synchronized with recitation playback.",
+        "steps": [
+          "Start recitation playback and expand the player sheet.",
+          "Tap Spotlight Mode to enter the distraction-free view."
+        ]
+      },
+      {
+        "title": "Download Recitations",
+        "summary": "Save audio recitations from your preferred reciter so you can listen offline.",
+        "steps": [
+          "Open the top-right menu and tap Settings.",
           "Under Other Settings, tap Download Recitations.",
-          "Choose a reciter and download the audio you want to keep offline."
+          "Choose a reciter and download the chapters or audio you want offline."
+        ]
+      },
+      {
+        "title": "Share as Image",
+        "summary": "Share verses as plain text or generate styled images with custom templates, scripts, and translations.",
+        "steps": [
+          "Open Verse Options on any verse and tap Share as Image.",
+          "Pick a template, Arabic script, translations, and content options.",
+          "Save or share the image directly to any app."
+        ]
+      },
+      {
+        "title": "Home Screen Widget",
+        "summary": "Control QuranApp recitation playback directly from your Android home screen.",
+        "steps": [
+          "Long-press an empty area on your Android home screen and open Widgets.",
+          "Find QuranApp and drag the Recitation Player widget onto your screen."
+        ]
+      },
+      {
+        "title": "Storage Cleanup",
+        "summary": "Check how much space downloaded translations, recitations, scripts, and tafsir use and remove what you no longer need.",
+        "steps": [
+          "Open the top-right menu and tap Storage Cleanup.",
+          "Review the disk space used by each category.",
+          "Tap Free up space to select and delete downloaded files."
+        ]
+      },
+      {
+        "title": "Backup & Export",
+        "summary": "Export or import Settings, Bookmarks, and Collections, or enable scheduled Auto Backup to a local file.",
+        "steps": [
+          "Open the top-right menu and tap Export / Import Data.",
+          "Use the Export or Import tab, pick the categories, and choose a file location.",
+          "For automatic backups, tap the Auto Backup icon in the top-right corner, turn it on, and choose a file."
+        ]
+      },
+      {
+        "title": "Download Source",
+        "summary": "View or switch the resource download mirror if downloads fail or run slowly.",
+        "steps": [
+          "Open the top-right menu and tap Settings.",
+          "Under Other Settings, tap Advanced Settings.",
+          "Tap Resource Download Source to inspect or change the active source."
+        ]
+      },
+      {
+        "title": "App Logs",
+        "summary": "View recorded crash and error logs to share when reporting an issue.",
+        "steps": [
+          "Open the top-right menu and tap Settings.",
+          "Under Other Settings, tap Advanced Settings.",
+          "Tap App Logs to view recent logs."
+        ]
+      },
+      {
+        "title": "Developer Mode",
+        "summary": "Enable advanced developer options such as importing custom translations.",
+        "steps": [
+          "Open the top-right menu and tap Settings.",
+          "Under Other Settings, tap Advanced Settings.",
+          "Toggle Developer mode on or off."
         ]
       }
     ],
@@ -1054,14 +1282,6 @@
         }
       ]
     },
-    "faq": {
-      "title": "QuranApp FAQ – Offline Mode, Privacy, APK Download & iOS Status",
-      "description": "Frequently asked questions about QuranApp: offline Quran reading, zero-ads privacy, APK downloads, GitHub open-source code, and iOS plans.",
-      "breadcrumb": "FAQ",
-      "h1": "QuranApp Frequently Asked Questions",
-      "intro": "Answers about offline use, privacy, APK downloads, open-source code, and platform support.",
-      "keywords": "QuranApp FAQ, offline Quran questions, ad-free Quran privacy, QuranApp iOS status, QuranApp APK"
-    },
     "guides": {
       "title": "QuranApp Guides: Offline Reading, Word by Word & More",
       "description": "Short, practical guides to QuranApp: reading offline, word-by-word meanings, memorizing, and what the app does and doesn't do with your data.",
@@ -1069,6 +1289,34 @@
       "breadcrumb": "Guides",
       "h1": "QuranApp Guides",
       "intro": "Practical guides to getting more out of QuranApp, from reading without internet to studying the Quran word by word."
+    },
+    "privacyPolicy": {
+      "title": "Privacy Policy | QuranApp",
+      "description": "Read the QuranApp privacy policy: zero ads, zero analytics or tracking, no special device permissions, and no personal data collected or shared.",
+      "breadcrumb": "Privacy Policy",
+      "h1": "Privacy Policy",
+      "keywords": "QuranApp privacy policy, ad-free Quran privacy, no tracking Quran app, QuranApp data safety"
+    },
+    "help": {
+      "title": "Help & How-To Guide | QuranApp",
+      "description": "Learn how to use, find, and configure QuranApp: app language, themes, Verse of the Day, translations, tafsir, scripts, word-by-word, and audio.",
+      "breadcrumb": "Help",
+      "h1": "How to Use & Configure QuranApp",
+      "intro": "Step-by-step instructions for finding settings, customizing the reader, and downloading translations, tafsir, scripts, and recitations.",
+      "keywords": "how to use QuranApp, QuranApp settings, configure QuranApp, find QuranApp features, QuranApp help",
+      "searchPlaceholder": "Search a setting or task (e.g. tafsir, theme, audio)…",
+      "allCategories": "All",
+      "noResults": "No matching topic found. Try searching for a setting name like theme, tafsir, or audio.",
+      "onThisPage": "On this page",
+      "relatedLinks": "More resources",
+      "categories": {
+        "appSettings": "App Settings",
+        "readerSettings": "Reader & Reading",
+        "navigationDiscovery": "Navigation & Discovery",
+        "audioRecitations": "Audio & Recitations",
+        "sharingWidgets": "Sharing & Widgets",
+        "dataAdvanced": "Storage, Data & Advanced"
+      }
     }
   }
 }

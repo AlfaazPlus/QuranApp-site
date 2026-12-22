@@ -50,7 +50,7 @@
     "home": "Beranda",
     "features": "Fitur",
     "screenshots": "Tangkapan Layar",
-    "support": "Dukungan",
+    "support": "FAQ",
     "privacy": "Privasi",
     "about": "Tentang",
     "download": "Unduh",
@@ -127,7 +127,7 @@
     ]
   },
   "support": {
-    "title": "Dukungan",
+    "title": "FAQ",
     "subtitle": "Temukan jawaban atas pertanyaan umum atau hubungi kami.",
     "faqTitle": "Pertanyaan yang Sering Diajukan (FAQ)",
     "faqs": [
@@ -168,78 +168,306 @@
     "guides": [
       {
         "title": "Bahasa Aplikasi",
+        "summary": "Ubah bahasa menu, tombol, pengaturan, dan gaya angka.",
         "steps": [
-          "Ketuk ikon menu di pojok kanan atas.",
-          "Ketuk Pengaturan.",
-          "Di bawah Pengaturan Aplikasi, ketuk Bahasa Aplikasi.",
-          "Ketuk bahasa yang Anda inginkan. Perubahan langsung diterapkan.",
-          "Jika gaya angka ditampilkan, pilih gaya yang Anda inginkan."
+          "Menu kanan atas → Pengaturan.",
+          "Ketuk Bahasa Aplikasi.",
+          "Pilih bahasa (langsung berubah).",
+          "Pilih gaya angka jika tersedia."
         ]
       },
       {
-        "title": "Tema",
+        "title": "Tampilan",
+        "summary": "Mode terang/gelap/sistem, 8 warna (termasuk AMOLED), dan Warna Dinamis.",
         "steps": [
-          "Ketuk ikon menu di pojok kanan atas.",
-          "Ketuk Pengaturan.",
-          "Di bawah Pengaturan Aplikasi, ketuk Tema.",
-          "Ketuk Mode Tema dan pilih Default Sistem, Terang, atau Gelap.",
-          "Pilih warna tema, atau aktifkan warna dinamis untuk mengikuti warna sistem Anda."
+          "Menu.",
+          "Pengaturan → Tampilan.",
+          "Pilih Mode Tema.",
+          "Aktifkan Warna Dinamis atau pilih warna."
+        ]
+      },
+      {
+        "title": "Tab Awal",
+        "summary": "Pilih tab yang terbuka saat aplikasi dijalankan (Beranda, Quran, atau Pustaka).",
+        "steps": [
+          "Menu.",
+          "Pengaturan → Tampilan.",
+          "Ketuk Tab Beranda Awal dan pilih tab."
         ]
       },
       {
         "title": "Ayat Hari Ini",
+        "summary": "Nyalakan atau matikan notifikasi harian ayat Al-Quran.",
         "steps": [
-          "Ketuk ikon menu di pojok kanan atas.",
-          "Ketuk Pengaturan.",
-          "Di bawah Pengaturan Aplikasi, ketuk Ayat Hari Ini.",
-          "Pilih Aktif atau Nonaktif.",
-          "Mengaktifkannya mungkin meminta izin notifikasi."
+          "Menu.",
+          "Pengaturan → Ayat Hari Ini.",
+          "Pilih Aktif atau Nonaktif dan izinkan notifikasi."
+        ]
+      },
+      {
+        "title": "Teks Arab",
+        "summary": "Tampilkan atau sembunyikan teks Arab untuk membaca terjemahan saja.",
+        "steps": [
+          "Menu → Pengaturan → Pengaturan Aplikasi.",
+          "Nyalakan atau matikan Teks Arab."
+        ]
+      },
+      {
+        "title": "Tata Letak per Ayat",
+        "summary": "Baca setiap ayat lengkap dengan teks Arab, satu atau lebih terjemahan, catatan kaki, dan tombol aksi cepat.",
+        "steps": [
+          "Buka surah, juz, hizb, atau halaman mana pun.",
+          "Ketuk ikon pertama (daftar) di pengalih tata letak atas.",
+          "Gunakan ikon terjemahan untuk memilih terjemahan yang ditampilkan."
+        ]
+      },
+      {
+        "title": "Tata Letak Mushaf",
+        "summary": "Baca Al-Quran halaman demi halaman dalam tampilan mushaf Arab klasik dengan jumlah baris yang dapat diatur.",
+        "steps": [
+          "Buka surah, juz, hizb, atau halaman mana pun.",
+          "Ketuk ikon tengah (buku terbuka) di pengalih tata letak atas.",
+          "Gunakan ikon baris untuk mengatur jumlah baris per halaman."
+        ]
+      },
+      {
+        "title": "Tata Letak Terjemahan",
+        "summary": "Baca terjemahan mengalir per halaman, juz, dan hizb dengan nomor ayat dan catatan kaki di dalam teks.",
+        "steps": [
+          "Buka surah, juz, hizb, atau halaman mana pun.",
+          "Ketuk ikon ketiga (A) di pengalih tata letak atas.",
+          "Ketuk nama terjemahan di sub-bilah untuk menggantinya."
+        ]
+      },
+      {
+        "title": "Ukuran Teks",
+        "summary": "Atur ukuran teks Arab dan terjemahan secara terpisah.",
+        "steps": [
+          "Menu.",
+          "Pengaturan → Ukuran Teks.",
+          "Geser slider Arab dan terjemahan."
         ]
       },
       {
         "title": "Terjemahan",
+        "summary": "Pilih beberapa terjemahan dan unduh tambahan untuk offline.",
         "steps": [
-          "Ketuk ikon menu di pojok kanan atas.",
-          "Ketuk Pengaturan.",
-          "Di bawah Pengaturan Pembaca, ketuk Terjemahan.",
-          "Pilih terjemahan yang ingin Anda baca.",
-          "Ketuk Unduh untuk mendapatkan lainnya. Terjemahan yang diunduh dapat digunakan secara offline."
+          "Menu.",
+          "Pengaturan → Terjemahan.",
+          "Centang terjemahan yang diinginkan.",
+          "Ketuk Unduh untuk penggunaan offline."
         ]
       },
       {
         "title": "Tafsir",
+        "summary": "Pilih dan unduh tafsir offline serta atur ukuran teksnya.",
         "steps": [
-          "Ketuk ikon menu di pojok kanan atas.",
-          "Ketuk Pengaturan.",
-          "Di bawah Pengaturan Pembaca, ketuk Tafsir.",
-          "Pilih tafsir. Unduh terlebih dahulu jika belum tersedia di perangkat."
+          "Menu.",
+          "Pengaturan → Tafsir.",
+          "Pilih tafsir dan unduh jika belum tersedia.",
+          "Ubah ukuran teks dari bilah pembaca tafsir."
         ]
       },
       {
-        "title": "Khat / Skrip",
+        "title": "Skrip Arab",
+        "summary": "Beralih antara Utsmani Hafs, IndoPak, dan KFQPC (v1, v2, v4).",
         "steps": [
-          "Ketuk ikon menu di pojok kanan atas.",
-          "Ketuk Pengaturan.",
-          "Di bawah Pengaturan Pembaca, ketuk Jenis Huruf (Script).",
-          "Pilih jenis huruf. Beberapa jenis huruf perlu mengunduh font terlebih dahulu."
+          "Menu.",
+          "Pengaturan → Skrip.",
+          "Pilih skrip dan varian.",
+          "Tunggu unduhan font selesai jika diminta."
         ]
       },
       {
-        "title": "Kata Per Kata",
+        "title": "Kata per Kata",
+        "summary": "Audio kata, tooltip, tampilan di bawah kata, ukuran, dan bahasa.",
         "steps": [
-          "Ketuk ikon menu di pojok kanan atas.",
-          "Ketuk Pengaturan.",
-          "Di bawah Pengaturan Pembaca, ketuk Kata per Kata.",
-          "Pilih bahasa, lalu aktifkan atau nonaktifkan terjemahan, transliterasi, atau audio kata."
+          "Menu.",
+          "Pengaturan → Kata per Kata.",
+          "Nyalakan audio (unduh untuk offline).",
+          "Atur tooltip, tampilan bawah kata, ukuran, dan bahasa."
         ]
       },
       {
-        "title": "Murottal",
+        "title": "Gulir Otomatis",
+        "summary": "Gulir halaman baca secara otomatis tanpa menyentuh layar.",
         "steps": [
-          "Ketuk ikon menu di pojok kanan atas.",
-          "Ketuk Pengaturan.",
-          "Di bawah Pengaturan Lainnya, ketuk Unduh Murottal.",
-          "Pilih qari dan unduh audio yang ingin disimpan untuk diputar offline."
+          "Buka surah atau juz.",
+          "Pilih Gulir Otomatis dari kontrol pembaca.",
+          "Mulai dan atur kecepatan."
+        ]
+      },
+      {
+        "title": "Layar Tetap Menyala",
+        "summary": "Cegah layar mati saat membaca.",
+        "steps": [
+          "Menu → Pengaturan → Pengaturan Pembaca.",
+          "Aktifkan Layar Tetap Menyala."
+        ]
+      },
+      {
+        "title": "Opsi Ayat",
+        "summary": "Catatan kaki, ayat serupa, koleksi, salin, bagikan, dan laporkan.",
+        "steps": [
+          "Buka menu opsi pada ayat mana pun.",
+          "Pilih tindakan yang diinginkan."
+        ]
+      },
+      {
+        "title": "Catatan Kaki & Referensi",
+        "summary": "Lihat catatan kaki, ayat rujukan, dan info surah langsung di tempat tanpa kehilangan posisi.",
+        "steps": [
+          "Ketuk angka catatan kaki kecil (mis. ¹, ²) di samping kata pada terjemahan untuk membuka catatan kaki.",
+          "Ketuk tautan ayat rujukan di terjemahan atau catatan kaki untuk melihat pratinjau langsung.",
+          "Buka Info Surah dari bilah atas pembaca untuk melihat latar belakang surah."
+        ]
+      },
+      {
+        "title": "Jelajahi Quran",
+        "summary": "Buka atau lompat langsung ke surah, juz, hizb, halaman, atau ayat.",
+        "steps": [
+          "Ketuk tab Quran di bilah bawah.",
+          "Pilih Surah, Juz, Hizb, atau Halaman.",
+          "Di dalam pembaca, gunakan bilah navigasi."
+        ]
+      },
+      {
+        "title": "Pencarian",
+        "summary": "Cari terjemahan, teks Arab, atau nama surah (filter, suara, riwayat).",
+        "steps": [
+          "Ketuk ikon Cari di bilah atas.",
+          "Ketik kata atau gunakan pencarian suara.",
+          "Gunakan filter untuk mempersempit hasil."
+        ]
+      },
+      {
+        "title": "Penanda & Koleksi",
+        "summary": "Riwayat baca, penanda dengan catatan, dan koleksi pribadi.",
+        "steps": [
+          "Ketuk tab Pustaka di bilah bawah.",
+          "Buka Riwayat, Penanda, atau Koleksi.",
+          "Ketuk item untuk langsung membuka ayat."
+        ]
+      },
+      {
+        "title": "Topik Al-Quran",
+        "summary": "Jelajahi ontologi topik Al-Quran berdasarkan tema dan cari ayat terkait.",
+        "steps": [
+          "Dari Beranda, buka Topik Al-Quran.",
+          "Jelajahi tema atau cari topik tertentu."
+        ]
+      },
+      {
+        "title": "Koleksi Pilihan",
+        "summary": "Doa, para nabi, adab, solusi, dosa besar, dan Quran & sains.",
+        "steps": [
+          "Di Beranda, gulir ke bagian bacaan pilihan.",
+          "Ketuk kartu topik untuk membaca ayat."
+        ]
+      },
+      {
+        "title": "Opsi Audio",
+        "summary": "Pilih qari, putar Arab saja, terjemahan saja, atau keduanya (grup ayat).",
+        "steps": [
+          "Mulai putar ayat dan buka pemutar.",
+          "Ketuk pemilih qari untuk mengganti.",
+          "Buka Opsi Audio untuk mengatur mode dan ukuran grup (1, 2, 3, 5, 10)."
+        ]
+      },
+      {
+        "title": "Kecepatan Putar",
+        "summary": "Percepat atau perlambat audio bacaan.",
+        "steps": [
+          "Perluas pemutar murottal.",
+          "Buka Kecepatan Putar dan pilih."
+        ]
+      },
+      {
+        "title": "Ulangi & Akhir Putar",
+        "summary": "Ulangi ayat (1, 2, 3, 5, 10 kali) dan atur perilaku akhir surah.",
+        "steps": [
+          "Perluas pemutar murottal.",
+          "Buka Opsi Ulangi (mode Quran saja).",
+          "Buka Perilaku Akhir."
+        ]
+      },
+      {
+        "title": "Mode Spotlight",
+        "summary": "Tampilkan ayat aktif layar penuh sinkron dengan audio.",
+        "steps": [
+          "Mulai putar dan perluas pemutar.",
+          "Ketuk Mode Spotlight."
+        ]
+      },
+      {
+        "title": "Unduh Murottal",
+        "summary": "Simpan audio bacaan qari pilihan Anda untuk offline.",
+        "steps": [
+          "Menu.",
+          "Pengaturan → Unduh Bacaan.",
+          "Pilih qari dan unduh surah."
+        ]
+      },
+      {
+        "title": "Bagikan Gambar",
+        "summary": "Buat dan bagikan gambar ayat dengan templat kustom.",
+        "steps": [
+          "Opsi Ayat → Bagikan sebagai Gambar.",
+          "Pilih templat, skrip, dan terjemahan.",
+          "Simpan atau bagikan."
+        ]
+      },
+      {
+        "title": "Widget Layar Utama",
+        "summary": "Kontrol pemutaran audio langsung dari layar utama Android.",
+        "steps": [
+          "Tekan lama layar utama → Widget.",
+          "Tambahkan widget Pemutar QuranApp."
+        ]
+      },
+      {
+        "title": "Bersihkan Penyimpanan",
+        "summary": "Lihat ukuran unduhan dan hapus file yang tidak diperlukan.",
+        "steps": [
+          "Menu.",
+          "Pembersihan Penyimpanan.",
+          "Periksa kategori dan ketuk Kosongkan ruang."
+        ]
+      },
+      {
+        "title": "Cadangan & Ekspor",
+        "summary": "Ekspor/impor pengaturan, penanda, dan koleksi atau aktifkan Cadangan Otomatis.",
+        "steps": [
+          "Menu → Ekspor / Impor Data.",
+          "Pilih tab Ekspor atau Impor dan lokasi file.",
+          "Ketuk ikon di kanan atas untuk Cadangan Otomatis."
+        ]
+      },
+      {
+        "title": "Sumber Unduhan",
+        "summary": "Ganti server unduhan jika lambat atau gagal.",
+        "steps": [
+          "Menu.",
+          "Pengaturan → Pengaturan Lanjutan.",
+          "Buka Sumber Unduhan Resource."
+        ]
+      },
+      {
+        "title": "Log Aplikasi",
+        "summary": "Lihat log error dan crash untuk laporan bug.",
+        "steps": [
+          "Menu.",
+          "Pengaturan → Pengaturan Lanjutan.",
+          "Buka Log Aplikasi."
+        ]
+      },
+      {
+        "title": "Mode Pengembang",
+        "summary": "Aktifkan opsi lanjutan seperti impor terjemahan kustom.",
+        "steps": [
+          "Menu.",
+          "Pengaturan → Pengaturan Lanjutan.",
+          "Nyalakan atau matikan Mode Pengembang."
         ]
       }
     ],
@@ -1054,14 +1282,6 @@
         }
       ]
     },
-    "faq": {
-      "title": "FAQ QuranApp – Offline, Privasi, Unduh APK & Status iOS",
-      "description": "Jawaban atas pertanyaan umum tentang QuranApp: membaca offline, tanpa iklan dan pelacakan, unduhan APK, kode sumber terbuka, dan rencana iOS.",
-      "breadcrumb": "FAQ",
-      "h1": "Pertanyaan Umum tentang QuranApp",
-      "intro": "Jawaban mengenai penggunaan offline, privasi, APK, dan dukungan platform.",
-      "keywords": "FAQ QuranApp, Quran offline, privasi tanpa iklan, status iOS, unduh APK"
-    },
     "guides": {
       "title": "Panduan QuranApp: Offline, Kata per Kata, dan Lainnya",
       "description": "Panduan singkat dan praktis untuk QuranApp: membaca offline, arti kata per kata, menghafal, dan apa yang dilakukan aplikasi dengan data Anda.",
@@ -1069,6 +1289,34 @@
       "breadcrumb": "Panduan",
       "h1": "Panduan QuranApp",
       "intro": "Panduan praktis untuk memaksimalkan QuranApp, dari membaca tanpa internet sampai mempelajari Al-Qur'an kata per kata."
+    },
+    "privacyPolicy": {
+      "title": "Kebijakan Privasi | QuranApp",
+      "description": "Baca kebijakan privasi QuranApp: tanpa iklan, tanpa pelacakan atau analitik, tanpa izin perangkat khusus, dan tanpa pengumpulan data pribadi.",
+      "breadcrumb": "Kebijakan Privasi",
+      "h1": "Kebijakan Privasi",
+      "keywords": "kebijakan privasi QuranApp, Quran tanpa iklan, aplikasi Quran tanpa pelacakan"
+    },
+    "help": {
+      "title": "Bantuan & Cara Menggunakan | QuranApp",
+      "description": "Pelajari cara menggunakan dan mengatur QuranApp: bahasa aplikasi, tema, Ayat Hari Ini, terjemahan, tafsir, skrip, kata per kata, dan audio.",
+      "breadcrumb": "Bantuan",
+      "h1": "Cara Menggunakan & Mengatur QuranApp",
+      "intro": "Panduan langkah demi langkah untuk menemukan pengaturan, menyesuaikan tampilan baca, serta mengunduh terjemahan, tafsir, skrip, dan murottal.",
+      "keywords": "cara menggunakan QuranApp, pengaturan QuranApp, atur QuranApp, bantuan QuranApp",
+      "searchPlaceholder": "Cari pengaturan atau fitur (mis. tafsir, tema, audio)…",
+      "allCategories": "Semua",
+      "noResults": "Tidak ada topik yang cocok. Coba kata kunci seperti tema, tafsir, atau audio.",
+      "onThisPage": "Di halaman ini",
+      "relatedLinks": "Sumber lainnya",
+      "categories": {
+        "appSettings": "Pengaturan Aplikasi",
+        "readerSettings": "Pembaca & Membaca",
+        "navigationDiscovery": "Navigasi & Jelajah",
+        "audioRecitations": "Audio & Murottal",
+        "sharingWidgets": "Berbagi & Widget",
+        "dataAdvanced": "Penyimpanan & Data"
+      }
     }
   }
 }

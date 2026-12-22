@@ -1,0 +1,498 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumb from "../Breadcrumb.astro";
+import CommunityLinks from "../CommunityLinks.astro";
+import Screenshot from "../guide/Screenshot.astro";
+import {
+  getHelpSearchText,
+  helpSections,
+  normalizeHelpStep,
+  type HelpGuideEntry,
+  type HelpImage,
+} from "../../data/help";
+import { localePath, siteStats, type LocaleData } from "../../data/i18n";
+
+interface Props {
+  t: LocaleData;
+}
+
+const { t } = Astro.props;
+const p = t.pages.help;
+const lang = t.meta.code;
+const canonicalPath = localePath(lang, "/help/");
+const baseUrl = siteStats.baseUrl;
+
+interface ResolvedHelpItem {
+  slug: string;
+  entry: HelpGuideEntry;
+  image?: HelpImage;
+  searchText: string;
+}
+
+const sections = helpSections
+  .map((sec) => ({
+    id: sec.id,
+    title: p.categories[sec.titleKey],
+    items: sec.items
+      .map(({ index, slug, keywords, image: fallbackImage }): ResolvedHelpItem | null => {
+        const raw = t.support.guides[index] as HelpGuideEntry | undefined;
+        if (!raw) return null;
+        const defaultAlt = raw.summary ? `${raw.title} — ${raw.summary}` : `${raw.title} — ${p.h1}`;
+        const resolvedImage: HelpImage | undefined = raw.image
+          ? raw.image
+          : fallbackImage
+            ? { ...fallbackImage, alt: fallbackImage.alt ?? defaultAlt }
+            : undefined;
+        return {
+          slug,
+          entry: raw,
+          image: resolvedImage,
+          searchText: getHelpSearchText(raw, keywords),
+        };
+      })
+      .filter((item): item is ResolvedHelpItem => item !== null),
+  }))
+  .filter((sec) => sec.items.length > 0);
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: t.nav.home, item: `${baseUrl}${localePath(lang, "/")}` },
+        { "@type": "ListItem", position: 2, name: p.breadcrumb, item: `${baseUrl}${canonicalPath}` },
+      ],
+    },
+    {
+      "@type": "CollectionPage",
+      name: p.h1,
+      description: p.description,
+      url: `${baseUrl}${canonicalPath}`,
+      inLanguage: lang,
+      mainEntity: {
+        "@type": "ItemList",
+        itemListElement: sections.flatMap((sec) =>
+          sec.items.map((item) => ({
+            "@type": "ListItem",
+            name: item.entry.title,
+            url: `${baseUrl}${canonicalPath}#${item.slug}`,
+          })),
+        ).map((entry, idx) => ({ ...entry, position: idx + 1 })),
+      },
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title={p.title}
+  description={p.description}
+  keywords={p.keywords}
+  canonicalPath={canonicalPath}
+  lang={lang}
+  dir={t.meta.dir as "ltr" | "rtl"}
+  ogLocale={t.meta.ogLocale}
+  jsonLd={jsonLd}
+  t={t}
+>
+  <section class="hero-surface border-b border-gray-200 dark:border-gray-800 py-14 md:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Breadcrumb t={t} currentLabel={p.breadcrumb} />
+      <h1 class="text-3xl sm:text-5xl font-bold mb-4">{p.h1}</h1>
+      <p class="text-lg sm:text-xl text-gray-600 dark:text-gray-300 max-w-2xl mb-8">{p.intro}</p>
+
+      <div class="max-w-xl mb-5">
+        <label for="help-search" class="sr-only">{p.searchPlaceholder}</label>
+        <div class="relative">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-5 w-5 text-gray-400 absolute top-1/2 -translate-y-1/2 start-3.5 pointer-events-none"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            id="help-search"
+            type="search"
+            autocomplete="off"
+            placeholder={p.searchPlaceholder}
+            class="w-full rounded-xl border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 py-2.5 ps-11 pe-4 text-gray-900 dark:text-white placeholder:text-gray-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-quran"
+          />
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-2" role="group" aria-label={p.onThisPage}>
+        <button
+          type="button"
+          data-help-filter="all"
+          aria-pressed="true"
+          class="help-filter-btn px-3.5 py-1.5 rounded-lg text-sm font-medium border border-quran bg-quran text-white"
+        >
+          {p.allCategories}
+        </button>
+        {
+          sections.map((sec) => (
+            <button
+              type="button"
+              data-help-filter={sec.id}
+              aria-pressed="false"
+              class="help-filter-btn px-3.5 py-1.5 rounded-lg text-sm font-medium border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:border-quran/50 hover:text-quran dark:hover:text-quran-200"
+            >
+              {sec.title}
+            </button>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+    <div class="grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-10 lg:gap-14 items-start">
+      <!-- Sticky Sidebar -->
+      <aside class="hidden lg:block sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto overscroll-contain pe-2 space-y-5">
+        <nav aria-labelledby="help-nav-heading">
+          <h2 id="help-nav-heading" class="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-3">
+            {p.onThisPage}
+          </h2>
+          <div class="space-y-1 text-sm">
+            {
+              sections.map((sec, idx) => (
+                <details
+                  data-toc-section={sec.id}
+                  open={idx === 0}
+                  class="group rounded-lg"
+                >
+                  <summary class="flex items-center justify-between gap-2 py-1.5 px-2 rounded-lg cursor-pointer list-none select-none hover:bg-gray-100 dark:hover:bg-gray-800 [&::-webkit-details-marker]:hidden">
+                    <a
+                      href={`#${sec.id}`}
+                      data-toc-link={sec.id}
+                      class="font-medium text-gray-800 dark:text-gray-200 hover:text-quran dark:hover:text-quran-200 truncate"
+                    >
+                      {sec.title}
+                    </a>
+                    <span class="flex items-center gap-1.5 shrink-0">
+                      <span class="text-xs text-gray-400 dark:text-gray-500">{sec.items.length}</span>
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="h-3.5 w-3.5 text-gray-400 group-open:rotate-180"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                      </svg>
+                    </span>
+                  </summary>
+                  <ul class="mt-0.5 mb-2 ms-3 space-y-0.5 border-s border-gray-200 dark:border-gray-700 ps-3">
+                    {
+                      sec.items.map((item) => (
+                        <li>
+                          <a
+                            href={`#${item.slug}`}
+                            data-toc-item={item.slug}
+                            class="block py-1 text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-200 truncate"
+                          >
+                            {item.entry.title}
+                          </a>
+                        </li>
+                      ))
+                    }
+                  </ul>
+                </details>
+              ))
+            }
+          </div>
+        </nav>
+
+        <nav aria-labelledby="help-resources-heading" class="pt-4 border-t border-gray-200 dark:border-gray-800 px-2">
+          <h2 id="help-resources-heading" class="text-xs font-semibold uppercase tracking-wide text-gray-500 dark:text-gray-400 mb-2.5">
+            {p.relatedLinks}
+          </h2>
+          <ul class="space-y-1.5 text-sm">
+            <li>
+              <a href={`${localePath(lang, "/")}#support`} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-200">
+                {t.footer.faq}
+              </a>
+            </li>
+            <li>
+              <a href={localePath(lang, "/guides/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-200">
+                {t.footer.allGuides}
+              </a>
+            </li>
+            <li>
+              <a href={localePath(lang, "/features/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-200">
+                {t.footer.features}
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Open Readable Help Sections -->
+      <div class="space-y-14 min-w-0 max-w-3xl">
+        {
+          sections.map((sec) => (
+            <section id={sec.id} data-help-section={sec.id} class="scroll-mt-28">
+              <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white pb-3 border-b border-gray-200 dark:border-gray-800 mb-6">
+                {sec.title}
+              </h2>
+
+              <div class="divide-y divide-gray-200 dark:divide-gray-800">
+                {
+                  sec.items.map(({ slug, entry, image, searchText }) => {
+                    const steps = entry.steps.map(normalizeHelpStep);
+                    return (
+                      <article
+                        id={slug}
+                        data-help-item
+                        data-search-text={searchText}
+                        class="scroll-mt-28 py-7 first:pt-1 last:pb-0"
+                      >
+                        <h3 class="group text-xl font-bold text-gray-900 dark:text-white mb-3 flex items-center gap-2">
+                          <span>{entry.title}</span>
+                          <a
+                            href={`#${slug}`}
+                            aria-label={entry.title}
+                            class="text-gray-300 dark:text-gray-600 hover:text-quran dark:hover:text-quran-200 text-base font-normal"
+                          >
+                            #
+                          </a>
+                        </h3>
+
+                        {entry.summary && (
+                          <p class="text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
+                            {entry.summary}
+                          </p>
+                        )}
+
+                        {image && (
+                          <Screenshot
+                            src={image.src}
+                            alt={image.alt}
+                            caption={image.caption}
+                            width={image.width}
+                            height={image.height}
+                          />
+                        )}
+
+                        <ol class="list-decimal ps-5 space-y-2.5 text-gray-700 dark:text-gray-300 leading-relaxed">
+                          {
+                            steps.map((step) => (
+                              <li>
+                                <span>{step.text}</span>
+                                {step.tip && (
+                                  <p class="mt-2 text-sm text-gray-600 dark:text-gray-300 rounded-xl bg-gray-50 dark:bg-gray-800/70 border border-gray-200 dark:border-gray-700 px-3.5 py-2.5">
+                                    {step.tip}
+                                  </p>
+                                )}
+                                {step.image && (
+                                  <Screenshot
+                                    src={step.image.src}
+                                    alt={step.image.alt}
+                                    caption={step.image.caption}
+                                    width={step.image.width}
+                                    height={step.image.height}
+                                  />
+                                )}
+                              </li>
+                            ))
+                          }
+                        </ol>
+
+                        {entry.note && (
+                          <div
+                            class:list={[
+                              "mt-5 rounded-xl border px-4 py-3.5 text-sm leading-relaxed",
+                              entry.note.tone === "warning"
+                                ? "border-gold/40 bg-gold/10 text-gray-800 dark:text-gray-200"
+                                : "border-quran/25 bg-quran-50 dark:bg-gray-800 text-gray-800 dark:text-gray-200",
+                            ]}
+                          >
+                            {entry.note.title && (
+                              <p class="font-semibold mb-1">{entry.note.title}</p>
+                            )}
+                            <p>{entry.note.text}</p>
+                          </div>
+                        )}
+                      </article>
+                    );
+                  })
+                }
+              </div>
+            </section>
+          ))
+        }
+
+        <div
+          id="help-empty"
+          class="hidden rounded-2xl border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-800/60 p-8 text-center text-gray-600 dark:text-gray-300"
+        >
+          {p.noResults}
+        </div>
+
+        <!-- Need More Help -->
+        <section class="pt-10 border-t border-gray-200 dark:border-gray-800">
+          <h2 class="text-2xl font-bold mb-2">{t.support.helpTitle}</h2>
+          <p class="text-gray-600 dark:text-gray-300 mb-6">{t.support.helpSubtitle}</p>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div class="flex flex-col p-5 bg-gray-50 dark:bg-gray-800/60 border border-gray-200 dark:border-gray-700 rounded-2xl">
+              <h3 class="text-lg font-semibold mb-2">{t.support.reportTitle}</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">{t.support.reportDesc}</p>
+              <a href={siteStats.links.githubNewIssue} target="_blank" rel="noopener" class="btn-primary mt-auto w-full">
+                {t.support.reportBtn}
+              </a>
+            </div>
+            <div class="flex flex-col p-5 bg-gray-50 dark:bg-gray-800/60 border border-gray-200 dark:border-gray-700 rounded-2xl">
+              <h3 class="text-lg font-semibold mb-2">{t.support.githubTitle}</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">{t.support.githubDesc}</p>
+              <a href={siteStats.links.github} target="_blank" rel="noopener" class="btn-secondary mt-auto w-full">
+                {t.support.githubBtn}
+              </a>
+            </div>
+            <div class="flex flex-col p-5 bg-gray-50 dark:bg-gray-800/60 border border-gray-200 dark:border-gray-700 rounded-2xl">
+              <h3 class="text-lg font-semibold mb-2">{t.support.communityTitle}</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">{t.support.communityDesc}</p>
+              <div class="flex flex-wrap gap-3 mt-auto">
+                <CommunityLinks />
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    (function () {
+      var input = document.getElementById("help-search");
+      var empty = document.getElementById("help-empty");
+      var sections = document.querySelectorAll("[data-help-section]");
+      var buttons = document.querySelectorAll(".help-filter-btn");
+      var activeFilter = "all";
+
+      var activeClasses = ["border-quran", "bg-quran", "text-white"];
+      var inactiveClasses = [
+        "border-gray-200",
+        "dark:border-gray-700",
+        "bg-white",
+        "dark:bg-gray-800",
+        "text-gray-700",
+        "dark:text-gray-200",
+      ];
+
+      var stopWords = {
+        how: 1, to: 1, the: 1, a: 1, an: 1, in: 1, on: 1, of: 1, for: 1,
+        my: 1, can: 1, i: 1, do: 1, is: 1, are: 1, where: 1, what: 1,
+        change: 1, turn: 1, enable: 1, disable: 1, get: 1, find: 1, use: 1, set: 1,
+      };
+
+      function tokenize(query) {
+        var cleaned = query.toLowerCase().replace(/[^\p{L}\p{N}\s-]+/gu, " ").trim();
+        if (!cleaned) return [];
+        var raw = cleaned.split(/\s+/);
+        var filtered = raw.filter(function (w) { return !stopWords[w]; });
+        return filtered.length ? filtered : raw;
+      }
+
+      function applyFilters() {
+        var tokens = input ? tokenize(input.value) : [];
+        var totalVisible = 0;
+
+        sections.forEach(function (sec) {
+          var secId = sec.getAttribute("data-help-section");
+          var inCategory = activeFilter === "all" || activeFilter === secId;
+          var secVisible = 0;
+
+          sec.querySelectorAll("[data-help-item]").forEach(function (item) {
+            var text = item.getAttribute("data-search-text") || "";
+            var matches = inCategory && tokens.every(function (tok) { return text.indexOf(tok) !== -1; });
+            item.classList.toggle("hidden", !matches);
+            if (matches) {
+              secVisible++;
+              totalVisible++;
+            }
+          });
+
+          sec.classList.toggle("hidden", secVisible === 0);
+        });
+
+        if (empty) empty.classList.toggle("hidden", totalVisible > 0);
+      }
+
+      if (input) input.addEventListener("input", applyFilters);
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeFilter = btn.getAttribute("data-help-filter") || "all";
+          buttons.forEach(function (b) {
+            var isSelected = b === btn;
+            b.setAttribute("aria-pressed", String(isSelected));
+            activeClasses.forEach(function (c) { b.classList.toggle(c, isSelected); });
+            inactiveClasses.forEach(function (c) { b.classList.toggle(c, !isSelected); });
+          });
+          applyFilters();
+        });
+      });
+
+      // Scroll-spy for the "On this page" sidebar
+      var tocSections = document.querySelectorAll("[data-toc-section]");
+      var tocItems = document.querySelectorAll("[data-toc-item]");
+      var items = document.querySelectorAll("[data-help-item]");
+
+      if ("IntersectionObserver" in window && tocItems.length) {
+        var activeItemSlug = "";
+        var activeSecId = "";
+
+        var observer = new IntersectionObserver(function (entries) {
+          var visible = entries.filter(function (e) { return e.isIntersecting; });
+          if (!visible.length) return;
+          visible.sort(function (a, b) { return a.boundingClientRect.top - b.boundingClientRect.top; });
+          var target = visible[0].target;
+          var slug = target.id;
+          var sec = target.closest("[data-help-section]");
+          var secId = sec ? sec.getAttribute("data-help-section") : "";
+
+          if (slug && slug !== activeItemSlug) {
+            activeItemSlug = slug;
+            tocItems.forEach(function (link) {
+              var match = link.getAttribute("data-toc-item") === slug;
+              link.classList.toggle("text-quran", match);
+              link.classList.toggle("dark:text-quran-200", match);
+              link.classList.toggle("font-semibold", match);
+              link.classList.toggle("text-gray-600", !match);
+              link.classList.toggle("dark:text-gray-400", !match);
+            });
+          }
+
+          if (secId && secId !== activeSecId) {
+            activeSecId = secId;
+            tocSections.forEach(function (details) {
+              var isMatch = details.getAttribute("data-toc-section") === secId;
+              details.open = isMatch;
+              var link = details.querySelector("[data-toc-link]");
+              if (link) {
+                link.classList.toggle("text-quran", isMatch);
+                link.classList.toggle("dark:text-quran-200", isMatch);
+                link.classList.toggle("font-semibold", isMatch);
+              }
+            });
+          }
+        }, { rootMargin: "-110px 0px -65% 0px", threshold: 0 });
+
+        items.forEach(function (item) { observer.observe(item); });
+      }
+    })();
+  </script>
+</BaseLayout>

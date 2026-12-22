@@ -50,7 +50,7 @@
     "home": "Ana Sayfa",
     "features": "Özellikler",
     "screenshots": "Ekran Görüntüleri",
-    "support": "Destek",
+    "support": "SSS",
     "privacy": "Gizlilik",
     "about": "Hakkında",
     "download": "İndir",
@@ -127,7 +127,7 @@
     ]
   },
   "support": {
-    "title": "Destek",
+    "title": "SSS",
     "subtitle": "Sık sorulan soruların yanıtlarını bulun veya yardım için ulaşın.",
     "faqTitle": "Sık Sorulan Sorular",
     "faqs": [
@@ -168,78 +168,306 @@
     "guides": [
       {
         "title": "Uygulama Dili",
+        "summary": "Menü dilini ve varsa rakam stilini değiştirin.",
         "steps": [
-          "Sağ üst köşedeki menü simgesine dokunun.",
-          "Ayarlar seçeneğine dokunun.",
-          "Uygulama Ayarları altında Uygulama Dili seçeneğine dokunun.",
-          "İstediğiniz dile dokunun. Değişiklik hemen uygulanır.",
-          "Rakam stilleri gösterilirse tercih ettiğiniz stili seçin."
+          "Sağ üst menü → Ayarlar.",
+          "Uygulama Dili’ne dokunun.",
+          "Dilinizi seçin (anında uygulanır).",
+          "Gerekirse rakam stilini seçin."
         ]
       },
       {
-        "title": "Tema",
+        "title": "Görünüm",
+        "summary": "Açık/koyu/sistem modu, 8 renk (AMOLED dahil) ve Dinamik renk.",
         "steps": [
-          "Sağ üst köşedeki menü simgesine dokunun.",
-          "Ayarlar seçeneğine dokunun.",
-          "Uygulama Ayarları altında Tema seçeneğine dokunun.",
-          "Tema Modu seçeneğine dokunarak Sistem Varsayılanı, Açık veya Koyu seçin.",
-          "Bir tema rengi seçin veya sistem renklerini izlemek için Dinamik rengi açın."
+          "Menü.",
+          "Ayarlar → Görünüm.",
+          "Tema Modu’nu seçin.",
+          "Dinamik renk’i açın veya bir renk seçin."
+        ]
+      },
+      {
+        "title": "Başlangıç Sekmesi",
+        "summary": "Açılış sekmesini seçin (Ana Sayfa, Kuran veya Kitaplık).",
+        "steps": [
+          "Menü.",
+          "Ayarlar → Görünüm.",
+          "Başlangıç Sekmesi’ni seçin."
         ]
       },
       {
         "title": "Günün Ayeti",
+        "summary": "Günlük ayet bildirimini açın veya kapatın.",
         "steps": [
-          "Sağ üst köşedeki menü simgesine dokunun.",
-          "Ayarlar seçeneğine dokunun.",
-          "Uygulama Ayarları altında Günün Ayeti seçeneğine dokunun.",
-          "Açık veya Kapalı seçin.",
-          "Etkinleştirmek bildirim izni isteyebilir."
+          "Menü.",
+          "Ayarlar → Günün Ayeti.",
+          "Açık/Kapalı seçin ve izin verin."
+        ]
+      },
+      {
+        "title": "Arapça Metin",
+        "summary": "Yalnızca meal okumak için Arapça metni gizleyin veya gösterin.",
+        "steps": [
+          "Menü → Ayarlar → Uygulama Ayarları.",
+          "Arapça metin anahtarını değiştirin."
+        ]
+      },
+      {
+        "title": "Ayet Ayet Düzen",
+        "summary": "Her ayeti Arapça metin, bir veya daha fazla meal, dipnot ve hızlı eylemlerle birlikte okuyun.",
+        "steps": [
+          "Bir sure, cüz, hizb veya sayfa açın.",
+          "Üstteki düzen seçicide ilk simgeye (liste) dokunun.",
+          "Gösterilecek mealleri seçmek için meal simgesini kullanın."
+        ]
+      },
+      {
+        "title": "Mushaf Düzeni",
+        "summary": "Kuran’ı ayarlanabilir satır sayısıyla klasik sayfa sayfa Arapça mushaf görünümünde okuyun.",
+        "steps": [
+          "Bir sure, cüz, hizb veya sayfa açın.",
+          "Üstteki düzen seçicide ortadaki simgeye (açık kitap) dokunun.",
+          "Sayfa başına satır sayısını alt çubuktaki satır simgesiyle ayarlayın."
+        ]
+      },
+      {
+        "title": "Meal Düzeni",
+        "summary": "Meali sayfa, cüz ve hizb başlıklarıyla kesintisiz metin, numaralı ayetler ve dipnotlarla okuyun.",
+        "steps": [
+          "Bir sure, cüz, hizb veya sayfa açın.",
+          "Üstteki düzen seçicide üçüncü simgeye (A) dokunun.",
+          "Meali değiştirmek için alt çubuktaki meal adına dokunun."
+        ]
+      },
+      {
+        "title": "Metin Boyutları",
+        "summary": "Arapça ve meal yazı boyutlarını ayrı ayrı ayarlayın.",
+        "steps": [
+          "Menü.",
+          "Ayarlar → Metin Boyutları.",
+          "Kaydırıcıları ayarlayın."
         ]
       },
       {
         "title": "Mealler",
+        "summary": "Birden fazla meal seçin ve çevrimdışı indirin.",
         "steps": [
-          "Sağ üst köşedeki menü simgesine dokunun.",
-          "Ayarlar seçeneğine dokunun.",
-          "Okuyucu Ayarları altında Mealler (Translations) seçeneğine dokunun.",
-          "Okumak istediğiniz mealleri seçin.",
-          "Daha fazlası için İndir’e dokunun. İndirilen mealler çevrimdışı çalışır."
+          "Menü.",
+          "Ayarlar → Mealler.",
+          "Mealleri işaretleyin.",
+          "Çevrimdışı için İndir’e dokunun."
         ]
       },
       {
         "title": "Tefsir",
+        "summary": "Tefsir seçin, çevrimdışı kaydedin ve yazı boyutunu ayarlayın.",
         "steps": [
-          "Sağ üst köşedeki menü simgesine dokunun.",
-          "Ayarlar seçeneğine dokunun.",
-          "Okuyucu Ayarları altında Tefsir seçeneğine dokunun.",
-          "Bir tefsir seçin. Cihazda yoksa önce indirin."
+          "Menü.",
+          "Ayarlar → Tefsir.",
+          "Bir tefsir seçip indirin.",
+          "Tefsir okuyucusundan yazı boyutunu değiştirin."
         ]
       },
       {
-        "title": "Hatlar",
+        "title": "Arapça Hat",
+        "summary": "Uthmani Hafs, IndoPak ve KFQPC (v1, v2, v4) arasında geçin.",
         "steps": [
-          "Sağ üst köşedeki menü simgesine dokunun.",
-          "Ayarlar seçeneğine dokunun.",
-          "Okuyucu Ayarları altında Yazı Tipleri (Scripts) seçeneğine dokunun.",
-          "Bir yazı tipi seçin. Bazı yazı tipleri kullanılmadan önce fontunu indirir."
+          "Menü.",
+          "Ayarlar → Hatlar.",
+          "Hat ve varyant seçin.",
+          "Gerekirse yazı tipi indirmesini bekleyin."
         ]
       },
       {
         "title": "Kelime Kelime",
+        "summary": "Kelime sesi, ipucu, kelime altı, boyut ve dil ayarları.",
         "steps": [
-          "Sağ üst köşedeki menü simgesine dokunun.",
-          "Ayarlar seçeneğine dokunun.",
-          "Okuyucu Ayarları altında Kelime Kelime seçeneğine dokunun.",
-          "Bir dil seçin, ardından meal, okunuş veya kelime sesini açıp kapatın."
+          "Menü.",
+          "Ayarlar → Kelime Kelime.",
+          "Kelime sesini açın ve indirin.",
+          "İpucu, boyut ve dili belirleyin."
         ]
       },
       {
-        "title": "Tilavetler",
+        "title": "Otomatik Kaydırma",
+        "summary": "Ekrana dokunmadan akıcı şekilde okuyun.",
         "steps": [
-          "Sağ üst köşedeki menü simgesine dokunun.",
-          "Ayarlar seçeneğine dokunun.",
-          "Diğer Ayarlar altında Tilavetleri İndir seçeneğine dokunun.",
-          "Bir hafız seçin ve çevrimdışı dinlemek için ses dosyalarını indirin."
+          "Sure veya cüz açın.",
+          "Otomatik Kaydırma’yı seçin.",
+          "Başlatın ve hızı ayarlayın."
+        ]
+      },
+      {
+        "title": "Ekranı Açık Tut",
+        "summary": "Okurken ekranın kapanmasını önleyin.",
+        "steps": [
+          "Menü → Ayarlar → Okuyucu Ayarları.",
+          "Ekranı Açık Tut’u açın."
+        ]
+      },
+      {
+        "title": "Ayet Seçenekleri",
+        "summary": "Dipnotlar, benzer ayetler, koleksiyon, kopyalama, paylaşma ve bildirme.",
+        "steps": [
+          "Bir ayetin seçenekler menüsünü açın.",
+          "İstediğiniz işlemi seçin."
+        ]
+      },
+      {
+        "title": "Dipnotlar ve Atıflar",
+        "summary": "Dipnotları, atıf yapılan ayetleri ve sure bilgisini yerinizi kaybetmeden görün.",
+        "steps": [
+          "Dipnotu açmak için mealdeki kelimenin yanındaki üst simge numaraya (örn. ¹, ²) dokunun.",
+          "Mealdeki veya dipnottaki ayet atfına dokunarak ayeti yerinde önizleyin.",
+          "Sure hakkında bilgi için üst çubuktan Sure Bilgisi’ni açın."
+        ]
+      },
+      {
+        "title": "Kuran’a Göz At",
+        "summary": "Sure, cüz, hizb, sayfa veya ayete doğrudan gidin.",
+        "steps": [
+          "Altta Kuran sekmesini açın.",
+          "Sure, Cüz, Hizb veya Sayfa seçin.",
+          "Okuyucu içinde gezinme çubuğunu kullanın."
+        ]
+      },
+      {
+        "title": "Arama",
+        "summary": "Meal, Arapça ve surelerde filtre, sesli arama ve geçmişle arayın.",
+        "steps": [
+          "Üstte Ara simgesine dokunun.",
+          "Kelime yazın veya sesli arayın.",
+          "Filtrelerle daraltın."
+        ]
+      },
+      {
+        "title": "Yer İmleri ve Koleksiyonlar",
+        "summary": "Geçmiş, notlu yer imleri ve kişisel koleksiyonlar.",
+        "steps": [
+          "Altta Kitaplık sekmesini açın.",
+          "Geçmiş, Yer İmleri veya Koleksiyonlar’a dokunun.",
+          "Ayetleri açmak için bir öğeye dokunun."
+        ]
+      },
+      {
+        "title": "Kuran Konuları",
+        "summary": "Temalara göre Kuran konularını keşfedin ve arayın.",
+        "steps": [
+          "Ana Sayfa’dan Kuran Konuları’nı açın.",
+          "Temalara göz atın veya arama yapın."
+        ]
+      },
+      {
+        "title": "Seçkin Koleksiyonlar",
+        "summary": "Dualar, peygamberler, adap, çözümler, büyük günahlar ve bilim.",
+        "steps": [
+          "Ana Sayfa’da seçkin bölümlere kaydırın.",
+          "Bir tema kartına dokunun."
+        ]
+      },
+      {
+        "title": "Ses Seçenekleri",
+        "summary": "Kârî değiştirin; sadece Kuran, sadece meal veya birlikte (grup boyutu).",
+        "steps": [
+          "Oynatıcıyı açın.",
+          "Kârî seçicisine dokunun.",
+          "Ses Seçenekleri’nden mod ve grup boyutunu (1, 2, 3, 5, 10) seçin."
+        ]
+      },
+      {
+        "title": "Oynatma Hızı",
+        "summary": "Tilavet hızını yavaşlatın veya hızlandırın.",
+        "steps": [
+          "Oynatıcıyı genişletin.",
+          "Oynatma Hızı’nı açıp seçin."
+        ]
+      },
+      {
+        "title": "Tekrar ve Bitiş",
+        "summary": "Ayetleri 1, 2, 3, 5 veya 10 kez tekrarlayın ve bitiş davranışını seçin.",
+        "steps": [
+          "Oynatıcıyı genişletin.",
+          "Tekrar Seçenekleri’ni ayarlayın (yalnızca Kuran modunda).",
+          "Bitiş Davranışı’nı seçin."
+        ]
+      },
+      {
+        "title": "Spotlight Modu",
+        "summary": "Etkin ayeti sesle eşzamanlı tam ekranda görüntüleyin.",
+        "steps": [
+          "Oynatmayı başlatıp oynatıcıyı genişletin.",
+          "Spotlight Modu’na dokunun."
+        ]
+      },
+      {
+        "title": "Tilavet İndir",
+        "summary": "Çevrimdışı dinlemek için ses kayıtlarını indirin.",
+        "steps": [
+          "Menü.",
+          "Ayarlar → Tilavet İndir.",
+          "Kârî seçip sureleri indirin."
+        ]
+      },
+      {
+        "title": "Görsel Olarak Paylaş",
+        "summary": "Özel şablonlarla ayet görselleri oluşturup paylaşın.",
+        "steps": [
+          "Ayet Seçenekleri → Görsel olarak paylaş.",
+          "Şablon, hat ve meal seçin.",
+          "Kaydedin veya paylaşın."
+        ]
+      },
+      {
+        "title": "Ana Ekran Widget’ı",
+        "summary": "Tilavet oynatmayı Android ana ekranından kontrol edin.",
+        "steps": [
+          "Ana ekranda boş alana basılı tutun → Widget’lar.",
+          "QuranApp oynatıcı widget’ını ekleyin."
+        ]
+      },
+      {
+        "title": "Depolama Temizliği",
+        "summary": "İndirme boyutlarını görün ve gereksiz dosyaları silin.",
+        "steps": [
+          "Menü.",
+          "Depolama Temizliği.",
+          "Kategorileri inceleyip Yer aç’a dokunun."
+        ]
+      },
+      {
+        "title": "Yedekleme ve Dışa Aktarma",
+        "summary": "Ayar, yer imi ve koleksiyonları yedekleyin veya Otomatik Yedekleme açın.",
+        "steps": [
+          "Menü → Veri Dışa / İçe Aktar.",
+          "Dışa veya İçe Aktar sekmesini seçin.",
+          "Sağ üst simgeden Otomatik Yedekleme’yi açın."
+        ]
+      },
+      {
+        "title": "İndirme Kaynağı",
+        "summary": "İndirmeler yavaş veya başarısızsa sunucuyu değiştirin.",
+        "steps": [
+          "Menü.",
+          "Ayarlar → Gelişmiş Ayarlar.",
+          "İndirme Kaynağı’nı açın."
+        ]
+      },
+      {
+        "title": "Uygulama Günlükleri",
+        "summary": "Hata raporları için çökme günlüklerini görüntüleyin.",
+        "steps": [
+          "Menü.",
+          "Ayarlar → Gelişmiş Ayarlar.",
+          "Uygulama Günlükleri’ni açın."
+        ]
+      },
+      {
+        "title": "Geliştirici Modu",
+        "summary": "Özel meal içe aktarma gibi gelişmiş seçenekleri açın.",
+        "steps": [
+          "Menü.",
+          "Ayarlar → Gelişmiş Ayarlar.",
+          "Geliştirici modunu değiştirin."
         ]
       }
     ],
@@ -1054,14 +1282,6 @@
         }
       ]
     },
-    "faq": {
-      "title": "QuranApp SSS – Çevrimdışı, Gizlilik, APK & iOS",
-      "description": "QuranApp hakkında sık sorulan soruların yanıtları: internetsiz okuma, reklamsız ve takipsiz kullanım, APK indirme, açık kaynak kod ve iOS planları.",
-      "breadcrumb": "SSS",
-      "h1": "QuranApp Sık Sorulan Sorular",
-      "intro": "Tüm merak edilen sorular ve cevapları.",
-      "keywords": "QuranApp SSS, çevrimdışı Kuran, reklamsız gizlilik, iOS durumu, APK indirme"
-    },
     "guides": {
       "title": "QuranApp Rehberleri: İnternetsiz, Kelime Kelime ve Fazlası",
       "description": "QuranApp için kısa ve pratik rehberler: internetsiz okuma, kelime anlamları, ezber ve uygulamanın verilerinizle ne yapıp ne yapmadığı.",
@@ -1069,6 +1289,34 @@
       "breadcrumb": "Rehberler",
       "h1": "QuranApp Rehberleri",
       "intro": "İnternetsiz okumadan Kur'an'ı kelime kelime incelemeye kadar, QuranApp'ten daha fazla yararlanmanız için pratik rehberler."
+    },
+    "privacyPolicy": {
+      "title": "Gizlilik Politikası | QuranApp",
+      "description": "QuranApp gizlilik politikasını okuyun: sıfır reklam, sıfır takip veya analiz, özel cihaz izni yok ve kişisel veri toplanmaz veya paylaşılmaz.",
+      "breadcrumb": "Gizlilik Politikası",
+      "h1": "Gizlilik Politikası",
+      "keywords": "QuranApp gizlilik politikası, reklamsız Kuran uygulaması, takipsiz Kuran uygulaması"
+    },
+    "help": {
+      "title": "Yardım ve Kullanım Kılavuzu | QuranApp",
+      "description": "QuranApp’i nasıl kullanıp ayarlayacağınızı öğrenin: uygulama dili, temalar, Günün Ayeti, mealler, tefsir, hatlar, kelime kelime ve ses.",
+      "breadcrumb": "Yardım",
+      "h1": "QuranApp Nasıl Kullanılır ve Ayarlanır?",
+      "intro": "Ayarları bulmak, okuma ekranını özelleştirmek ve meal, tefsir, hat ve tilavet indirmek için adım adım talimatlar.",
+      "keywords": "QuranApp nasıl kullanılır, QuranApp ayarları, QuranApp yardım",
+      "searchPlaceholder": "Bir ayar veya işlem arayın (örn. tefsir, tema, ses)…",
+      "allCategories": "Tümü",
+      "noResults": "Eşleşen konu bulunamadı. Tema, tefsir veya ses gibi bir anahtar kelime deneyin.",
+      "onThisPage": "Bu sayfada",
+      "relatedLinks": "Diğer kaynaklar",
+      "categories": {
+        "appSettings": "Uygulama Ayarları",
+        "readerSettings": "Okuma",
+        "navigationDiscovery": "Gezinme ve Keşfet",
+        "audioRecitations": "Ses ve Tilavetler",
+        "sharingWidgets": "Paylaşım ve Widget",
+        "dataAdvanced": "Depolama ve Veri"
+      }
     }
   }
 }

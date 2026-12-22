@@ -1,5 +1,5 @@
 ---
-import FaqPage from "../../components/pages/FaqPage.astro";
+import HelpPage from "../../components/pages/HelpPage.astro";
 import { localizedPages, type LocaleData } from "../../data/i18n";
 
 export function getStaticPaths() {
@@ -16,4 +16,4 @@ interface Props {
 const { t } = Astro.props;
 ---
 
-<FaqPage t={t} />
+<HelpPage t={t} />

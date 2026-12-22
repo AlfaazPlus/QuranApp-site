@@ -62,10 +62,13 @@ export function stripLocalePrefix(pathname: string): string {
  *          localePath("en", "/download/") -> "/download/"
  */
 export function localePath(lang: string, subPath = "/"): string {
-  const clean = subPath.startsWith("/") ? subPath : `/${subPath}`;
+  const match = subPath.match(/^([^?#]*)(.*)$/);
+  const rawPath = match ? match[1] : subPath;
+  const suffix = match ? match[2] : "";
+  const clean = rawPath.startsWith("/") ? rawPath : `/${rawPath}`;
   const normalized = clean.endsWith("/") ? clean : `${clean}/`;
-  if (lang === "en") return normalized;
-  return normalized === "/" ? `/${lang}/` : `/${lang}${normalized}`;
+  if (lang === "en") return `${normalized}${suffix}`;
+  return normalized === "/" ? `/${lang}/${suffix}` : `/${lang}${normalized}${suffix}`;
 }
 
 export type StatLinkKey = keyof typeof stats.links;

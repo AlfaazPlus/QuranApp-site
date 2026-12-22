@@ -23,8 +23,8 @@ const FOOTER_GUIDES = 4;
 const footerGuides = await listGuides(currentLang, guideKeysByRecency.slice(0, FOOTER_GUIDES));
 const linkClass = "text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300";
 const homeHref = localePath(currentLang, "/");
-const privacyHref = `${homeHref}#privacy`;
-const supportHref = `${homeHref}#support`;
+const privacyHref = localePath(currentLang, "/privacy-policy/");
+const supportHref = localePath(currentLang, "/help/");
 ---
 
 <footer class="bg-gray-50 dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800">
@@ -70,7 +70,7 @@ const supportHref = `${homeHref}#support`;
           <li><a href={localePath(currentLang, "/download/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">{t.footer.downloadApk}</a></li>
           <li><a href={localePath(currentLang, "/features/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">{t.footer.features}</a></li>
           <li><a href={localePath(currentLang, "/screenshots/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">{t.footer.screenshots}</a></li>
-          <li><a href={localePath(currentLang, "/faq/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">{t.footer.faq}</a></li>
+          <li><a href={`${homeHref}#support`} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">{t.footer.faq}</a></li>
         </ul>
       </div>
 

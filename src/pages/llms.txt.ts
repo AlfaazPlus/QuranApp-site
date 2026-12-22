@@ -26,8 +26,9 @@ export const GET: APIRoute = async () => {
 - Download: ${baseUrl}/download/
 - Features: ${baseUrl}/features/
 - Screenshots: ${baseUrl}/screenshots/
-- FAQ: ${baseUrl}/faq/
+- Help: ${baseUrl}/help/
 - Guides: ${baseUrl}/guides/
+- Privacy Policy: ${baseUrl}/privacy-policy/
 
 ## Guides
 ${guideLines}

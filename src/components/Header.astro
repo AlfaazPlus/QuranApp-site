@@ -20,23 +20,14 @@ const { isHome = false, activePath = "/", markActive = true, t = defaultLocale }
 const lang = t.meta.code;
 const subPath = stripLocalePrefix(activePath);
 
-const navItems = isHome
-  ? [
-      { href: "#home", label: t.nav.home },
-      { href: "#features", label: t.nav.features },
-      { href: "#screenshots", label: t.nav.screenshots },
-      { href: "#support", label: t.nav.support },
-      { href: "#privacy", label: t.nav.privacy },
-      { href: "#about", label: t.nav.about },
-    ]
-  : [
-      { href: localePath(lang, "/"), label: t.nav.home },
-      { href: localePath(lang, "/features/"), label: t.nav.features },
-      { href: localePath(lang, "/guides/"), label: t.nav.guides },
-      { href: localePath(lang, "/screenshots/"), label: t.nav.screenshots },
-      { href: localePath(lang, "/download/"), label: t.nav.download },
-      { href: localePath(lang, "/faq/"), label: t.nav.faq },
-    ];
+const navItems = [
+  { href: localePath(lang, "/"), label: t.nav.home },
+  { href: localePath(lang, "/features/"), label: t.nav.features },
+  { href: localePath(lang, "/guides/"), label: t.nav.guides },
+  { href: localePath(lang, "/screenshots/"), label: t.nav.screenshots },
+  { href: localePath(lang, "/download/"), label: t.nav.download },
+  { href: localePath(lang, "/help/"), label: t.pages.help.breadcrumb },
+];
 
 const homeHref = localePath(lang, "/");
 const guidesHref = localePath(lang, "/guides/");
@@ -72,12 +63,12 @@ const isActive = (href: string) => markActive && (href === activePath || (href =
       <!-- Desktop Navigation -->
       <nav class="hidden lg:flex gap-5 xl:gap-6 items-center">
         {
-          navItems.map((item, i) => (
+          navItems.map((item) => (
             <a
               href={item.href}
               class:list={[
                 "nav-link whitespace-nowrap text-sm font-medium py-1",
-                { active: isHome ? i === 0 : isActive(item.href) },
+                { active: isActive(item.href) },
               ]}
             >
               {item.label}

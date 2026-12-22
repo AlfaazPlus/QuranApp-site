@@ -50,7 +50,7 @@
     "home": "Start",
     "features": "Funktionen",
     "screenshots": "Screenshots",
-    "support": "Hilfe",
+    "support": "FAQ",
     "privacy": "Datenschutz",
     "about": "Über uns",
     "download": "Download",
@@ -127,7 +127,7 @@
     ]
   },
   "support": {
-    "title": "Hilfe & Support",
+    "title": "FAQ",
     "subtitle": "Antworten auf häufige Fragen und Kontaktmöglichkeiten.",
     "faqTitle": "Häufig gestellte Fragen",
     "faqs": [
@@ -168,78 +168,306 @@
     "guides": [
       {
         "title": "App-Sprache",
+        "summary": "Ändern Sie Menüsprache und Ziffernstil.",
         "steps": [
-          "Tippe oben rechts auf das Menüsymbol.",
-          "Tippe auf Einstellungen.",
-          "Tippe unter App-Einstellungen auf App-Sprache.",
-          "Wähle die gewünschte Sprache aus. Die Änderung gilt sofort.",
-          "Falls Ziffernstile angezeigt werden, wähle den gewünschten Stil aus."
+          "Menü oben rechts → Einstellungen.",
+          "Tippen Sie auf App-Sprache.",
+          "Wählen Sie Ihre Sprache (sofort aktiv).",
+          "Wählen Sie ggf. den Ziffernstil."
         ]
       },
       {
-        "title": "Design (Theme)",
+        "title": "Erscheinungsbild",
+        "summary": "Hell/Dunkel/System, 8 Farben (inkl. AMOLED) und Dynamische Farbe.",
         "steps": [
-          "Tippe oben rechts auf das Menüsymbol.",
-          "Tippe auf Einstellungen.",
-          "Tippe unter App-Einstellungen auf Design (Theme).",
-          "Tippe auf Design-Modus und wähle Systemstandard, Hell oder Dunkel.",
-          "Wähle eine Designfarbe oder aktiviere Dynamische Farbe passend zu deinem System."
+          "Menü.",
+          "Einstellungen → Erscheinungsbild.",
+          "Wählen Sie den Designmodus.",
+          "Aktivieren Sie Dynamische Farbe oder eine Farbpalette."
+        ]
+      },
+      {
+        "title": "Start-Tab",
+        "summary": "Wählen Sie den Start-Tab (Start, Koran oder Bibliothek).",
+        "steps": [
+          "Menü.",
+          "Einstellungen → Erscheinungsbild.",
+          "Tippen Sie auf Start-Tab und wählen Sie aus."
         ]
       },
       {
         "title": "Vers des Tages",
+        "summary": "Tägliche Koranvers-Benachrichtigung ein- oder ausschalten.",
         "steps": [
-          "Tippe oben rechts auf das Menüsymbol.",
-          "Tippe auf Einstellungen.",
-          "Tippe unter App-Einstellungen auf Vers des Tages.",
-          "Wähle Ein oder Aus.",
-          "Beim Aktivieren wirst du möglicherweise nach der Benachrichtigungsberechtigung gefragt."
+          "Menü.",
+          "Einstellungen → Vers des Tages.",
+          "Ein oder Aus wählen und Benachrichtigungen erlauben."
+        ]
+      },
+      {
+        "title": "Arabischer Text",
+        "summary": "Arabischen Text für reine Übersetzungsansicht ausblenden.",
+        "steps": [
+          "Menü → Einstellungen → App-Einstellungen.",
+          "Arabischen Text umschalten."
+        ]
+      },
+      {
+        "title": "Vers-für-Vers-Layout",
+        "summary": "Lesen Sie jeden Vers mit arabischem Text, einer oder mehreren Übersetzungen, Fußnoten und Schnellaktionen.",
+        "steps": [
+          "Öffnen Sie eine Sure, Juz, Hizb oder Seite.",
+          "Tippen Sie oben im Layout-Umschalter auf das erste Symbol (Liste).",
+          "Wählen Sie über das Übersetzungssymbol die angezeigten Übersetzungen."
+        ]
+      },
+      {
+        "title": "Mushaf-Layout",
+        "summary": "Lesen Sie den Koran Seite für Seite im klassischen arabischen Mushaf-Format mit anpassbarer Zeilenanzahl.",
+        "steps": [
+          "Öffnen Sie eine Sure, Juz, Hizb oder Seite.",
+          "Tippen Sie oben im Layout-Umschalter auf das mittlere Symbol (Buch).",
+          "Passen Sie über das Zeilensymbol die Zeilen pro Seite an."
+        ]
+      },
+      {
+        "title": "Übersetzungs-Layout",
+        "summary": "Lesen Sie fortlaufende Übersetzung gegliedert nach Seite, Juz und Hizb mit Versnummern und Fußnoten.",
+        "steps": [
+          "Öffnen Sie eine Sure, Juz, Hizb oder Seite.",
+          "Tippen Sie oben im Layout-Umschalter auf das dritte Symbol (A).",
+          "Tippen Sie auf den Übersetzungsnamen, um sie zu wechseln."
+        ]
+      },
+      {
+        "title": "Textgrößen",
+        "summary": "Schriftgröße für Arabisch und Übersetzung getrennt einstellen.",
+        "steps": [
+          "Menü.",
+          "Einstellungen → Textgrößen.",
+          "Schieberegler anpassen."
         ]
       },
       {
         "title": "Übersetzungen",
+        "summary": "Mehrere Übersetzungen anzeigen und offline herunterladen.",
         "steps": [
-          "Tippe oben rechts auf das Menüsymbol.",
-          "Tippe auf Einstellungen.",
-          "Tippe unter Lese-Einstellungen auf Übersetzungen.",
-          "Wähle die Übersetzungen aus, die du lesen möchtest.",
-          "Tippe auf Herunterladen für weitere. Heruntergeladene Übersetzungen funktionieren offline."
+          "Menü.",
+          "Einstellungen → Übersetzungen.",
+          "Übersetzungen auswählen.",
+          "Für offline herunterladen."
         ]
       },
       {
         "title": "Tafsir",
+        "summary": "Tafsir auswählen, offline speichern und Textgröße anpassen.",
         "steps": [
-          "Tippe oben rechts auf das Menüsymbol.",
-          "Tippe auf Einstellungen.",
-          "Tippe unter Lese-Einstellungen auf Tafsir.",
-          "Wähle einen Tafsir aus. Lade ihn zuerst herunter, falls er noch nicht gespeichert ist."
+          "Menü.",
+          "Einstellungen → Tafsir.",
+          "Tafsir wählen und herunterladen.",
+          "Textgröße im Tafsir-Reader anpassen."
         ]
       },
       {
-        "title": "Schriftarten",
+        "title": "Arabische Schrift",
+        "summary": "Zwischen Uthmani Hafs, IndoPak und KFQPC (v1, v2, v4) wechseln.",
         "steps": [
-          "Tippe oben rechts auf das Menüsymbol.",
-          "Tippe auf Einstellungen.",
-          "Tippe unter Lese-Einstellungen auf Schriften (Scripts).",
-          "Wähle eine Schrift aus. Manche Schriften laden zuerst ihre Schriftart herunter."
+          "Menü.",
+          "Einstellungen → Schriften.",
+          "Schriftart und Variante wählen.",
+          "Font-Download abwarten."
         ]
       },
       {
         "title": "Wort für Wort",
+        "summary": "Wort-Audio, Tooltips, Anzeige unter dem Wort, Größe und Sprache.",
         "steps": [
-          "Tippe oben rechts auf das Menüsymbol.",
-          "Tippe auf Einstellungen.",
-          "Tippe unter Lese-Einstellungen auf Wort für Wort.",
-          "Wähle eine Sprache und schalte Übersetzung, Transliteration oder Wort-Audio ein oder aus."
+          "Menü.",
+          "Einstellungen → Wort für Wort.",
+          "Wort-Audio aktivieren & herunterladen.",
+          "Tooltips, Textgröße und Sprache festlegen."
         ]
       },
       {
-        "title": "Rezitationen",
+        "title": "Auto-Scroll",
+        "summary": "Automatisches, freihändiges Scrollen beim Lesen.",
         "steps": [
-          "Tippe oben rechts auf das Menüsymbol.",
-          "Tippe auf Einstellungen.",
-          "Tippe unter Weitere Einstellungen auf Rezitationen herunterladen.",
-          "Wähle einen Rezitator und lade das Audio für die Offline-Wiedergabe herunter."
+          "Sure oder Juz öffnen.",
+          "Auto-Scroll im Reader öffnen.",
+          "Starten und Tempo anpassen."
+        ]
+      },
+      {
+        "title": "Bildschirm anlassen",
+        "summary": "Verhindert, dass sich der Bildschirm beim Lesen abschaltet.",
+        "steps": [
+          "Menü → Einstellungen → Lese-Einstellungen.",
+          "Bildschirm anlassen aktivieren."
+        ]
+      },
+      {
+        "title": "Vers-Optionen",
+        "summary": "Fußnoten, ähnliche Verse, Sammlungen, Kopieren, Teilen & Melden.",
+        "steps": [
+          "Optionsmenü eines Verses öffnen.",
+          "Gewünschte Aktion wählen."
+        ]
+      },
+      {
+        "title": "Fußnoten & Verweise",
+        "summary": "Fußnoten, verwiesene Verse und Sureninfos direkt anzeigen, ohne Ihre Stelle zu verlieren.",
+        "steps": [
+          "Tippen Sie auf die hochgestellte Fußnotenzahl (z. B. ¹, ²) in der Übersetzung, um die Fußnote zu öffnen.",
+          "Tippen Sie auf einen Versverweis in der Übersetzung oder Fußnote für die Direktvorschau.",
+          "Öffnen Sie Sureninfo oben im Reader für Hintergrundinformationen."
+        ]
+      },
+      {
+        "title": "Koran durchsuchen",
+        "summary": "Direkt zu Sure, Juz, Hizb, Seite oder Vers springen.",
+        "steps": [
+          "Tab Koran unten öffnen.",
+          "Suren, Juz, Hizb oder Seiten wählen.",
+          "Im Reader die Navigationsleiste nutzen."
+        ]
+      },
+      {
+        "title": "Suche",
+        "summary": "Übersetzungen, Arabisch & Suren durchsuchen (Filter, Sprache, Verlauf).",
+        "steps": [
+          "Suchsymbol oben antippen.",
+          "Begriff eingeben oder Sprachsuche nutzen.",
+          "Mit Filtern eingrenzen."
+        ]
+      },
+      {
+        "title": "Lesezeichen & Sammlungen",
+        "summary": "Verlauf, Lesezeichen mit Notizen und eigene Sammlungen.",
+        "steps": [
+          "Tab Bibliothek unten öffnen.",
+          "Verlauf, Lesezeichen oder Sammlungen wählen.",
+          "Eintrag antippen."
+        ]
+      },
+      {
+        "title": "Koranthemen",
+        "summary": "Themen-Ontologie des Korans durchsuchen und entdecken.",
+        "steps": [
+          "Auf Start Koranthemen öffnen.",
+          "Themen durchstöbern oder suchen."
+        ]
+      },
+      {
+        "title": "Ausgewählte Sammlungen",
+        "summary": "Bittgebete, Propheten, Etikette, Lösungen, große Sünden & Wissenschaft.",
+        "steps": [
+          "Auf Start nach unten scrollen.",
+          "Themenkarte antippen."
+        ]
+      },
+      {
+        "title": "Audio-Optionen",
+        "summary": "Rezitator wechseln, nur Koran, nur Übersetzung oder beides (Versgruppen).",
+        "steps": [
+          "Wiedergabe starten und Player öffnen.",
+          "Rezitator wechseln.",
+          "Audio-Optionen für Modus & Gruppengröße (1, 2, 3, 5, 10) öffnen."
+        ]
+      },
+      {
+        "title": "Wiedergabegeschwindigkeit",
+        "summary": "Rezitation langsamer oder schneller abspielen.",
+        "steps": [
+          "Player erweitern.",
+          "Geschwindigkeit öffnen und wählen."
+        ]
+      },
+      {
+        "title": "Wiederholung & Ende",
+        "summary": "Verse 1, 2, 3, 5 oder 10× wiederholen und Endverhalten wählen.",
+        "steps": [
+          "Player erweitern.",
+          "Wiederholung (nur Koran-Modus) einstellen.",
+          "Endverhalten festlegen."
+        ]
+      },
+      {
+        "title": "Spotlight-Modus",
+        "summary": "Aktiven Vers im Vollbild synchron zum Audio anzeigen.",
+        "steps": [
+          "Wiedergabe starten & Player erweitern.",
+          "Spotlight-Modus antippen."
+        ]
+      },
+      {
+        "title": "Rezitationen herunterladen",
+        "summary": "Audio für die Offline-Wiedergabe speichern.",
+        "steps": [
+          "Menü.",
+          "Einstellungen → Rezitationen herunterladen.",
+          "Rezitator wählen und Suren laden."
+        ]
+      },
+      {
+        "title": "Als Bild teilen",
+        "summary": "Verse als Text oder gestaltete Bilder teilen.",
+        "steps": [
+          "Vers-Optionen → Als Bild teilen.",
+          "Vorlage, Schrift und Übersetzungen wählen.",
+          "Speichern oder teilen."
+        ]
+      },
+      {
+        "title": "Startbildschirm-Widget",
+        "summary": "Wiedergabe direkt vom Android-Startbildschirm steuern.",
+        "steps": [
+          "Startbildschirm gedrückt halten → Widgets.",
+          "QuranApp-Widget hinzufügen."
+        ]
+      },
+      {
+        "title": "Speicher bereinigen",
+        "summary": "Speicherplatz prüfen und nicht benötigte Downloads löschen.",
+        "steps": [
+          "Menü.",
+          "Speicher bereinigen.",
+          "Kategorien prüfen und Speicher freigeben."
+        ]
+      },
+      {
+        "title": "Backup & Export",
+        "summary": "Einstellungen, Lesezeichen & Sammlungen sichern oder Auto-Backup nutzen.",
+        "steps": [
+          "Menü → Daten exportieren / importieren.",
+          "Export oder Import wählen.",
+          "Oben rechts Auto-Backup aktivieren."
+        ]
+      },
+      {
+        "title": "Download-Quelle",
+        "summary": "Server wechseln, falls Downloads langsam sind oder fehlschlagen.",
+        "steps": [
+          "Menü.",
+          "Einstellungen → Erweiterte Einstellungen.",
+          "Download-Quelle öffnen."
+        ]
+      },
+      {
+        "title": "App-Logs",
+        "summary": "Absturzprotokolle für Fehlerberichte anzeigen.",
+        "steps": [
+          "Menü.",
+          "Einstellungen → Erweiterte Einstellungen.",
+          "App-Logs öffnen."
+        ]
+      },
+      {
+        "title": "Entwicklermodus",
+        "summary": "Erweiterte Optionen wie eigenen Übersetzungsimport aktivieren.",
+        "steps": [
+          "Menü.",
+          "Einstellungen → Erweiterte Einstellungen.",
+          "Entwicklermodus umschalten."
         ]
       }
     ],
@@ -1054,14 +1282,6 @@
         }
       ]
     },
-    "faq": {
-      "title": "QuranApp FAQ – Offline, Datenschutz, APK & iOS",
-      "description": "Antworten auf häufige Fragen zu QuranApp: offline lesen, keine Werbung und kein Tracking, APK-Download, Open-Source-Code und Pläne für iOS.",
-      "breadcrumb": "FAQ",
-      "h1": "Häufig gestellte Fragen zu QuranApp",
-      "intro": "Alles Wichtige rund um Nutzung und Downloads.",
-      "keywords": "QuranApp FAQ, Offline-Koran, Datenschutz ohne Werbung, iOS-Status, APK-Download"
-    },
     "guides": {
       "title": "QuranApp-Ratgeber: Offline, Wort für Wort und mehr",
       "description": "Kurze, praktische Ratgeber zu QuranApp: offline lesen, Wortbedeutungen, auswendig lernen und was die App mit deinen Daten macht und was nicht.",
@@ -1069,6 +1289,34 @@
       "breadcrumb": "Ratgeber",
       "h1": "QuranApp-Ratgeber",
       "intro": "Praktische Ratgeber, mit denen du mehr aus QuranApp herausholst, vom Lesen ohne Internet bis zum Koranstudium Wort für Wort."
+    },
+    "privacyPolicy": {
+      "title": "Datenschutzerklärung | QuranApp",
+      "description": "Lesen Sie die Datenschutzerklärung von QuranApp: keine Werbung, kein Tracking oder Analyse-Tools, keine sensiblen Berechtigungen und keine Datenerfassung.",
+      "breadcrumb": "Datenschutzerklärung",
+      "h1": "Datenschutzerklärung",
+      "keywords": "QuranApp Datenschutz, werbefreie Koran-App, Koran-App ohne Tracking"
+    },
+    "help": {
+      "title": "Hilfe & Einrichtung | QuranApp",
+      "description": "So nutzen und konfigurieren Sie QuranApp: App-Sprache, Themes, Vers des Tages, Übersetzungen, Tafsir, Schriften, Wort-für-Wort und Audio.",
+      "breadcrumb": "Hilfe",
+      "h1": "QuranApp nutzen & einrichten",
+      "intro": "Schritt-für-Schritt-Anleitungen zum Finden von Einstellungen, Anpassen des Lesebereichs und Herunterladen von Übersetzungen, Tafsir und Rezitationen.",
+      "keywords": "QuranApp nutzen, QuranApp Einstellungen, QuranApp einrichten, QuranApp Hilfe",
+      "searchPlaceholder": "Einstellung oder Aufgabe suchen (z. B. Tafsir, Theme)…",
+      "allCategories": "Alle",
+      "noResults": "Kein passendes Thema gefunden. Suchen Sie z. B. nach Theme, Tafsir oder Audio.",
+      "onThisPage": "Auf dieser Seite",
+      "relatedLinks": "Weitere Ressourcen",
+      "categories": {
+        "appSettings": "App-Einstellungen",
+        "readerSettings": "Lesen & Ansicht",
+        "navigationDiscovery": "Navigation & Entdecken",
+        "audioRecitations": "Audio & Rezitationen",
+        "sharingWidgets": "Teilen & Widgets",
+        "dataAdvanced": "Speicher & Daten"
+      }
     }
   }
 }

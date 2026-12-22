@@ -1,1 +1,17 @@
 /favicon.ico /images/siteicons/icon.svg 301
+
+# Old dedicated FAQ pages moved to homepage #support section
+/faq /#support 301
+/faq/ /#support 301
+/ar/faq /ar/#support 301
+/ar/faq/ /ar/#support 301
+/fr/faq /fr/#support 301
+/fr/faq/ /fr/#support 301
+/id/faq /id/#support 301
+/id/faq/ /id/#support 301
+/ur/faq /ur/#support 301
+/ur/faq/ /ur/#support 301
+/de/faq /de/#support 301
+/de/faq/ /de/#support 301
+/tr/faq /tr/#support 301
+/tr/faq/ /tr/#support 301

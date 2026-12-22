@@ -50,7 +50,7 @@
     "home": "Accueil",
     "features": "Fonctionnalités",
     "screenshots": "Captures",
-    "support": "Support",
+    "support": "FAQ",
     "privacy": "Confidentialité",
     "about": "À propos",
     "download": "Télécharger",
@@ -127,7 +127,7 @@
     ]
   },
   "support": {
-    "title": "Support",
+    "title": "FAQ",
     "subtitle": "Trouvez des réponses aux questions fréquentes ou contactez-nous.",
     "faqTitle": "Questions fréquentes",
     "faqs": [
@@ -167,79 +167,307 @@
     "guideSubtitle": "Découvrez comment personnaliser votre expérience QuranApp étape par étape.",
     "guides": [
       {
-        "title": "Langue de l'application",
+        "title": "Langue",
+        "summary": "Modifiez la langue des menus, boutons et paramètres, et le style des chiffres.",
         "steps": [
-          "Appuyez sur l’icône de menu en haut à droite.",
-          "Appuyez sur Paramètres.",
-          "Sous Paramètres de l’application, appuyez sur Langue de l’application.",
-          "Sélectionnez la langue souhaitée. Le changement s’applique immédiatement.",
-          "Si des styles de chiffres s’affichent, choisissez celui que vous préférez."
+          "Ouvrez le menu en haut à droite → Paramètres.",
+          "Appuyez sur Langue de l’application.",
+          "Sélectionnez votre langue (application immédiate).",
+          "Choisissez le style des chiffres si proposé."
         ]
       },
       {
-        "title": "Thème",
+        "title": "Apparence",
+        "summary": "Mode clair, sombre ou système, 8 couleurs (dont AMOLED) et couleurs dynamiques.",
         "steps": [
-          "Appuyez sur l’icône de menu en haut à droite.",
-          "Appuyez sur Paramètres.",
-          "Sous Paramètres de l’application, appuyez sur Thème.",
-          "Appuyez sur Mode de thème et choisissez Système par défaut, Clair ou Sombre.",
-          "Choisissez une couleur de thème ou activez la couleur dynamique pour suivre votre système."
+          "Menu en haut à droite.",
+          "Paramètres → Apparence.",
+          "Choisissez le Mode de thème.",
+          "Activez Couleur dynamique ou choisissez une palette."
+        ]
+      },
+      {
+        "title": "Onglet de démarrage",
+        "summary": "Choisissez l’onglet ouvert au lancement (Accueil, Coran ou Bibliothèque).",
+        "steps": [
+          "Menu.",
+          "Paramètres → Apparence.",
+          "Appuyez sur Onglet de démarrage et choisissez votre onglet."
         ]
       },
       {
         "title": "Verset du jour",
+        "summary": "Activez ou désactivez la notification quotidienne d’un verset.",
         "steps": [
-          "Appuyez sur l’icône de menu en haut à droite.",
-          "Appuyez sur Paramètres.",
-          "Sous Paramètres de l’application, appuyez sur Verset du jour.",
-          "Choisissez Activé ou Désactivé.",
-          "L’activation peut demander l’autorisation de notification."
+          "Menu.",
+          "Paramètres → Verset du jour.",
+          "Choisissez Activé ou Désactivé et autorisez les notifications."
+        ]
+      },
+      {
+        "title": "Texte arabe",
+        "summary": "Affichez ou masquez le texte arabe pour lire uniquement la traduction.",
+        "steps": [
+          "Menu → Paramètres → Paramètres de l’application.",
+          "Activez ou désactivez le texte arabe."
+        ]
+      },
+      {
+        "title": "Mode verset par verset",
+        "summary": "Lisez chaque verset avec le texte arabe, une ou plusieurs traductions, les notes et les actions rapides.",
+        "steps": [
+          "Ouvrez une sourate, juz, hizb ou page.",
+          "Appuyez sur la première icône (liste) en haut.",
+          "Utilisez l’icône traduction pour choisir les traductions affichées."
+        ]
+      },
+      {
+        "title": "Mode Mushaf",
+        "summary": "Lisez le Coran page par page dans une présentation arabe classique avec lignes réglables.",
+        "steps": [
+          "Ouvrez une sourate, juz, hizb ou page.",
+          "Appuyez sur l’icône centrale (livre ouvert) en haut.",
+          "Ajustez le nombre de lignes par page depuis la barre secondaire."
+        ]
+      },
+      {
+        "title": "Mode traduction",
+        "summary": "Lisez la traduction en flux continu par page, juz et hizb avec versets numérotés et notes.",
+        "steps": [
+          "Ouvrez une sourate, juz, hizb ou page.",
+          "Appuyez sur la troisième icône (A) en haut.",
+          "Appuyez sur le nom de la traduction pour en changer."
+        ]
+      },
+      {
+        "title": "Tailles du texte",
+        "summary": "Réglez indépendamment la taille du texte arabe et des traductions.",
+        "steps": [
+          "Menu.",
+          "Paramètres → Tailles du texte.",
+          "Ajustez les curseurs pour l’arabe et la traduction."
         ]
       },
       {
         "title": "Traductions",
+        "summary": "Sélectionnez plusieurs traductions et téléchargez-en hors ligne.",
         "steps": [
-          "Appuyez sur l’icône de menu en haut à droite.",
-          "Appuyez sur Paramètres.",
-          "Sous Paramètres de lecture, appuyez sur Traductions.",
-          "Sélectionnez les traductions que vous souhaitez lire.",
-          "Appuyez sur Télécharger pour en obtenir d’autres. Les traductions téléchargées fonctionnent hors ligne."
+          "Menu.",
+          "Paramètres → Traductions.",
+          "Cochez les traductions souhaitées.",
+          "Appuyez sur Télécharger pour les utiliser hors ligne."
         ]
       },
       {
         "title": "Tafsir",
+        "summary": "Choisissez et téléchargez un tafsir hors ligne et ajustez la taille du texte.",
         "steps": [
-          "Appuyez sur l’icône de menu en haut à droite.",
-          "Appuyez sur Paramètres.",
-          "Sous Paramètres de lecture, appuyez sur Tafsir.",
-          "Sélectionnez un tafsir. Téléchargez-le d’abord s’il n’est pas encore sur l’appareil."
+          "Menu.",
+          "Paramètres → Tafsir.",
+          "Sélectionnez un tafsir et téléchargez-le si nécessaire.",
+          "Modifiez la taille du texte depuis la barre du lecteur de tafsir."
         ]
       },
       {
-        "title": "Calligraphies",
+        "title": "Écriture arabe",
+        "summary": "Basculez entre Uthmani Hafs, IndoPak et KFQPC (v1, v2 et v4).",
         "steps": [
-          "Appuyez sur l’icône de menu en haut à droite.",
-          "Appuyez sur Paramètres.",
-          "Sous Paramètres de lecture, appuyez sur Écritures.",
-          "Sélectionnez une écriture. Certaines téléchargent leur police avant utilisation."
+          "Menu.",
+          "Paramètres → Écritures.",
+          "Choisissez le style et la variante.",
+          "Attendez le téléchargement de la police si besoin."
         ]
       },
       {
         "title": "Mot à mot",
+        "summary": "Audio par mot, infobulles, affichage sous le mot, taille et langue.",
         "steps": [
-          "Appuyez sur l’icône de menu en haut à droite.",
-          "Appuyez sur Paramètres.",
-          "Sous Paramètres de lecture, appuyez sur Mot à mot.",
-          "Choisissez une langue, puis activez ou désactivez la traduction, la translittération ou l’audio du mot."
+          "Menu.",
+          "Paramètres → Mot à mot.",
+          "Activez l’audio (téléchargeable hors ligne).",
+          "Configurez infobulles, affichage, taille et langue."
         ]
       },
       {
-        "title": "Récitations",
+        "title": "Défilement auto",
+        "summary": "Faites défiler le lecteur automatiquement et sans les mains.",
         "steps": [
-          "Appuyez sur l’icône de menu en haut à droite.",
-          "Appuyez sur Paramètres.",
-          "Sous Autres paramètres, appuyez sur Télécharger les récitations.",
-          "Choisissez un récitateur et téléchargez l’audio pour l’écouter hors ligne."
+          "Ouvrez une sourate ou un juz.",
+          "Ouvrez Défilement automatique dans le lecteur.",
+          "Lancez et ajustez la vitesse."
+        ]
+      },
+      {
+        "title": "Écran allumé",
+        "summary": "Empêchez la mise en veille pendant la lecture.",
+        "steps": [
+          "Menu → Paramètres → Paramètres de lecture.",
+          "Activez Garder l’écran allumé."
+        ]
+      },
+      {
+        "title": "Options du verset",
+        "summary": "Notes, versets similaires, collections, copie, partage et signalement.",
+        "steps": [
+          "Ouvrez le menu d’options sur un verset.",
+          "Choisissez l’action souhaitée."
+        ]
+      },
+      {
+        "title": "Notes et références",
+        "summary": "Prévisualisez notes de bas de page, versets cités et infos de sourate sans perdre votre place.",
+        "steps": [
+          "Appuyez sur l’exposant numérique de note (ex. ¹, ²) dans une traduction pour ouvrir la note en bas de l’écran.",
+          "Appuyez sur une référence de verset dans la traduction ou la note pour l’aperçu instantané.",
+          "Ouvrez Infos de la sourate depuis la barre supérieure pour lire le contexte."
+        ]
+      },
+      {
+        "title": "Parcourir le Coran",
+        "summary": "Ouvrez ou sautez vers une sourate, juz, hizb, page ou verset.",
+        "steps": [
+          "Appuyez sur l’onglet Coran en bas.",
+          "Choisissez Sourates, Juz, Hizb ou Pages.",
+          "Dans le lecteur, utilisez la barre de navigation."
+        ]
+      },
+      {
+        "title": "Recherche",
+        "summary": "Recherchez dans les traductions, l’arabe ou les sourates (filtres, voix, historique).",
+        "steps": [
+          "Appuyez sur Recherche en haut.",
+          "Saisissez un terme ou utilisez la voix.",
+          "Affinez avec les filtres."
+        ]
+      },
+      {
+        "title": "Favoris et collections",
+        "summary": "Historique, favoris avec notes et collections personnelles.",
+        "steps": [
+          "Appuyez sur l’onglet Bibliothèque en bas.",
+          "Ouvrez Historique, Favoris ou Collections.",
+          "Touchez un élément pour y accéder."
+        ]
+      },
+      {
+        "title": "Sujets coraniques",
+        "summary": "Explorez l’ontologie des thèmes du Coran et recherchez des sujets.",
+        "steps": [
+          "Depuis Accueil, ouvrez Sujets coraniques.",
+          "Parcourez les thèmes ou lancez une recherche."
+        ]
+      },
+      {
+        "title": "Sélections du Coran",
+        "summary": "Douas, prophètes, éthique, solutions, grands péchés et Coran & science.",
+        "steps": [
+          "Sur Accueil, faites défiler jusqu’aux sélections.",
+          "Touchez une carte pour lire les versets."
+        ]
+      },
+      {
+        "title": "Options audio",
+        "summary": "Changez de récitateur, jouez Coran seul, traduction seule ou les deux (groupes de versets).",
+        "steps": [
+          "Lancez une récitation et ouvrez le lecteur.",
+          "Choisissez un récitateur.",
+          "Ouvrez Options audio pour définir le mode et la taille de groupe (1, 2, 3, 5, 10)."
+        ]
+      },
+      {
+        "title": "Vitesse de lecture",
+        "summary": "Accélérez ou ralentissez la récitation.",
+        "steps": [
+          "Dépliez le lecteur audio.",
+          "Ouvrez Vitesse de lecture et choisissez."
+        ]
+      },
+      {
+        "title": "Répétition et fin",
+        "summary": "Répétez chaque verset (1, 2, 3, 5 ou 10 fois) et choisissez l’action de fin.",
+        "steps": [
+          "Dépliez le lecteur audio.",
+          "Ouvrez Répétition (mode Coran seul).",
+          "Ouvrez Comportement de fin."
+        ]
+      },
+      {
+        "title": "Mode Spotlight",
+        "summary": "Affichez le verset en cours en plein écran synchronisé avec l’audio.",
+        "steps": [
+          "Lancez la lecture et dépliez le lecteur.",
+          "Appuyez sur Spotlight."
+        ]
+      },
+      {
+        "title": "Télécharger les récitations",
+        "summary": "Enregistrez les récitations pour écouter hors ligne.",
+        "steps": [
+          "Menu.",
+          "Paramètres → Télécharger les récitations.",
+          "Choisissez un récitateur et téléchargez les sourates."
+        ]
+      },
+      {
+        "title": "Partager en image",
+        "summary": "Créez et partagez des images stylisées de versets.",
+        "steps": [
+          "Options du verset → Partager en image.",
+          "Choisissez modèle, écriture et traductions.",
+          "Enregistrez ou partagez."
+        ]
+      },
+      {
+        "title": "Widget d’accueil",
+        "summary": "Contrôlez la récitation depuis l’écran d’accueil Android.",
+        "steps": [
+          "Appui long sur l’écran d’accueil → Widgets.",
+          "Ajoutez le widget Lecteur de récitation QuranApp."
+        ]
+      },
+      {
+        "title": "Nettoyage du stockage",
+        "summary": "Vérifiez l’espace occupé et supprimez les téléchargements inutiles.",
+        "steps": [
+          "Menu.",
+          "Nettoyage du stockage.",
+          "Consultez chaque catégorie et libérez de l’espace."
+        ]
+      },
+      {
+        "title": "Sauvegarde et export",
+        "summary": "Exportez/importez paramètres, favoris et collections ou activez l’auto-sauvegarde.",
+        "steps": [
+          "Menu → Exporter / Importer.",
+          "Choisissez export ou import et un fichier.",
+          "Utilisez l’icône en haut à droite pour l’auto-sauvegarde."
+        ]
+      },
+      {
+        "title": "Source de téléchargement",
+        "summary": "Changez de serveur si les téléchargements échouent ou sont lents.",
+        "steps": [
+          "Menu.",
+          "Paramètres → Paramètres avancés.",
+          "Ouvrez Source de téléchargement."
+        ]
+      },
+      {
+        "title": "Journaux de l’app",
+        "summary": "Consultez les journaux d’erreur pour les rapports de bug.",
+        "steps": [
+          "Menu.",
+          "Paramètres → Paramètres avancés.",
+          "Ouvrez Journaux de l’application."
+        ]
+      },
+      {
+        "title": "Mode développeur",
+        "summary": "Activez des options avancées comme l’import de traductions personnalisées.",
+        "steps": [
+          "Menu.",
+          "Paramètres → Paramètres avancés.",
+          "Activez ou désactivez Mode développeur."
         ]
       }
     ],
@@ -1054,14 +1282,6 @@
         }
       ]
     },
-    "faq": {
-      "title": "FAQ QuranApp – Mode hors ligne, Confidentialité, APK & iOS",
-      "description": "Réponses aux questions sur QuranApp : lecture hors ligne, absence de publicité et de pistage, téléchargement de l'APK, code open source et projets iOS.",
-      "breadcrumb": "FAQ",
-      "h1": "Questions fréquentes sur QuranApp",
-      "intro": "Tout savoir sur la confidentialité, le mode hors ligne et le téléchargement.",
-      "keywords": "FAQ QuranApp, Coran hors ligne, confidentialité sans pub, version iOS, APK Coran"
-    },
     "guides": {
       "title": "Guides QuranApp : hors ligne, mot à mot et plus",
       "description": "Des guides courts et pratiques pour QuranApp : lire hors ligne, le sens des mots, mémoriser, et ce que l'application fait ou non de vos données.",
@@ -1069,6 +1289,34 @@
       "breadcrumb": "Guides",
       "h1": "Guides QuranApp",
       "intro": "Des guides pratiques pour tirer le meilleur de QuranApp, de la lecture sans internet à l'étude du Coran mot à mot."
+    },
+    "privacyPolicy": {
+      "title": "Politique de confidentialité | QuranApp",
+      "description": "Consultez la politique de confidentialité de QuranApp : zéro publicité, aucun suivi ni analyse, aucune permission sensible et aucune donnée collectée.",
+      "breadcrumb": "Politique de confidentialité",
+      "h1": "Politique de confidentialité",
+      "keywords": "politique de confidentialité QuranApp, Coran sans publicité, application Coran sans suivi"
+    },
+    "help": {
+      "title": "Aide et guide d’utilisation | QuranApp",
+      "description": "Apprenez à utiliser et configurer QuranApp : langue, thèmes, verset du jour, traductions, tafsir, écritures, mot à mot et audio hors ligne.",
+      "breadcrumb": "Aide",
+      "h1": "Utiliser et configurer QuranApp",
+      "intro": "Instructions étape par étape pour trouver les paramètres, personnaliser la lecture et télécharger traductions, tafsir, polices et récitations.",
+      "keywords": "utiliser QuranApp, paramètres QuranApp, configurer QuranApp, aide QuranApp",
+      "searchPlaceholder": "Rechercher un paramètre ou une action (ex. tafsir, thème)…",
+      "allCategories": "Tout",
+      "noResults": "Aucun sujet trouvé. Essayez un mot-clé comme thème, tafsir ou audio.",
+      "onThisPage": "Sur cette page",
+      "relatedLinks": "Autres ressources",
+      "categories": {
+        "appSettings": "Paramètres de l’app",
+        "readerSettings": "Lecture",
+        "navigationDiscovery": "Navigation et découverte",
+        "audioRecitations": "Audio et récitations",
+        "sharingWidgets": "Partage et widgets",
+        "dataAdvanced": "Stockage et données"
+      }
     }
   }
 }

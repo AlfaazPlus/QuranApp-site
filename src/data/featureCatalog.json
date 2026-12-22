@@ -2,190 +2,612 @@
   {
     "id": "privacy",
     "items": [
-      { "id": "ads", "available": false, "guide": "/ad-free-quran-app/" },
-      { "id": "inAppPurchases", "available": false, "guide": "/ad-free-quran-app/" },
-      { "id": "tracking", "available": false, "guide": "/ad-free-quran-app/" },
-      { "id": "account", "available": false },
-      { "id": "sensitivePermissions", "available": false },
-      { "id": "openSource", "available": true, "guide": "/open-source-quran-app/" }
+      {
+        "id": "ads",
+        "available": false,
+        "guide": "/ad-free-quran-app/"
+      },
+      {
+        "id": "inAppPurchases",
+        "available": false,
+        "guide": "/ad-free-quran-app/"
+      },
+      {
+        "id": "tracking",
+        "available": false,
+        "guide": "/ad-free-quran-app/"
+      },
+      {
+        "id": "account",
+        "available": false
+      },
+      {
+        "id": "sensitivePermissions",
+        "available": false
+      },
+      {
+        "id": "openSource",
+        "available": true,
+        "guide": "/open-source-quran-app/"
+      }
     ]
   },
   {
     "id": "platform",
     "items": [
-      { "id": "android", "available": true, "guide": "/download/" },
-      { "id": "noGooglePlay", "available": true, "guide": "/download/" },
-      { "id": "offline", "available": true, "guide": "/offline-quran-app/" },
-      { "id": "ios", "available": false, "guide": "/download/" },
-      { "id": "webDesktop", "available": false },
-      { "id": "androidAuto", "available": true },
-      { "id": "casting", "available": false, "request": true },
-      { "id": "quranComLinks", "available": true }
+      {
+        "id": "android",
+        "available": true,
+        "guide": "/download/"
+      },
+      {
+        "id": "noGooglePlay",
+        "available": true,
+        "guide": "/download/"
+      },
+      {
+        "id": "offline",
+        "available": true,
+        "guide": "/offline-quran-app/"
+      },
+      {
+        "id": "ios",
+        "available": false,
+        "guide": "/download/"
+      },
+      {
+        "id": "webDesktop",
+        "available": false
+      },
+      {
+        "id": "androidAuto",
+        "available": true
+      },
+      {
+        "id": "casting",
+        "available": false,
+        "request": true
+      },
+      {
+        "id": "quranComLinks",
+        "available": true
+      }
     ]
   },
   {
     "id": "translations",
     "items": [
-      { "id": "translations", "available": true },
-      { "id": "multipleTranslations", "available": true },
-      { "id": "footnotes", "available": true },
-      { "id": "referencedVerses", "available": true },
-      { "id": "offlineTranslations", "available": true, "guide": "/offline-quran-app/" },
-      { "id": "customTranslation", "available": true },
-      { "id": "hideArabic", "available": true }
+      {
+        "id": "translations",
+        "available": true,
+        "guide": "/help/#translations"
+      },
+      {
+        "id": "multipleTranslations",
+        "available": true,
+        "guide": "/help/#translations"
+      },
+      {
+        "id": "footnotes",
+        "available": true,
+        "guide": "/help/#footnotes-references"
+      },
+      {
+        "id": "referencedVerses",
+        "available": true,
+        "guide": "/help/#footnotes-references"
+      },
+      {
+        "id": "offlineTranslations",
+        "available": true,
+        "guide": "/offline-quran-app/"
+      },
+      {
+        "id": "customTranslation",
+        "available": true,
+        "guide": "/help/#developer-mode"
+      },
+      {
+        "id": "hideArabic",
+        "available": true,
+        "guide": "/help/#arabic-text"
+      }
     ]
   },
   {
     "id": "audio",
     "items": [
-      { "id": "reciters", "available": true },
-      { "id": "translationAudio", "available": true },
-      { "id": "audioModes", "available": true },
-      { "id": "verseRepeat", "available": true, "guide": "/quran-memorization/" },
-      { "id": "surahEnd", "available": true },
-      { "id": "playbackSpeed", "available": true },
-      { "id": "verseSync", "available": true },
-      { "id": "spotlight", "available": true, "guide": "/quran-memorization/" },
-      { "id": "backgroundPlayback", "available": true },
-      { "id": "offlineAudio", "available": true, "guide": "/offline-quran-app/" },
-      { "id": "singleVerse", "available": true },
-      { "id": "verseGroupSize", "available": true },
-      { "id": "verseSyncToggle", "available": true },
-      { "id": "mediaControls", "available": true },
-      { "id": "headsetPause", "available": true },
-      { "id": "sleepTimer", "available": false, "request": true }
+      {
+        "id": "reciters",
+        "available": true,
+        "guide": "/help/#audio-options"
+      },
+      {
+        "id": "translationAudio",
+        "available": true
+      },
+      {
+        "id": "audioModes",
+        "available": true,
+        "guide": "/help/#audio-options"
+      },
+      {
+        "id": "verseRepeat",
+        "available": true,
+        "guide": "/quran-memorization/"
+      },
+      {
+        "id": "surahEnd",
+        "available": true,
+        "guide": "/help/#repeat-end-behaviour"
+      },
+      {
+        "id": "playbackSpeed",
+        "available": true,
+        "guide": "/help/#playback-speed"
+      },
+      {
+        "id": "verseSync",
+        "available": true
+      },
+      {
+        "id": "spotlight",
+        "available": true,
+        "guide": "/quran-memorization/"
+      },
+      {
+        "id": "backgroundPlayback",
+        "available": true
+      },
+      {
+        "id": "offlineAudio",
+        "available": true,
+        "guide": "/offline-quran-app/"
+      },
+      {
+        "id": "singleVerse",
+        "available": true
+      },
+      {
+        "id": "verseGroupSize",
+        "available": true,
+        "guide": "/help/#audio-options"
+      },
+      {
+        "id": "verseSyncToggle",
+        "available": true
+      },
+      {
+        "id": "mediaControls",
+        "available": true
+      },
+      {
+        "id": "headsetPause",
+        "available": true
+      },
+      {
+        "id": "sleepTimer",
+        "available": false,
+        "request": true
+      }
     ]
   },
   {
     "id": "tafsir",
     "items": [
-      { "id": "tafsirs", "available": true, "guide": "/word-by-word-quran/" },
-      { "id": "offlineTafsir", "available": true, "guide": "/offline-quran-app/" },
-      { "id": "multiVerseTafsir", "available": true },
-      { "id": "customTafsir", "available": true },
-      { "id": "surahInfo", "available": true },
-      { "id": "tafsirNav", "available": true },
-      { "id": "tafsirTextSize", "available": true }
+      {
+        "id": "tafsirs",
+        "available": true,
+        "guide": "/word-by-word-quran/"
+      },
+      {
+        "id": "offlineTafsir",
+        "available": true,
+        "guide": "/offline-quran-app/"
+      },
+      {
+        "id": "multiVerseTafsir",
+        "available": true
+      },
+      {
+        "id": "customTafsir",
+        "available": true
+      },
+      {
+        "id": "surahInfo",
+        "available": true,
+        "guide": "/help/#footnotes-references"
+      },
+      {
+        "id": "tafsirNav",
+        "available": true
+      },
+      {
+        "id": "tafsirTextSize",
+        "available": true,
+        "guide": "/help/#tafsir"
+      }
     ]
   },
   {
     "id": "wordByWord",
     "items": [
-      { "id": "wbwMeanings", "available": true, "guide": "/word-by-word-quran/" },
-      { "id": "transliteration", "available": true, "guide": "/word-by-word-quran/" },
-      { "id": "wordAudio", "available": true, "guide": "/word-by-word-quran/" },
-      { "id": "wbwDisplay", "available": true }
+      {
+        "id": "wbwMeanings",
+        "available": true,
+        "guide": "/word-by-word-quran/"
+      },
+      {
+        "id": "transliteration",
+        "available": true,
+        "guide": "/word-by-word-quran/"
+      },
+      {
+        "id": "wordAudio",
+        "available": true,
+        "guide": "/word-by-word-quran/"
+      },
+      {
+        "id": "wbwDisplay",
+        "available": true,
+        "guide": "/help/#word-by-word"
+      }
     ]
   },
   {
     "id": "reading",
     "items": [
-      { "id": "verseByVerse", "available": true },
-      { "id": "mushaf", "available": true },
-      { "id": "readByDivision", "available": true },
-      { "id": "jumpTo", "available": true },
-      { "id": "autoScroll", "available": true },
-      { "id": "continueReading", "available": true },
-      { "id": "favouriteSurahs", "available": true },
-      { "id": "surahFilters", "available": true },
-      { "id": "similarVerses", "available": true, "guide": "/quran-memorization/" },
-      { "id": "sectionMarkers", "available": true },
-      { "id": "prevNextNav", "available": true },
-      { "id": "startTab", "available": true },
-      { "id": "khatmPlanner", "available": false, "request": true }
+      {
+        "id": "verseByVerse",
+        "available": true,
+        "guide": "/help/#verse-by-verse"
+      },
+      {
+        "id": "mushaf",
+        "available": true,
+        "guide": "/help/#mushaf-layout"
+      },
+      {
+        "id": "readByDivision",
+        "available": true,
+        "guide": "/help/#browse-quran"
+      },
+      {
+        "id": "jumpTo",
+        "available": true,
+        "guide": "/help/#browse-quran"
+      },
+      {
+        "id": "autoScroll",
+        "available": true,
+        "guide": "/help/#auto-scroll"
+      },
+      {
+        "id": "continueReading",
+        "available": true
+      },
+      {
+        "id": "favouriteSurahs",
+        "available": true
+      },
+      {
+        "id": "surahFilters",
+        "available": true
+      },
+      {
+        "id": "similarVerses",
+        "available": true,
+        "guide": "/quran-memorization/"
+      },
+      {
+        "id": "sectionMarkers",
+        "available": true
+      },
+      {
+        "id": "prevNextNav",
+        "available": true
+      },
+      {
+        "id": "startTab",
+        "available": true,
+        "guide": "/help/#start-tab"
+      },
+      {
+        "id": "khatmPlanner",
+        "available": false,
+        "request": true
+      }
     ]
   },
   {
     "id": "display",
     "items": [
-      { "id": "scripts", "available": true },
-      { "id": "tajweed", "available": true },
-      { "id": "textSize", "available": true },
-      { "id": "darkMode", "available": true },
-      { "id": "themeColors", "available": true },
-      { "id": "fullscreen", "available": true },
-      { "id": "keepScreenOn", "available": true },
-      { "id": "appLanguages", "available": true },
-      { "id": "amoled", "available": true },
-      { "id": "dynamicColor", "available": true }
+      {
+        "id": "scripts",
+        "available": true,
+        "guide": "/help/#scripts"
+      },
+      {
+        "id": "tajweed",
+        "available": true
+      },
+      {
+        "id": "textSize",
+        "available": true,
+        "guide": "/help/#text-sizes"
+      },
+      {
+        "id": "darkMode",
+        "available": true,
+        "guide": "/help/#appearance"
+      },
+      {
+        "id": "themeColors",
+        "available": true,
+        "guide": "/help/#appearance"
+      },
+      {
+        "id": "fullscreen",
+        "available": true
+      },
+      {
+        "id": "keepScreenOn",
+        "available": true,
+        "guide": "/help/#keep-screen-on"
+      },
+      {
+        "id": "appLanguages",
+        "available": true,
+        "guide": "/help/#app-language"
+      },
+      {
+        "id": "amoled",
+        "available": true,
+        "guide": "/help/#appearance"
+      },
+      {
+        "id": "dynamicColor",
+        "available": true,
+        "guide": "/help/#appearance"
+      }
     ]
   },
   {
     "id": "search",
     "items": [
-      { "id": "searchTranslations", "available": true },
-      { "id": "searchArabic", "available": true },
-      { "id": "voiceSearch", "available": true },
-      { "id": "matchModes", "available": true },
-      { "id": "directReference", "available": true },
-      { "id": "searchHistory", "available": true }
+      {
+        "id": "searchTranslations",
+        "available": true,
+        "guide": "/help/#search"
+      },
+      {
+        "id": "searchArabic",
+        "available": true,
+        "guide": "/help/#search"
+      },
+      {
+        "id": "voiceSearch",
+        "available": true,
+        "guide": "/help/#search"
+      },
+      {
+        "id": "matchModes",
+        "available": true
+      },
+      {
+        "id": "directReference",
+        "available": true
+      },
+      {
+        "id": "searchHistory",
+        "available": true
+      }
     ]
   },
   {
     "id": "bookmarks",
     "items": [
-      { "id": "bookmarks", "available": true },
-      { "id": "bookmarkNotes", "available": true },
-      { "id": "collections", "available": true },
-      { "id": "collectionNotes", "available": true }
+      {
+        "id": "bookmarks",
+        "available": true,
+        "guide": "/help/#bookmarks-collections"
+      },
+      {
+        "id": "bookmarkNotes",
+        "available": true
+      },
+      {
+        "id": "collections",
+        "available": true,
+        "guide": "/help/#bookmarks-collections"
+      },
+      {
+        "id": "collectionNotes",
+        "available": true
+      }
     ]
   },
   {
     "id": "study",
     "items": [
-      { "id": "duas", "available": true },
-      { "id": "prophets", "available": true },
-      { "id": "solutions", "available": true },
-      { "id": "etiquette", "available": true },
-      { "id": "majorSins", "available": true },
-      { "id": "science", "available": true },
-      { "id": "ontology", "available": true },
-      { "id": "topics", "available": true },
-      { "id": "hadith", "available": false, "link": "sunnahapp" }
+      {
+        "id": "duas",
+        "available": true,
+        "guide": "/help/#featured-collections"
+      },
+      {
+        "id": "prophets",
+        "available": true,
+        "guide": "/help/#featured-collections"
+      },
+      {
+        "id": "solutions",
+        "available": true,
+        "guide": "/help/#featured-collections"
+      },
+      {
+        "id": "etiquette",
+        "available": true,
+        "guide": "/help/#featured-collections"
+      },
+      {
+        "id": "majorSins",
+        "available": true,
+        "guide": "/help/#featured-collections"
+      },
+      {
+        "id": "science",
+        "available": true,
+        "guide": "/help/#featured-collections"
+      },
+      {
+        "id": "ontology",
+        "available": true,
+        "guide": "/help/#quranic-topics"
+      },
+      {
+        "id": "topics",
+        "available": true,
+        "guide": "/help/#quranic-topics"
+      },
+      {
+        "id": "hadith",
+        "available": false,
+        "link": "sunnahapp"
+      }
     ]
   },
   {
     "id": "sharing",
     "items": [
-      { "id": "shareText", "available": true },
-      { "id": "shareImage", "available": true },
-      { "id": "copyVerse", "available": true }
+      {
+        "id": "shareText",
+        "available": true,
+        "guide": "/help/#verse-options"
+      },
+      {
+        "id": "shareImage",
+        "available": true,
+        "guide": "/help/#share-as-image"
+      },
+      {
+        "id": "copyVerse",
+        "available": true,
+        "guide": "/help/#verse-options"
+      }
     ]
   },
   {
     "id": "data",
     "items": [
-      { "id": "exportImport", "available": true },
-      { "id": "autoBackup", "available": true },
-      { "id": "cloudSync", "available": false },
-      { "id": "storageCleanup", "available": true },
-      { "id": "downloadSource", "available": true },
-      { "id": "exportSelective", "available": true },
-      { "id": "clearHistory", "available": true },
-      { "id": "wifiOnly", "available": false, "request": true }
+      {
+        "id": "exportImport",
+        "available": true,
+        "guide": "/help/#backup-export"
+      },
+      {
+        "id": "autoBackup",
+        "available": true,
+        "guide": "/help/#backup-export"
+      },
+      {
+        "id": "cloudSync",
+        "available": false
+      },
+      {
+        "id": "storageCleanup",
+        "available": true,
+        "guide": "/help/#storage-cleanup"
+      },
+      {
+        "id": "downloadSource",
+        "available": true,
+        "guide": "/help/#download-source"
+      },
+      {
+        "id": "exportSelective",
+        "available": true,
+        "guide": "/help/#backup-export"
+      },
+      {
+        "id": "clearHistory",
+        "available": true
+      },
+      {
+        "id": "wifiOnly",
+        "available": false,
+        "request": true
+      }
     ]
   },
   {
     "id": "reminders",
     "items": [
-      { "id": "votd", "available": true },
-      { "id": "dailyReminder", "available": true },
-      { "id": "votdWidget", "available": true },
-      { "id": "playerWidget", "available": true },
-      { "id": "prayerTimes", "available": false },
-      { "id": "tasbih", "available": false }
+      {
+        "id": "votd",
+        "available": true,
+        "guide": "/help/#verse-of-the-day"
+      },
+      {
+        "id": "dailyReminder",
+        "available": true,
+        "guide": "/help/#verse-of-the-day"
+      },
+      {
+        "id": "votdWidget",
+        "available": true
+      },
+      {
+        "id": "playerWidget",
+        "available": true,
+        "guide": "/help/#widget"
+      },
+      {
+        "id": "prayerTimes",
+        "available": false
+      },
+      {
+        "id": "tasbih",
+        "available": false
+      }
     ]
   },
   {
     "id": "help",
     "items": [
-      { "id": "onboarding", "available": true },
-      { "id": "reportVerse", "available": true, "link": "verseReport" },
-      { "id": "appLogs", "available": true },
-      { "id": "whatsNew", "available": true },
-      { "id": "discord", "available": true, "link": "discord" },
-      { "id": "matrix", "available": true, "link": "matrix" },
-      { "id": "telegram", "available": true, "link": "telegram" }
+      {
+        "id": "onboarding",
+        "available": true
+      },
+      {
+        "id": "reportVerse",
+        "available": true,
+        "link": "verseReport"
+      },
+      {
+        "id": "appLogs",
+        "available": true,
+        "guide": "/help/#app-logs"
+      },
+      {
+        "id": "whatsNew",
+        "available": true
+      },
+      {
+        "id": "discord",
+        "available": true,
+        "link": "discord"
+      },
+      {
+        "id": "matrix",
+        "available": true,
+        "link": "matrix"
+      },
+      {
+        "id": "telegram",
+        "available": true,
+        "link": "telegram"
+      }
     ]
   }
 ]

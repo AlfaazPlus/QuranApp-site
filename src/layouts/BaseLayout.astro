@@ -125,6 +125,13 @@ const xDefaultUrl = `${baseUrl}${localePath("en", subPath)}`;
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" />
       )}
     </noscript>
+    {isHome && (
+      <script is:inline define:vars={{ privacyUrl: localePath(lang, "/privacy-policy/") }}>
+        if (window.location.hash === "#privacy") {
+          window.location.replace(privacyUrl);
+        }
+      </script>
+    )}
     <script is:inline>
       (function () {
         var theme = localStorage.getItem("theme");
@@ -229,21 +236,6 @@ const xDefaultUrl = `${baseUrl}${localePath("en", subPath)}`;
             } else {
               header.classList.remove("bg-white", "dark:bg-gray-900", "border-b", "border-gray-200", "dark:border-gray-800");
             }
-
-            var sections = document.querySelectorAll("section[id]");
-            var currentSectionId = "home";
-            sections.forEach(function (section) {
-              var top = section.offsetTop - 100;
-              if (window.scrollY >= top && window.scrollY < top + section.offsetHeight) {
-                currentSectionId = section.getAttribute("id") || "home";
-              }
-            });
-
-            document.querySelectorAll("nav a").forEach(function (link) {
-              var href = link.getAttribute("href");
-              if (!href || !href.startsWith("#")) return;
-              link.classList.toggle("active", href.substring(1) === currentSectionId);
-            });
           };
           window.addEventListener("scroll", onScroll);
           onScroll();
