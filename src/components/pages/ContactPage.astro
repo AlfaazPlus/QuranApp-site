@@ -1,0 +1,166 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumb from "../Breadcrumb.astro";
+import CommunityLinks from "../CommunityLinks.astro";
+import { localePath, resolveStatLink, siteStats, type LocaleData } from "../../data/i18n";
+
+interface Props {
+  t: LocaleData;
+}
+
+const { t } = Astro.props;
+const p = t.pages.contact;
+const lang = t.meta.code;
+const canonicalPath = localePath(lang, "/contact/");
+const baseUrl = siteStats.baseUrl;
+
+const reportChannels = [
+  { id: "bug", ...p.bug, href: siteStats.links.githubNewIssue, primary: true },
+  { id: "feature", ...p.feature, href: siteStats.links.featureRequest, primary: false },
+  { id: "verse-report", ...p.verse, href: siteStats.links.verseReport, primary: false },
+];
+
+const tips = p.tips.map((tip) => {
+  const link = "link" in tip ? tip.link : undefined;
+  if (!link) return { text: tip.text };
+  const internal = link.startsWith("/");
+  return {
+    text: tip.text,
+    linkText: tip.linkText,
+    href: internal ? localePath(lang, link) : resolveStatLink(link),
+    external: !internal,
+  };
+});
+
+const cardClass = "flex flex-col p-6 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-2xl";
+const linkClass = "text-quran hover:underline dark:text-quran-200";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: t.nav.home, item: `${baseUrl}${localePath(lang, "/")}` },
+        { "@type": "ListItem", position: 2, name: p.breadcrumb, item: `${baseUrl}${canonicalPath}` },
+      ],
+    },
+    {
+      "@type": "ContactPage",
+      name: p.h1,
+      description: p.description,
+      url: `${baseUrl}${canonicalPath}`,
+      inLanguage: lang,
+      mainEntity: {
+        "@type": "Organization",
+        name: "AlfaazPlus",
+        url: siteStats.links.alfaazplus,
+        email: siteStats.contactEmail,
+        contactPoint: {
+          "@type": "ContactPoint",
+          contactType: "customer support",
+          email: siteStats.contactEmail,
+          url: siteStats.links.githubNewIssue,
+        },
+      },
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title={p.title}
+  description={p.description}
+  keywords={p.keywords}
+  canonicalPath={canonicalPath}
+  lang={lang}
+  dir={t.meta.dir as "ltr" | "rtl"}
+  ogLocale={t.meta.ogLocale}
+  jsonLd={jsonLd}
+  t={t}
+>
+  <section class="hero-surface border-b border-gray-200 dark:border-gray-800 py-10 sm:py-14 md:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Breadcrumb t={t} currentLabel={p.breadcrumb} />
+      <h1 class="text-3xl sm:text-5xl font-bold">{p.h1}</h1>
+    </div>
+  </section>
+
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 md:py-16 space-y-12 sm:space-y-16">
+    <section aria-labelledby="contact-channels">
+      <h2 id="contact-channels" class="text-2xl sm:text-3xl font-bold mb-6">{p.channelsTitle}</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        {
+          reportChannels.map((c) => (
+            <div id={c.id} class:list={[cardClass, "scroll-mt-28"]}>
+              <h3 class="text-lg font-semibold mb-2">{c.title}</h3>
+              <p class="text-gray-600 dark:text-gray-300 mb-5">{c.desc}</p>
+              <a href={c.href} target="_blank" rel="noopener" class:list={[c.primary ? "btn-primary" : "btn-secondary", "mt-auto w-full"]}>
+                {c.btn}
+              </a>
+            </div>
+          ))
+        }
+
+        <div id="community" class:list={[cardClass, "scroll-mt-28"]}>
+          <h3 class="text-lg font-semibold mb-2">{p.community.title}</h3>
+          <p class="text-gray-600 dark:text-gray-300 mb-5">{p.community.desc}</p>
+          <div class="flex flex-wrap gap-3 mt-auto">
+            <CommunityLinks />
+          </div>
+        </div>
+
+        <div id="translate" class:list={[cardClass, "scroll-mt-28"]}>
+          <h3 class="text-lg font-semibold mb-2">{p.translate.title}</h3>
+          <p class="text-gray-600 dark:text-gray-300 mb-5">{p.translate.desc}</p>
+          <a href={siteStats.links.weblate} target="_blank" rel="noopener" class="btn-secondary mt-auto w-full">
+            {p.translate.btn}
+          </a>
+        </div>
+
+        <div id="email" class:list={[cardClass, "scroll-mt-28"]}>
+          <h3 class="text-lg font-semibold mb-2">{p.email.title}</h3>
+          <p class="text-gray-600 dark:text-gray-300 mb-5">{p.email.desc}</p>
+          <a href={siteStats.links.email} class="btn-secondary mt-auto w-full break-all" dir="ltr">
+            {siteStats.contactEmail}
+          </a>
+        </div>
+      </div>
+      <p class="mt-5 text-sm text-gray-600 dark:text-gray-400 max-w-3xl">{p.githubNote}</p>
+    </section>
+
+    <div class="grid grid-cols-1 lg:grid-cols-[3fr_2fr] gap-6 lg:gap-8 items-start">
+      <section aria-labelledby="contact-tips" class="rounded-2xl border border-gray-200 dark:border-gray-700 p-6 sm:p-8">
+        <h2 id="contact-tips" class="text-xl sm:text-2xl font-bold mb-4">{p.tipsTitle}</h2>
+        <ol class="list-decimal ps-5 space-y-2.5 text-gray-700 dark:text-gray-300 leading-relaxed">
+          {
+            tips.map((tip) => (
+              <li>
+                {tip.text}
+                {tip.href && (
+                  <>
+                    {" "}
+                    {tip.external ? (
+                      <a href={tip.href} target="_blank" rel="noopener" class={linkClass}>{tip.linkText}</a>
+                    ) : (
+                      <a href={tip.href} class={linkClass}>{tip.linkText}</a>
+                    )}
+                  </>
+                )}
+              </li>
+            ))
+          }
+        </ol>
+      </section>
+
+      <section aria-labelledby="contact-self-help" class="rounded-2xl border border-quran/25 bg-quran-50 dark:bg-gray-800 dark:border-gray-700 p-6 sm:p-8">
+        <h2 id="contact-self-help" class="text-xl sm:text-2xl font-bold mb-3">{p.selfHelpTitle}</h2>
+        <p class="text-gray-700 dark:text-gray-300 mb-6">{p.selfHelpDesc}</p>
+        <div class="flex flex-wrap gap-3">
+          <a href={localePath(lang, "/help/")} class="btn-primary">{t.support.helpBtn}</a>
+          <a href={`${localePath(lang, "/")}#support`} class="btn-secondary">{t.support.faqBtn}</a>
+        </div>
+      </section>
+    </div>
+  </div>
+</BaseLayout>

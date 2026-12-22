@@ -473,15 +473,10 @@
       }
     ],
     "helpTitle": "Butuh Bantuan Lebih Lanjut?",
-    "helpSubtitle": "Hubungi kami melalui saluran berikut:",
-    "reportTitle": "Laporkan Masalah",
-    "reportDesc": "Menemukan bug? Beri tahu kami.",
-    "reportBtn": "Kirim Laporan Bug",
-    "githubTitle": "Repositori GitHub",
-    "githubDesc": "Lihat kode sumber atau ikut berkontribusi.",
-    "githubBtn": "Kunjungi GitHub",
-    "communityTitle": "Komunitas",
-    "communityDesc": "Bergabunglah dengan komunitas kami di Discord, Matrix, atau Telegram."
+    "helpSubtitle": "Telusuri bantuan langkah demi langkah untuk setiap pengaturan, atau hubungi tim untuk melaporkan bug, mengusulkan fitur, atau kesalahan terjemahan.",
+    "helpBtn": "Buka bantuan",
+    "contactBtn": "Hubungi kami",
+    "faqBtn": "Baca FAQ"
   },
   "privacy": {
     "title": "Kebijakan Privasi",
@@ -541,7 +536,6 @@
     "languagesLabel": "Bahasa:",
     "copyright": "QuranApp oleh AlfaazPlus. Hak cipta dilindungi.",
     "privacy": "Kebijakan Privasi",
-    "support": "Dukungan",
     "guides": "Panduan",
     "allGuides": "Semua panduan"
   },
@@ -1368,7 +1362,66 @@
         "audioRecitations": "Audio & Murottal",
         "sharingWidgets": "Berbagi & Widget",
         "dataAdvanced": "Penyimpanan & Data"
-      }
+      },
+      "contactPrompt": "Tidak menemukan jawabannya di sini? Hubungi tim untuk melaporkan bug, mengusulkan fitur, atau melaporkan kesalahan ayat atau terjemahan."
+    },
+    "contact": {
+      "title": "Hubungi QuranApp | Laporkan Bug & Usulkan Fitur",
+      "description": "Hubungi tim QuranApp: laporkan bug, usulkan fitur, laporkan kesalahan ayat atau terjemahan, mengobrol di Discord, Matrix, Telegram, atau kirim email.",
+      "breadcrumb": "Kontak",
+      "h1": "Kontak",
+      "keywords": "hubungi QuranApp, dukungan QuranApp, lapor bug QuranApp, permintaan fitur QuranApp, kesalahan terjemahan QuranApp",
+      "channelsTitle": "Pilih saluran",
+      "bug": {
+        "title": "Laporkan bug",
+        "desc": "Aplikasi mogok, menampilkan sesuatu yang salah, atau tidak berjalan semestinya? Buat laporan bug di GitHub beserta langkah untuk mengulanginya.",
+        "btn": "Laporkan bug"
+      },
+      "feature": {
+        "title": "Usulkan fitur",
+        "desc": "Punya ide untuk membuat QuranApp lebih baik? Tuliskan dalam permintaan fitur agar pengguna lain dapat ikut berdiskusi.",
+        "btn": "Usulkan fitur"
+      },
+      "verse": {
+        "title": "Laporkan kesalahan ayat atau terjemahan",
+        "desc": "Menemukan kesalahan pada teks Arab, terjemahan, atau tafsir? Laporkan dengan nomor surah dan ayat agar dapat diperiksa dengan sumbernya.",
+        "btn": "Laporkan ayat"
+      },
+      "community": {
+        "title": "Mengobrol dengan komunitas",
+        "desc": "Ajukan pertanyaan, bagikan masukan, dan dapatkan tips dari pengguna lain serta pengembang di Discord, Matrix, atau Telegram."
+      },
+      "translate": {
+        "title": "Terjemahkan aplikasi",
+        "desc": "Bantu terjemahkan menu dan label QuranApp ke bahasa Anda di Weblate. Tidak perlu keahlian pemrograman.",
+        "btn": "Terjemahkan di Weblate"
+      },
+      "email": {
+        "title": "Kirim email",
+        "desc": "Untuk pertanyaan privasi, kerja sama, atau hal yang tidak ingin Anda unggah secara publik, kirim email ke AlfaazPlus."
+      },
+      "githubNote": "Laporan bug, fitur, dan ayat menggunakan GitHub, yang memerlukan akun gratis. Tidak punya akun? Tulis di obrolan komunitas atau kirim email.",
+      "tipsTitle": "Sebelum melaporkan bug",
+      "tips": [
+        {
+          "text": "Perbarui QuranApp ke versi terbaru. Masalahnya mungkin sudah diperbaiki."
+        },
+        {
+          "text": "Periksa apakah sudah ada yang melaporkannya:",
+          "linkText": "issue terbuka di GitHub",
+          "link": "githubIssues"
+        },
+        {
+          "text": "Jika aplikasi mogok, salin log kesalahan dan lampirkan ke laporan Anda:",
+          "linkText": "cara melihat log aplikasi",
+          "link": "/help/#app-logs"
+        },
+        {
+          "text": "Sebutkan versi Android, model ponsel, dan langkah-langkah yang memicu masalah."
+        }
+      ],
+      "selfHelpTitle": "Mencari panduan cara pakai?",
+      "selfHelpDesc": "Pertanyaan tentang pengaturan, unduhan, dan fitur biasanya lebih cepat terjawab di halaman Bantuan dan FAQ."
     }
   }
 }

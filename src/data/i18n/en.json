@@ -473,15 +473,10 @@
       }
     ],
     "helpTitle": "Need More Help?",
-    "helpSubtitle": "If you're experiencing issues or have suggestions, please reach out through one of these channels:",
-    "reportTitle": "Report an Issue",
-    "reportDesc": "Found a bug? Let us know so we can fix it.",
-    "reportBtn": "Submit Bug Report",
-    "githubTitle": "GitHub Repository",
-    "githubDesc": "View the source code or contribute to the project.",
-    "githubBtn": "Visit GitHub",
-    "communityTitle": "Community",
-    "communityDesc": "Join our community on Discord, Matrix, or Telegram."
+    "helpSubtitle": "Browse step-by-step help for every setting, or contact the team to report a bug, request a feature or flag a translation error.",
+    "helpBtn": "Browse help",
+    "contactBtn": "Contact us",
+    "faqBtn": "Read the FAQ"
   },
   "privacy": {
     "title": "Privacy Policy",
@@ -541,7 +536,6 @@
     "languagesLabel": "Languages:",
     "copyright": "QuranApp by AlfaazPlus. All rights reserved.",
     "privacy": "Privacy Policy",
-    "support": "Support",
     "guides": "Guides",
     "allGuides": "All guides"
   },
@@ -1368,7 +1362,66 @@
         "audioRecitations": "Audio & Recitations",
         "sharingWidgets": "Sharing & Widgets",
         "dataAdvanced": "Storage, Data & Advanced"
-      }
+      },
+      "contactPrompt": "Didn't find your answer here? Contact the team to report a bug, request a feature or flag a verse or translation error."
+    },
+    "contact": {
+      "title": "Contact QuranApp | Report Bugs & Request Features",
+      "description": "Contact the QuranApp team: report a bug, request a feature, flag a verse or translation error, chat on Discord, Matrix or Telegram, or send an email.",
+      "breadcrumb": "Contact",
+      "h1": "Contact",
+      "keywords": "contact QuranApp, QuranApp support, report QuranApp bug, QuranApp feature request, QuranApp translation error",
+      "channelsTitle": "Choose a channel",
+      "bug": {
+        "title": "Report a bug",
+        "desc": "Something crashes, looks wrong or doesn't work as expected? Open a bug report on GitHub with the steps to reproduce it.",
+        "btn": "Report a bug"
+      },
+      "feature": {
+        "title": "Request a feature",
+        "desc": "Have an idea that would make QuranApp better? Describe it in a feature request so others can join the discussion.",
+        "btn": "Request a feature"
+      },
+      "verse": {
+        "title": "Report a verse or translation error",
+        "desc": "Spotted a mistake in the Arabic text, a translation or a tafsir? Report it with the surah and verse number so it can be checked against the source.",
+        "btn": "Report a verse"
+      },
+      "community": {
+        "title": "Chat with the community",
+        "desc": "Ask questions, share feedback and get tips from other users and the developers on Discord, Matrix or Telegram."
+      },
+      "translate": {
+        "title": "Translate the app",
+        "desc": "Help translate QuranApp's menus and labels into your language on Weblate. No coding needed.",
+        "btn": "Translate on Weblate"
+      },
+      "email": {
+        "title": "Send an email",
+        "desc": "For privacy questions, partnerships or anything you'd rather not post publicly, email AlfaazPlus."
+      },
+      "githubNote": "Bug, feature and verse reports use GitHub, which needs a free account. No account? Post in the community chats or send an email instead.",
+      "tipsTitle": "Before you report a bug",
+      "tips": [
+        {
+          "text": "Update QuranApp to the latest version. The problem may already be fixed."
+        },
+        {
+          "text": "Check whether someone has already reported it:",
+          "linkText": "open issues on GitHub",
+          "link": "githubIssues"
+        },
+        {
+          "text": "If the app crashed, copy the error log and attach it to your report:",
+          "linkText": "how to view app logs",
+          "link": "/help/#app-logs"
+        },
+        {
+          "text": "Mention your Android version, phone model and the steps that lead to the problem."
+        }
+      ],
+      "selfHelpTitle": "Looking for how-to steps?",
+      "selfHelpDesc": "Questions about settings, downloads and features are usually answered faster on the Help page and in the FAQ."
     }
   }
 }

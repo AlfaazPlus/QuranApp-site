@@ -27,6 +27,7 @@ export const GET: APIRoute = async () => {
 - Features: ${baseUrl}/features/
 - Screenshots: ${baseUrl}/screenshots/
 - Help: ${baseUrl}/help/
+- Contact: ${baseUrl}/contact/
 - Guides: ${baseUrl}/guides/
 - Privacy Policy: ${baseUrl}/privacy-policy/
 
@@ -41,6 +42,8 @@ ${guideLines}
 - Companion app (Hadith): ${siteStats.links.sunnahapp}
 - AlfaazPlus: ${siteStats.links.alfaazplus}
 - Community: Discord ${siteStats.links.discord}, Matrix ${siteStats.links.matrix}, Telegram ${siteStats.links.telegram}
+- Bug reports: ${siteStats.links.githubNewIssue}
+- Email: ${siteStats.contactEmail}
 - Donate: ${siteStats.links.donate}
 
 ## Languages

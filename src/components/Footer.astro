@@ -27,7 +27,7 @@ const footerGuides = await listGuides(
 const linkClass = "text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300";
 const homeHref = localePath(currentLang, "/");
 const privacyHref = localePath(currentLang, "/privacy-policy/");
-const supportHref = localePath(currentLang, "/help/");
+const contactHref = localePath(currentLang, "/contact/");
 ---
 
 <footer class="bg-gray-50 dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800">
@@ -79,6 +79,7 @@ const supportHref = localePath(currentLang, "/help/");
           <li><a href={localePath(currentLang, "/download/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">{t.footer.downloadApk}</a></li>
           <li><a href={localePath(currentLang, "/features/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">{t.footer.features}</a></li>
           <li><a href={localePath(currentLang, "/screenshots/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">{t.footer.screenshots}</a></li>
+          <li><a href={localePath(currentLang, "/help/")} class={linkClass}>{t.pages.help.breadcrumb}</a></li>
           <li><a href={`${homeHref}#support`} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">{t.footer.faq}</a></li>
         </ul>
       </div>
@@ -92,13 +93,13 @@ const supportHref = localePath(currentLang, "/help/");
         </ul>
       </div>
 
-      <!-- AlfaazPlus & Support Column -->
+      <!-- AlfaazPlus & Contact Column -->
       <div>
         <h3 class="text-sm font-semibold text-gray-900 dark:text-white mb-4">AlfaazPlus</h3>
         <ul class="space-y-2.5 text-sm">
           <li><a href={siteStats.links.alfaazplus} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">AlfaazPlus</a></li>
           <li><a href={siteStats.links.sunnahapp} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">SunnahApp</a></li>
-          <li><a href={supportHref} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">{t.footer.support}</a></li>
+          <li><a href={contactHref} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">{t.pages.contact.breadcrumb}</a></li>
           <li><a href={privacyHref} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300">{t.footer.privacy}</a></li>
         </ul>
       </div>

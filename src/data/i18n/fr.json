@@ -473,15 +473,10 @@
       }
     ],
     "helpTitle": "Besoin d'aide supplémentaire ?",
-    "helpSubtitle": "En cas de problème ou de suggestion, contactez-nous via :",
-    "reportTitle": "Signaler un problème",
-    "reportDesc": "Vous avez trouvé un bug ? Faites-le-nous savoir.",
-    "reportBtn": "Signaler un bug",
-    "githubTitle": "Dépôt GitHub",
-    "githubDesc": "Consultez le code source ou contribuez au projet.",
-    "githubBtn": "Visiter GitHub",
-    "communityTitle": "Communauté",
-    "communityDesc": "Rejoignez notre communauté sur Discord, Matrix ou Telegram."
+    "helpSubtitle": "Consultez l'aide pas à pas pour chaque réglage, ou contactez l'équipe pour signaler un bug, proposer une fonctionnalité ou une erreur de traduction.",
+    "helpBtn": "Consulter l'aide",
+    "contactBtn": "Nous contacter",
+    "faqBtn": "Lire la FAQ"
   },
   "privacy": {
     "title": "Politique de confidentialité",
@@ -541,7 +536,6 @@
     "languagesLabel": "Langues :",
     "copyright": "QuranApp par AlfaazPlus. Tous droits réservés.",
     "privacy": "Confidentialité",
-    "support": "Support",
     "guides": "Guides",
     "allGuides": "Tous les guides"
   },
@@ -1368,7 +1362,66 @@
         "audioRecitations": "Audio et récitations",
         "sharingWidgets": "Partage et widgets",
         "dataAdvanced": "Stockage et données"
-      }
+      },
+      "contactPrompt": "Vous n'avez pas trouvé la réponse ici ? Contactez l'équipe pour signaler un bug, proposer une fonctionnalité ou une erreur de verset ou de traduction."
+    },
+    "contact": {
+      "title": "Contacter QuranApp | Signaler un bug, proposer une idée",
+      "description": "Contactez l'équipe QuranApp : signaler un bug, proposer une fonctionnalité, corriger un verset ou une traduction, discuter sur Discord, Matrix ou Telegram.",
+      "breadcrumb": "Contact",
+      "h1": "Contact",
+      "keywords": "contacter QuranApp, support QuranApp, signaler un bug QuranApp, demande de fonctionnalité QuranApp, erreur de traduction QuranApp",
+      "channelsTitle": "Choisissez un canal",
+      "bug": {
+        "title": "Signaler un bug",
+        "desc": "L'application plante, affiche quelque chose d'incorrect ou ne fonctionne pas comme prévu ? Ouvrez un rapport de bug sur GitHub en décrivant comment le reproduire.",
+        "btn": "Signaler un bug"
+      },
+      "feature": {
+        "title": "Proposer une fonctionnalité",
+        "desc": "Vous avez une idée pour améliorer QuranApp ? Décrivez-la dans une demande de fonctionnalité pour que d'autres puissent en discuter.",
+        "btn": "Proposer une idée"
+      },
+      "verse": {
+        "title": "Signaler une erreur de verset ou de traduction",
+        "desc": "Vous avez repéré une erreur dans le texte arabe, une traduction ou un tafsir ? Signalez-la avec le numéro de sourate et de verset afin qu'elle soit vérifiée à la source.",
+        "btn": "Signaler un verset"
+      },
+      "community": {
+        "title": "Discuter avec la communauté",
+        "desc": "Posez vos questions, partagez vos retours et obtenez des conseils d'autres utilisateurs et des développeurs sur Discord, Matrix ou Telegram."
+      },
+      "translate": {
+        "title": "Traduire l'application",
+        "desc": "Aidez à traduire les menus et libellés de QuranApp dans votre langue sur Weblate. Aucune compétence en programmation n'est nécessaire.",
+        "btn": "Traduire sur Weblate"
+      },
+      "email": {
+        "title": "Envoyer un e-mail",
+        "desc": "Pour les questions de confidentialité, les partenariats ou tout ce que vous préférez ne pas publier, écrivez à AlfaazPlus."
+      },
+      "githubNote": "Les rapports de bug, de fonctionnalité et de verset passent par GitHub, qui nécessite un compte gratuit. Pas de compte ? Écrivez dans les discussions de la communauté ou envoyez un e-mail.",
+      "tipsTitle": "Avant de signaler un bug",
+      "tips": [
+        {
+          "text": "Mettez QuranApp à jour vers la dernière version : le problème est peut-être déjà corrigé."
+        },
+        {
+          "text": "Vérifiez s'il a déjà été signalé :",
+          "linkText": "tickets ouverts sur GitHub",
+          "link": "githubIssues"
+        },
+        {
+          "text": "Si l'application a planté, copiez le journal d'erreurs et joignez-le à votre rapport :",
+          "linkText": "comment afficher les journaux",
+          "link": "/help/#app-logs"
+        },
+        {
+          "text": "Indiquez votre version d'Android, le modèle de votre téléphone et les étapes qui mènent au problème."
+        }
+      ],
+      "selfHelpTitle": "Vous cherchez un mode d'emploi ?",
+      "selfHelpDesc": "Les questions sur les réglages, les téléchargements et les fonctionnalités trouvent souvent une réponse plus rapide dans l'Aide et la FAQ."
     }
   }
 }

@@ -1,7 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Breadcrumb from "../Breadcrumb.astro";
-import CommunityLinks from "../CommunityLinks.astro";
 import Screenshot from "../guide/Screenshot.astro";
 import {
   getHelpSearchText,
@@ -234,6 +233,9 @@ const jsonLd = {
           <a href={localePath(lang, "/features/")} class="text-quran dark:text-quran-200 hover:underline py-1">
             {t.footer.features}
           </a>
+          <a href={localePath(lang, "/contact/")} class="text-quran dark:text-quran-200 hover:underline py-1">
+            {t.pages.contact.breadcrumb}
+          </a>
         </div>
       </div>
     </nav>
@@ -319,6 +321,11 @@ const jsonLd = {
             <li>
               <a href={localePath(lang, "/features/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-200">
                 {t.footer.features}
+              </a>
+            </li>
+            <li>
+              <a href={localePath(lang, "/contact/")} class="text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-200">
+                {t.pages.contact.breadcrumb}
               </a>
             </li>
           </ul>
@@ -427,32 +434,12 @@ const jsonLd = {
           {p.noResults}
         </div>
 
-        <!-- Need More Help -->
-        <section class="pt-10 border-t border-gray-200 dark:border-gray-800">
+        <section class="rounded-2xl border border-quran/25 bg-quran-50 dark:bg-gray-800 dark:border-gray-700 p-6 sm:p-8">
           <h2 class="text-2xl font-bold mb-2">{t.support.helpTitle}</h2>
-          <p class="text-gray-600 dark:text-gray-300 mb-6">{t.support.helpSubtitle}</p>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-            <div class="flex flex-col p-5 bg-gray-50 dark:bg-gray-800/60 border border-gray-200 dark:border-gray-700 rounded-2xl">
-              <h3 class="text-lg font-semibold mb-2">{t.support.reportTitle}</h3>
-              <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">{t.support.reportDesc}</p>
-              <a href={siteStats.links.githubNewIssue} target="_blank" rel="noopener" class="btn-primary mt-auto w-full">
-                {t.support.reportBtn}
-              </a>
-            </div>
-            <div class="flex flex-col p-5 bg-gray-50 dark:bg-gray-800/60 border border-gray-200 dark:border-gray-700 rounded-2xl">
-              <h3 class="text-lg font-semibold mb-2">{t.support.githubTitle}</h3>
-              <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">{t.support.githubDesc}</p>
-              <a href={siteStats.links.github} target="_blank" rel="noopener" class="btn-secondary mt-auto w-full">
-                {t.support.githubBtn}
-              </a>
-            </div>
-            <div class="flex flex-col p-5 bg-gray-50 dark:bg-gray-800/60 border border-gray-200 dark:border-gray-700 rounded-2xl">
-              <h3 class="text-lg font-semibold mb-2">{t.support.communityTitle}</h3>
-              <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">{t.support.communityDesc}</p>
-              <div class="flex flex-wrap gap-3 mt-auto">
-                <CommunityLinks />
-              </div>
-            </div>
+          <p class="text-gray-700 dark:text-gray-300 mb-6">{p.contactPrompt}</p>
+          <div class="flex flex-wrap gap-3">
+            <a href={localePath(lang, "/contact/")} class="btn-primary">{t.support.contactBtn}</a>
+            <a href={`${localePath(lang, "/")}#support`} class="btn-secondary">{t.support.faqBtn}</a>
           </div>
         </section>
       </div>

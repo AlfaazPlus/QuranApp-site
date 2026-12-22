@@ -473,15 +473,10 @@
       }
     ],
     "helpTitle": "Daha Fazla Yardım?",
-    "helpSubtitle": "Bize ulaşın:",
-    "reportTitle": "Sorun Bildir",
-    "reportDesc": "Bir hata mı buldunuz?",
-    "reportBtn": "Hata Bildir",
-    "githubTitle": "GitHub Deposu",
-    "githubDesc": "Kaynak kodu inceleyin.",
-    "githubBtn": "GitHub'ı Ziyaret Et",
-    "communityTitle": "Topluluk",
-    "communityDesc": "Discord, Matrix veya Telegram'daki topluluğumuza katılın."
+    "helpSubtitle": "Her ayar için adım adım yardıma göz atın ya da hata bildirmek, özellik istemek veya çeviri hatası bildirmek için ekiple iletişime geçin.",
+    "helpBtn": "Yardıma göz at",
+    "contactBtn": "Bize ulaşın",
+    "faqBtn": "SSS'yi oku"
   },
   "privacy": {
     "title": "Gizlilik Politikası",
@@ -541,7 +536,6 @@
     "languagesLabel": "Diller:",
     "copyright": "QuranApp – AlfaazPlus. Tüm hakları saklıdır.",
     "privacy": "Gizlilik Politikası",
-    "support": "Destek",
     "guides": "Rehberler",
     "allGuides": "Tüm rehberler"
   },
@@ -1368,7 +1362,66 @@
         "audioRecitations": "Ses ve Tilavetler",
         "sharingWidgets": "Paylaşım ve Widget",
         "dataAdvanced": "Depolama ve Veri"
-      }
+      },
+      "contactPrompt": "Aradığınız yanıtı bulamadınız mı? Hata bildirmek, özellik istemek veya ayet ya da çeviri hatası bildirmek için ekiple iletişime geçin."
+    },
+    "contact": {
+      "title": "QuranApp İletişim | Hata Bildir ve Özellik İste",
+      "description": "QuranApp ekibine ulaşın: hata bildirin, özellik isteyin, ayet veya çeviri hatası bildirin, Discord, Matrix, Telegram'da sohbet edin ya da e-posta gönderin.",
+      "breadcrumb": "İletişim",
+      "h1": "İletişim",
+      "keywords": "QuranApp iletişim, QuranApp destek, QuranApp hata bildir, QuranApp özellik isteği, QuranApp çeviri hatası",
+      "channelsTitle": "Bir kanal seçin",
+      "bug": {
+        "title": "Hata bildir",
+        "desc": "Uygulama çöküyor, yanlış bir şey gösteriyor ya da beklendiği gibi çalışmıyor mu? Sorunu yeniden oluşturma adımlarıyla birlikte GitHub'da bir hata raporu açın.",
+        "btn": "Hata bildir"
+      },
+      "feature": {
+        "title": "Özellik iste",
+        "desc": "QuranApp'i daha iyi yapacak bir fikriniz mi var? Başkalarının da tartışabilmesi için bir özellik isteğinde anlatın.",
+        "btn": "Özellik iste"
+      },
+      "verse": {
+        "title": "Ayet veya çeviri hatası bildir",
+        "desc": "Arapça metinde, bir çeviride veya tefsirde hata mı fark ettiniz? Kaynağıyla karşılaştırılabilmesi için sure ve ayet numarasıyla bildirin.",
+        "btn": "Ayet bildir"
+      },
+      "community": {
+        "title": "Toplulukla sohbet edin",
+        "desc": "Discord, Matrix veya Telegram'da soru sorun, geri bildirim paylaşın ve diğer kullanıcılardan ve geliştiricilerden ipuçları alın."
+      },
+      "translate": {
+        "title": "Uygulamayı çevirin",
+        "desc": "QuranApp'in menülerini ve etiketlerini Weblate üzerinden kendi dilinize çevirmeye yardım edin. Kodlama bilgisi gerekmez.",
+        "btn": "Weblate'te çevir"
+      },
+      "email": {
+        "title": "E-posta gönderin",
+        "desc": "Gizlilik soruları, iş birlikleri veya herkese açık paylaşmak istemediğiniz konular için AlfaazPlus'a e-posta gönderin."
+      },
+      "githubNote": "Hata, özellik ve ayet bildirimleri GitHub üzerinden yapılır ve ücretsiz bir hesap gerektirir. Hesabınız yok mu? Topluluk sohbetlerine yazın veya e-posta gönderin.",
+      "tipsTitle": "Hata bildirmeden önce",
+      "tips": [
+        {
+          "text": "QuranApp'i en son sürüme güncelleyin. Sorun zaten düzeltilmiş olabilir."
+        },
+        {
+          "text": "Daha önce bildirilip bildirilmediğini kontrol edin:",
+          "linkText": "GitHub'daki açık kayıtlar",
+          "link": "githubIssues"
+        },
+        {
+          "text": "Uygulama çöktüyse hata günlüğünü kopyalayıp raporunuza ekleyin:",
+          "linkText": "uygulama günlükleri nasıl görüntülenir",
+          "link": "/help/#app-logs"
+        },
+        {
+          "text": "Android sürümünüzü, telefon modelinizi ve soruna yol açan adımları belirtin."
+        }
+      ],
+      "selfHelpTitle": "Nasıl yapılır adımları mı arıyorsunuz?",
+      "selfHelpDesc": "Ayarlar, indirmeler ve özellikler hakkındaki sorular genellikle Yardım sayfasında ve SSS'de daha hızlı yanıtlanır."
     }
   }
 }

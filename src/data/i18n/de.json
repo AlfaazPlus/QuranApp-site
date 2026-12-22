@@ -473,15 +473,10 @@
       }
     ],
     "helpTitle": "Weitere Hilfe benötigt?",
-    "helpSubtitle": "Erreichen Sie uns über:",
-    "reportTitle": "Problem melden",
-    "reportDesc": "Fehler gefunden? Melden Sie ihn uns.",
-    "reportBtn": "Fehler melden",
-    "githubTitle": "GitHub-Repository",
-    "githubDesc": "Quellcode ansehen oder mitwirken.",
-    "githubBtn": "GitHub besuchen",
-    "communityTitle": "Community",
-    "communityDesc": "Treten Sie unserer Community auf Discord, Matrix oder Telegram bei."
+    "helpSubtitle": "Durchsuchen Sie die Schritt-für-Schritt-Hilfe zu jeder Einstellung oder kontaktieren Sie das Team, um Fehler zu melden oder Funktionen vorzuschlagen.",
+    "helpBtn": "Zur Hilfe",
+    "contactBtn": "Kontakt aufnehmen",
+    "faqBtn": "FAQ lesen"
   },
   "privacy": {
     "title": "Datenschutzerklärung",
@@ -541,7 +536,6 @@
     "languagesLabel": "Sprachen:",
     "copyright": "QuranApp von AlfaazPlus. Alle Rechte vorbehalten.",
     "privacy": "Datenschutz",
-    "support": "Hilfe",
     "guides": "Ratgeber",
     "allGuides": "Alle Ratgeber"
   },
@@ -1368,7 +1362,66 @@
         "audioRecitations": "Audio & Rezitationen",
         "sharingWidgets": "Teilen & Widgets",
         "dataAdvanced": "Speicher & Daten"
-      }
+      },
+      "contactPrompt": "Keine Antwort gefunden? Kontaktieren Sie das Team, um einen Fehler zu melden, eine Funktion vorzuschlagen oder einen Vers- oder Übersetzungsfehler zu melden."
+    },
+    "contact": {
+      "title": "QuranApp kontaktieren | Fehler melden & Ideen vorschlagen",
+      "description": "Kontaktieren Sie das QuranApp-Team: Fehler melden, Funktionen vorschlagen, Vers- oder Übersetzungsfehler melden, über Discord, Matrix, Telegram oder E-Mail.",
+      "breadcrumb": "Kontakt",
+      "h1": "Kontakt",
+      "keywords": "QuranApp Kontakt, QuranApp Support, QuranApp Fehler melden, QuranApp Funktionswunsch, QuranApp Übersetzungsfehler",
+      "channelsTitle": "Kanal auswählen",
+      "bug": {
+        "title": "Fehler melden",
+        "desc": "Die App stürzt ab, zeigt etwas Falsches an oder funktioniert nicht wie erwartet? Erstellen Sie auf GitHub einen Fehlerbericht mit den Schritten, um das Problem nachzustellen.",
+        "btn": "Fehler melden"
+      },
+      "feature": {
+        "title": "Funktion vorschlagen",
+        "desc": "Sie haben eine Idee, die QuranApp besser macht? Beschreiben Sie sie in einem Funktionswunsch, damit andere mitdiskutieren können.",
+        "btn": "Funktion vorschlagen"
+      },
+      "verse": {
+        "title": "Vers- oder Übersetzungsfehler melden",
+        "desc": "Ihnen ist ein Fehler im arabischen Text, in einer Übersetzung oder einem Tafsir aufgefallen? Melden Sie ihn mit Sure und Versnummer, damit er mit der Quelle abgeglichen werden kann.",
+        "btn": "Vers melden"
+      },
+      "community": {
+        "title": "Mit der Community chatten",
+        "desc": "Stellen Sie Fragen, teilen Sie Feedback und erhalten Sie Tipps von anderen Nutzern und den Entwicklern auf Discord, Matrix oder Telegram."
+      },
+      "translate": {
+        "title": "App übersetzen",
+        "desc": "Helfen Sie auf Weblate, die Menüs und Beschriftungen von QuranApp in Ihre Sprache zu übersetzen. Programmierkenntnisse sind nicht nötig.",
+        "btn": "Auf Weblate übersetzen"
+      },
+      "email": {
+        "title": "E-Mail senden",
+        "desc": "Für Datenschutzfragen, Partnerschaften oder alles, was Sie nicht öffentlich posten möchten, schreiben Sie AlfaazPlus eine E-Mail."
+      },
+      "githubNote": "Fehler-, Funktions- und Versmeldungen laufen über GitHub und erfordern ein kostenloses Konto. Kein Konto? Schreiben Sie in den Community-Chats oder senden Sie eine E-Mail.",
+      "tipsTitle": "Bevor Sie einen Fehler melden",
+      "tips": [
+        {
+          "text": "Aktualisieren Sie QuranApp auf die neueste Version. Das Problem ist vielleicht schon behoben."
+        },
+        {
+          "text": "Prüfen Sie, ob es bereits gemeldet wurde:",
+          "linkText": "offene Issues auf GitHub",
+          "link": "githubIssues"
+        },
+        {
+          "text": "Ist die App abgestürzt, kopieren Sie das Fehlerprotokoll und hängen Sie es an Ihre Meldung an:",
+          "linkText": "App-Protokolle anzeigen",
+          "link": "/help/#app-logs"
+        },
+        {
+          "text": "Nennen Sie Ihre Android-Version, Ihr Gerätemodell und die Schritte, die zum Problem führen."
+        }
+      ],
+      "selfHelpTitle": "Suchen Sie eine Anleitung?",
+      "selfHelpDesc": "Fragen zu Einstellungen, Downloads und Funktionen werden in der Hilfe und den FAQ meist schneller beantwortet."
     }
   }
 }

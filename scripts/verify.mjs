@@ -87,7 +87,7 @@ if (!fs.existsSync(distDir)) {
   const notFoundPath = path.join(distDir, "404.html");
   const htmlFiles = walkHtml(distDir).filter((f) => f !== notFoundPath);
   const expectedGuidePages = Object.values(guides).reduce((sum, g) => sum + guideLocalesOf(g).length, 0);
-  const expectedTotalPages = 7 * 7 + expectedGuidePages; // 7 core pages × 7 locales + guides
+  const expectedTotalPages = 8 * 7 + expectedGuidePages; // 8 core pages × 7 locales + guides
   if (htmlFiles.length !== expectedTotalPages) {
     errors.push(`Expected ${expectedTotalPages} built HTML pages, found ${htmlFiles.length}`);
   }
