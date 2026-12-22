@@ -1,0 +1,115 @@
+---
+title: "Pasang QuranApp via Repo F-Droid Resmi & APK | QuranApp"
+description: "Tambahkan repo F-Droid resmi AlfaazPlus untuk pembaruan otomatis, atau pasang lewat Obtainium dan APK GitHub. Lengkap dengan URL, sidik jari, dan tips."
+keywords: "aplikasi quran f-droid, repo fdroid resmi quranapp, download apk quranapp, obtainium quranapp, pasang quran app tanpa google play, aplikasi quran grapheneos"
+breadcrumb: "F-Droid & APK"
+h1: "Pasang QuranApp lewat F-Droid, Obtainium, atau APK Langsung"
+summary: "QuranApp mengelola repositori F-Droid resmi sendiri di AlfaazPlus—jadi Anda bisa menerima pembaruan otomatis langsung dari kami tanpa bergantung pada Google Play maupun indeks pihak ketiga. Untuk pemasangan satu ketuk dan tombol salin cepat, buka halaman Unduh utama. Di bawah ini adalah panduan lengkap berisi detail repo, Obtainium, APK GitHub langsung, serta cara pindah dari Google Play dengan aman."
+takeaways:
+  - "Repositori F-Droid resmi AlfaazPlus sudah aktif dengan pembaruan otomatis langsung di F-Droid, Droid-ify, dan Neo Store."
+  - "Buka halaman Unduh utama untuk tombol 'Tambah ke F-Droid' satu ketuk dan tombol salin cepat."
+  - "APK langsung, Obtainium, IzzyOnDroid, dan repo F-Droid resmi kami memakai tanda tangan digital yang sama—bisa berpindah tanpa mencopot aplikasi."
+  - "Tidak butuh Google Play Services; semua fitur berjalan lancar di Android tanpa layanan Google."
+faqs:
+  - q: "Apa URL repositori F-Droid resmi QuranApp?"
+    a: "URL-nya adalah {fdroidRepoUrl}, dengan sidik jari SHA-256 {fdroidFingerprint}. Anda bisa menambahkannya dalam satu ketuk dari halaman Unduh."
+  - q: "Metode mana yang paling cocok jika saya tidak memakai Google Play?"
+    a: "Repositori F-Droid resmi AlfaazPlus adalah cara termudah untuk mendapat pembaruan otomatis langsung di F-Droid, Droid-ify, atau Neo Store. Obtainium juga pilihan bagus jika Anda lebih suka memantau GitHub Releases secara langsung."
+  - q: "Bisakah saya berpindah antara APK langsung, Obtainium, dan F-Droid tanpa mencopot aplikasi?"
+    a: "Ya. APK GitHub langsung, Obtainium, IzzyOnDroid, dan repositori F-Droid resmi kami semuanya memakai tanda tangan digital yang sama. Hanya saat pindah dari Google Play Anda perlu mencadangkan data, mencopot aplikasi, memasang dari sumber baru, lalu memulihkan cadangan."
+  - q: "Kenapa Android menampilkan 'Aplikasi tidak terpasang' saat pindah dari Google Play?"
+    a: "Google Play menandatangani aplikasinya dengan kunci yang berbeda. Ekspor cadangan di QuranApp terlebih dahulu, copot versi Play Store, pasang dari sumber baru, lalu impor kembali file cadangan tersebut."
+  - q: "Apakah saya masih butuh IzzyOnDroid?"
+    a: "Tidak. Repositori F-Droid kami sendiri sudah memberi pembaruan langsung dari AlfaazPlus. IzzyOnDroid tetap tersedia sebagai cermin (mirror) jika Anda sudah memakainya."
+  - q: "Apakah QuranApp berjalan di GrapheneOS, CalyxOS, atau LineageOS?"
+    a: "Ya. Membaca, unduhan offline, pemutar audio, penanda, catatan, dan cadangan semuanya berfungsi tanpa Google Play Services."
+---
+
+<Callout>
+
+**Cara tercepat memasang:** Buka <Link href="/download/#fdroid">halaman Unduh</Link> untuk tombol **Tambah ke F-Droid** satu ketuk, tombol salin URL repositori dan sidik jari, serta panduan bertab untuk setiap metode pemasangan.
+
+</Callout>
+
+## Perbandingan semua opsi pemasangan
+
+Setiap opsi resmi memberikan aplikasi yang persis sama: gratis, bebas iklan, dan open source ({license}).
+
+| Metode | Pembaruan otomatis? | Jalan tanpa Google Play? | Paling cocok untuk |
+| --- | --- | --- | --- |
+| **Repo F-Droid Resmi** | Ya (via klien F-Droid) | Ya | Pengguna F-Droid, Droid-ify & Neo Store |
+| **Obtainium** | Ya | Ya | Memantau GitHub Releases secara langsung |
+| **APK Langsung (GitHub)** | Manual | Ya | Pasang sekali tanpa toko aplikasi |
+| **Google Play** | Ya | Tidak | Ponsel Android pada umumnya |
+| **IzzyOnDroid** | Ya (via klien F-Droid) | Ya | Cermin bagi yang sudah mengaktifkannya |
+
+<Screenshot src="/images/screenshots/ss5.webp" alt="Tampilan navigasi QuranApp dengan tab Surah, Juz, Hizb, dan Favorit" caption="Semua fitur berjalan lokal tanpa Google Play Services atau akun." />
+
+## 1. Repositori F-Droid resmi AlfaazPlus
+
+Repositori kami sendiri mengirimkan build bertanda tangan langsung dari AlfaazPlus—tanpa menunggu cermin pihak ketiga.
+
+- **URL Repositori:** `{fdroidRepoUrl}`
+- **Sidik jari SHA-256:** `{fdroidFingerprint}`
+
+Anda juga dapat membuka <Link to="fdroidSite">halaman repo F-Droid resmi AlfaazPlus</Link> secara langsung.
+
+<Steps>
+  <Step title="Buka klien F-Droid Anda">Di Android, ketuk **Tambah ke F-Droid** di <Link href="/download/#fdroid">halaman Unduh</Link> untuk membuka F-Droid, Droid-ify, atau Neo Store secara otomatis—atau buka **Pengaturan → Repositori → +** di klien Anda.</Step>
+  <Step title="Tempel URL dan cek sidik jari">Masukkan `{fdroidRepoUrl}` dan pastikan sidik jari SHA-256 cocok dengan `{fdroidFingerprint}`.</Step>
+  <Step title="Simpan dan segarkan">Sinkronkan daftar repositori hingga katalog AlfaazPlus muncul.</Step>
+  <Step title="Pasang QuranApp">Cari **QuranApp** oleh **AlfaazPlus**, lalu ketuk **Pasang**. Pembaruan akan datang otomatis bersama aplikasi F-Droid Anda yang lain.</Step>
+</Steps>
+
+## 2. Obtainium (pembaruan otomatis dari GitHub)
+
+Jika Anda lebih suka mengambil rilis langsung dari GitHub tanpa menambahkan repo F-Droid, **Obtainium** memeriksa pembaruan secara otomatis.
+
+<Steps>
+  <Step title="Pasang Obtainium">Unduh Obtainium dari halaman resmi GitHub-nya jika belum terpasang.</Step>
+  <Step title="Tambahkan repo QuranApp">Ketuk **Add App**, lalu tempel URL <Link to="github">repositori resmi QuranApp di GitHub</Link> (salin cepat dari <Link href="/download/#obtainium">Unduh → Obtainium</Link>).</Step>
+  <Step title="Simpan dan pasang">Biarkan pengaturan bawaan, ketuk **Add**, lalu pasang rilis terbaru. Obtainium akan memberi tahu setiap kali ada versi baru.</Step>
+</Steps>
+
+## 3. APK langsung dari GitHub Releases
+
+Untuk pemasangan sekali yang praktis, unduh APK resmi bertanda tangan langsung dari <Link to="githubReleases">GitHub Releases</Link> (atau buka <Link href="/download/#apk">Unduh → APK Langsung</Link>).
+
+<Steps>
+  <Step title="Unduh file .apk terbaru">Buka rilis terbaru dan ketuk file `.apk` di bagian **Assets**.</Step>
+  <Step title="Izinkan pemasangan sekali saja">Jika Android meminta, izinkan *Pasang aplikasi tidak dikenal* untuk browser atau pengelola file Anda (izin bisa langsung dimatikan kembali setelah selesai).</Step>
+  <Step title="Pasang dan buka">Ketuk **Pasang**. Teks Arab dan terjemahan awal langsung siap dibaca secara offline.</Step>
+</Steps>
+
+Gunakan hanya repositori resmi `AlfaazPlus/QuranApp`—hindari situs cermin APK sembarangan yang sering membagikan file lawas atau mengemas ulang aplikasi dengan iklan.
+
+## IzzyOnDroid
+
+Jika IzzyOnDroid sudah aktif di F-Droid, Droid-ify, atau Neo Store Anda, QuranApp juga tetap dicerminkan di sana (<Link to="izzyOnDroid">halaman IzzyOnDroid</Link>). Untuk pembaruan langsung dari AlfaazPlus, repositori F-Droid kami sendiri di atas adalah pilihan yang lebih baik.
+
+## Pindah sumber pemasangan tanpa kehilangan data
+
+- **APK langsung, Obtainium, IzzyOnDroid, dan repo F-Droid resmi kami** semuanya memakai **tanda tangan digital yang sama**. Anda bisa berpindah bebas di antara keempat sumber tersebut tanpa mencopot aplikasi—penanda, catatan, dan terjemahan unduhan Anda tetap utuh.
+- **Pindah dari Google Play** memerlukan pemasangan ulang singkat karena Google Play memakai tanda tangan digital sendiri:
+
+<Steps>
+  <Step title="Ekspor cadangan Anda">Buka menu di QuranApp lalu masuk ke <Link href="/help/#backup-export">Ekspor & Impor</Link>. Simpan file cadangan ke folder Downloads atau Documents.</Step>
+  <Step title="Copot versi Play Store">Hapus versi QuranApp dari Google Play yang sudah terpasang.</Step>
+  <Step title="Pasang dari sumber baru">Gunakan <Link href="/download/#fdroid">repo F-Droid resmi kami</Link>, Obtainium, atau APK GitHub langsung.</Step>
+  <Step title="Impor cadangan Anda">Buka kembali **Ekspor & Impor** dan pilih file yang tadi disimpan. Semua data Anda akan langsung kembali.</Step>
+</Steps>
+
+## Masalah umum & solusi
+
+| Kendala | Penyebab | Solusi |
+| --- | --- | --- |
+| **"Aplikasi tidak terpasang"** | Pindah dari Google Play (tanda tangan berbeda) atau ruang penyimpanan penuh | Cadangkan data, copot versi Play Store, lalu pasang |
+| **Unduhan macet atau gagal** | VPN, firewall, atau penyedia internet memblokir server bawaan | Pengaturan → Pengaturan Lainnya → Pengaturan lanjutan → ganti <Link href="/help/#download-source">Sumber unduhan materi</Link> |
+| **Repo gagal sinkron di F-Droid** | Salah ketik URL atau sidik jari | Salin keduanya langsung dari <Link href="/download/#fdroid">halaman Unduh</Link> |
+| **Tidak ada notifikasi pembaruan** | Memakai APK GitHub manual | Beralih ke repo F-Droid resmi kami atau Obtainium |
+
+## Periksa sendiri kode sumbernya
+
+QuranApp sepenuhnya open source di bawah lisensi <Link to="githubLicense">{license}</Link>. Periksa kodenya, laporkan kendala di <Link to="githubIssues">GitHub Issues</Link>, atau baca <Link href="/open-source-quran-app/">panduan open source</Link> dan <Link href="/ad-free-quran-app/">panduan bebas iklan</Link> kami.
+
+<FeatureCheck />

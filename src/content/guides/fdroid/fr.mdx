@@ -1,0 +1,115 @@
+---
+title: "Installer QuranApp : dépôt F-Droid officiel & APK | QuranApp"
+description: "Ajoutez le dépôt F-Droid officiel d'AlfaazPlus pour les mises à jour auto, ou installez via Obtainium ou APK GitHub. URL, empreinte et astuces."
+keywords: "application coran fdroid, dépôt fdroid officiel quranapp, télécharger apk quranapp, obtainium quranapp, installer coran sans google play, grapheneos coran"
+breadcrumb: "F-Droid & APK"
+h1: "Installer QuranApp via F-Droid, Obtainium ou APK direct"
+summary: "QuranApp dispose de son propre dépôt F-Droid officiel chez AlfaazPlus : vous recevez ainsi les mises à jour automatiques directement de notre part, sans passer par Google Play ni par un index tiers. Pour l'ajout en un clic et les boutons de copie, rendez-vous sur la page Télécharger. Vous trouverez ci-dessous le guide complet : infos du dépôt, Obtainium, APK GitHub direct et migration sûre depuis Google Play."
+takeaways:
+  - "Le dépôt F-Droid officiel d'AlfaazPlus est en ligne avec des mises à jour automatiques directes dans F-Droid, Droid-ify et Neo Store."
+  - "Passez par la page Télécharger pour le bouton « Ajouter à F-Droid » en un clic et la copie rapide."
+  - "APK direct, Obtainium, IzzyOnDroid et notre dépôt F-Droid officiel partagent la même clé de signature : vous pouvez passer de l'un à l'autre sans désinstaller."
+  - "Aucun besoin des services Google Play : toutes les fonctions marchent sur Android dégooglisé."
+faqs:
+  - q: "Quelle est l'URL du dépôt F-Droid officiel de QuranApp ?"
+    a: "Il s'agit de {fdroidRepoUrl}, avec l'empreinte SHA-256 {fdroidFingerprint}. Vous pouvez l'ajouter en un clic depuis la page Télécharger."
+  - q: "Quelle méthode privilégier sans Google Play ?"
+    a: "Le dépôt F-Droid officiel d'AlfaazPlus est la solution la plus simple pour obtenir les mises à jour automatiques directes dans F-Droid, Droid-ify ou Neo Store. Obtainium est aussi un excellent choix si vous préférez suivre GitHub Releases directement."
+  - q: "Puis-je passer d'un APK direct à Obtainium ou F-Droid sans désinstaller ?"
+    a: "Oui. L'APK GitHub direct, Obtainium, IzzyOnDroid et notre dépôt F-Droid officiel utilisent tous la même clé de signature. Seul le passage depuis Google Play impose de sauvegarder, désinstaller, installer depuis la nouvelle source, puis restaurer."
+  - q: "Pourquoi Android affiche-t-il « Application non installée » en quittant Google Play ?"
+    a: "Google Play signe ses versions séparément. Exportez d'abord votre sauvegarde dans QuranApp, désinstallez la copie du Play Store, installez depuis votre nouvelle source, puis importez le fichier de sauvegarde."
+  - q: "Ai-je encore besoin d'IzzyOnDroid ?"
+    a: "Non. Notre propre dépôt F-Droid fournit les mises à jour directement depuis AlfaazPlus. IzzyOnDroid reste simplement disponible comme miroir si vous l'utilisez déjà."
+  - q: "QuranApp fonctionne-t-elle sur GrapheneOS, CalyxOS ou LineageOS ?"
+    a: "Oui. La lecture, les téléchargements hors ligne, l'audio, les signets, les notes et les sauvegardes fonctionnent tous sans les services Google Play."
+---
+
+<Callout>
+
+**La façon la plus rapide d'installer :** ouvrez la <Link href="/download/#fdroid">page Télécharger</Link> pour profiter du bouton **Ajouter à F-Droid** en un clic, des boutons de copie pour l'URL et l'empreinte du dépôt, et des guides par onglet pour chaque option.
+
+</Callout>
+
+## Comparatif des méthodes d'installation
+
+Chaque option officielle vous donne exactement la même application gratuite, sans publicité et open source ({license}).
+
+| Méthode | Mises à jour auto ? | Sans Google Play ? | Idéal pour |
+| --- | --- | --- | --- |
+| **Dépôt F-Droid officiel** | Oui (via le client F-Droid) | Oui | Utilisateurs de F-Droid, Droid-ify et Neo Store |
+| **Obtainium** | Oui | Oui | Suivre GitHub Releases directement |
+| **APK direct (GitHub)** | Manuelles | Oui | Installation ponctuelle sans boutique d'applis |
+| **Google Play** | Oui | Non | Téléphones Android classiques |
+| **IzzyOnDroid** | Oui (via le client F-Droid) | Oui | Miroir pour ceux qui l'ont déjà activé |
+
+<Screenshot src="/images/screenshots/ss5.webp" alt="Vue de navigation de QuranApp avec les onglets Sourate, Juz, Hizb et Favoris" caption="Tout fonctionne en local, sans services Google Play ni compte." />
+
+## 1. Dépôt F-Droid officiel d'AlfaazPlus
+
+Notre propre dépôt livre des versions signées directement depuis AlfaazPlus, sans attendre la synchronisation d'un miroir tiers.
+
+- **URL du dépôt :** `{fdroidRepoUrl}`
+- **Empreinte SHA-256 :** `{fdroidFingerprint}`
+
+Vous pouvez aussi parcourir directement la <Link to="fdroidSite">page du dépôt F-Droid officiel d'AlfaazPlus</Link>.
+
+<Steps>
+  <Step title="Ouvrir votre client F-Droid">Sur Android, touchez **Ajouter à F-Droid** sur la <Link href="/download/#fdroid">page Télécharger</Link> pour ouvrir F-Droid, Droid-ify ou Neo Store automatiquement — ou allez dans **Paramètres → Dépôts → +** dans votre client.</Step>
+  <Step title="Coller l'URL et vérifier l'empreinte">Saisissez `{fdroidRepoUrl}` et vérifiez que l'empreinte SHA-256 correspond bien à `{fdroidFingerprint}`.</Step>
+  <Step title="Enregistrer et actualiser">Synchronisez vos dépôts jusqu'à ce que le catalogue AlfaazPlus apparaisse.</Step>
+  <Step title="Installer QuranApp">Recherchez **QuranApp** par **AlfaazPlus** et touchez **Installer**. Les mises à jour arrivent ensuite automatiquement avec vos autres applis F-Droid.</Step>
+</Steps>
+
+## 2. Obtainium (mises à jour auto depuis GitHub)
+
+Si vous préférez récupérer les versions directement depuis GitHub sans ajouter de dépôt F-Droid, **Obtainium** vérifie les mises à jour automatiquement.
+
+<Steps>
+  <Step title="Installer Obtainium">Récupérez Obtainium sur sa page GitHub officielle si vous ne l'avez pas encore.</Step>
+  <Step title="Ajouter le dépôt QuranApp">Touchez **Add App** et collez l'URL du <Link to="github">dépôt GitHub officiel de QuranApp</Link> (facile à copier depuis <Link href="/download/#obtainium">Télécharger → Obtainium</Link>).</Step>
+  <Step title="Enregistrer et installer">Gardez les réglages par défaut, touchez **Add** et installez la dernière version. Obtainium vous prévient dès qu'une mise à jour sort.</Step>
+</Steps>
+
+## 3. APK direct depuis GitHub Releases
+
+Pour une installation ponctuelle toute simple, téléchargez le dernier APK signé directement depuis <Link to="githubReleases">GitHub Releases</Link> (ou passez par <Link href="/download/#apk">Télécharger → APK direct</Link>).
+
+<Steps>
+  <Step title="Télécharger le dernier .apk">Ouvrez la dernière version et touchez le fichier `.apk` dans la section **Assets**.</Step>
+  <Step title="Autoriser l'installation une fois">Si Android le demande, autorisez *Installer des applications inconnues* pour votre navigateur ou gestionnaire de fichiers (vous pourrez le désactiver juste après).</Step>
+  <Step title="Installer et ouvrir">Touchez **Installer**. Le texte arabe et les traductions de départ fonctionnent immédiatement hors ligne.</Step>
+</Steps>
+
+Tenez-vous-en au dépôt officiel `AlfaazPlus/QuranApp` : évitez les sites miroirs d'APK aléatoires qui proposent des fichiers obsolètes ou reconditionnent des applis avec de la publicité.
+
+## IzzyOnDroid
+
+Si IzzyOnDroid est déjà activé dans votre F-Droid, Droid-ify ou Neo Store, QuranApp y reste aussi disponible en miroir (<Link to="izzyOnDroid">fiche IzzyOnDroid</Link>). Pour recevoir les mises à jour directement d'AlfaazPlus, notre propre dépôt F-Droid ci-dessus reste le meilleur choix.
+
+## Changer de source sans perdre vos données
+
+- **L'APK direct, Obtainium, IzzyOnDroid et notre dépôt F-Droid officiel** partagent tous la **même clé de signature**. Vous pouvez passer librement de l'un à l'autre sans désinstaller : vos signets, notes et traductions téléchargées restent intacts.
+- **Passer depuis Google Play** demande une réinstallation rapide, car Google Play utilise sa propre clé de signature :
+
+<Steps>
+  <Step title="Exporter votre sauvegarde">Ouvrez le menu dans QuranApp et allez dans <Link href="/help/#backup-export">Exporter & Importer</Link>. Enregistrez le fichier de sauvegarde dans Téléchargements ou Documents.</Step>
+  <Step title="Désinstaller la copie Play Store">Supprimez la version Google Play déjà installée.</Step>
+  <Step title="Installer depuis la nouvelle source">Utilisez notre <Link href="/download/#fdroid">dépôt F-Droid officiel</Link>, Obtainium ou l'APK GitHub direct.</Step>
+  <Step title="Importer votre sauvegarde">Rouvrez **Exporter & Importer** et choisissez le fichier sauvegardé. Tout revient immédiatement.</Step>
+</Steps>
+
+## Dépannage courant
+
+| Problème | Cause | Solution |
+| --- | --- | --- |
+| **« Application non installée »** | Migration depuis Google Play (clé de signature différente) ou espace insuffisant | Sauvegardez, désinstallez la copie Play Store, puis installez |
+| **Téléchargements bloqués ou en échec** | Un VPN, un pare-feu ou votre FAI bloque le serveur par défaut | Paramètres → Autres paramètres → Paramètres avancés → changer la <Link href="/help/#download-source">source de téléchargement des ressources</Link> |
+| **Le dépôt ne se synchronise pas dans F-Droid** | Faute de frappe dans l'URL ou l'empreinte | Copiez les deux directement depuis la <Link href="/download/#fdroid">page Télécharger</Link> |
+| **Aucune notification de mise à jour** | Utilisation d'APK GitHub manuels | Passez à notre dépôt F-Droid officiel ou à Obtainium |
+
+## Vérifier le code source vous-même
+
+QuranApp est open source sous licence <Link to="githubLicense">{license}</Link>. Consultez le code, signalez un souci sur <Link to="githubIssues">GitHub Issues</Link>, ou lisez nos guides <Link href="/open-source-quran-app/">open source</Link> et <Link href="/ad-free-quran-app/">sans pub</Link>.
+
+<FeatureCheck />

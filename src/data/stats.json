@@ -16,9 +16,13 @@
   "ratingValue": 4.8,
   "bestRating": 5,
   "ratingCount": 288,
+  "fdroidRepoUrl": "https://fdroid.alfaazplus.com/repo",
+  "fdroidFingerprint": "83 90 B6 C8 8B 36 B6 8D 37 7E 93 11 52 D8 C5 14 C5 74 61 99 8D 1B DA AC 76 D7 CF F9 0B D4 3F 1C",
   "baseUrl": "https://quran.alfaazplus.com",
   "links": {
     "playStore": "https://play.google.com/store/apps/details?id=com.quranapp.android",
+    "fdroidSite": "https://fdroid.alfaazplus.com/",
+    "fdroidRepo": "https://fdroid.alfaazplus.com/repo",
     "izzyOnDroid": "https://apt.izzysoft.de/fdroid/index/apk/com.quranapp.android",
     "github": "https://github.com/AlfaazPlus/QuranApp",
     "githubReleases": "https://github.com/AlfaazPlus/QuranApp/releases/latest",

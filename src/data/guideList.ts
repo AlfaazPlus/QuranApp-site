@@ -4,6 +4,30 @@ import { interpolate } from "./i18n";
 
 export type GuideKey = keyof typeof guides;
 
+interface GuideMeta {
+  path: string;
+  image: string;
+  imageWidth: number;
+  imageHeight: number;
+  published: string;
+  updated: string;
+  related?: GuideKey[];
+  locales?: string[];
+}
+
+const guideMetaMap = guides as Record<GuideKey, GuideMeta>;
+const allGuideLocaleCodes = ["en", "ar", "fr", "id", "ur", "de", "tr"];
+
+/** Locales where a given guide is published. Defaults to all 7 locales. */
+export function guideLocales(key: GuideKey): string[] {
+  return guideMetaMap[key].locales ?? allGuideLocaleCodes;
+}
+
+/** Whether a guide exists in the given locale. */
+export function isGuideInLocale(key: GuideKey, lang: string): boolean {
+  return guideLocales(key).includes(lang);
+}
+
 export interface GuideSummary {
   key: GuideKey;
   path: string;
@@ -13,6 +37,8 @@ export interface GuideSummary {
   published: string;
   updated: string;
   image: string;
+  imageWidth: number;
+  imageHeight: number;
   readMinutes: number;
 }
 
@@ -39,15 +65,17 @@ export const guideKeysByRecency = [...guideKeys].sort(
 );
 
 /** Route params for the guide pages: `path` "/offline-quran-app/" becomes slug "offline-quran-app". */
-export function guidePaths(): { key: GuideKey; slug: string }[] {
-  return guideKeys.map((key) => ({ key, slug: guides[key].path.replace(/^\/|\/$/g, "") }));
+export function guidePaths(lang?: string): { key: GuideKey; slug: string }[] {
+  return guideKeys
+    .filter((key) => !lang || isGuideInLocale(key, lang))
+    .map((key) => ({ key, slug: guideMetaMap[key].path.replace(/^\/|\/$/g, "") }));
 }
 
 async function guideSummary(key: GuideKey, lang: string): Promise<GuideSummary> {
   const entry = await getEntry("guides", `${key}/${lang}`);
   if (!entry) throw new Error(`Missing guide content: src/content/guides/${key}/${lang}.mdx`);
   const data = interpolate(entry.data);
-  const meta = guides[key];
+  const meta = guideMetaMap[key];
   return {
     key,
     path: meta.path,
@@ -57,11 +85,13 @@ async function guideSummary(key: GuideKey, lang: string): Promise<GuideSummary> 
     published: meta.published,
     updated: meta.updated,
     image: meta.image,
+    imageWidth: meta.imageWidth,
+    imageHeight: meta.imageHeight,
     readMinutes: readMinutesFor(data, entry.body),
   };
 }
 
-/** All guides for a locale, most recently updated first. */
+/** Guides available for a locale, most recently updated first. */
 export function listGuides(lang: string, keys: GuideKey[] = guideKeysByRecency): Promise<GuideSummary[]> {
-  return Promise.all(keys.map((key) => guideSummary(key, lang)));
+  return Promise.all(keys.filter((key) => isGuideInLocale(key, lang)).map((key) => guideSummary(key, lang)));
 }

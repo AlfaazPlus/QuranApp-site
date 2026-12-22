@@ -61,6 +61,24 @@ export default function trailingSlash() {
         for (const route of findPages(outDir).sort()) {
           rules.push(`${route} ${route}/ 301`, `${route}/index.html ${route}/ 301`);
         }
+
+        // Redirect non-target locale URLs for language-specific guides to that locale's home page.
+        const guidesPath = path.join(process.cwd(), "src/data/guides.json");
+        if (fs.existsSync(guidesPath)) {
+          const allLocales = ["en", "ar", "fr", "id", "ur", "de", "tr"];
+          const guides = JSON.parse(fs.readFileSync(guidesPath, "utf8"));
+          for (const g of Object.values(guides)) {
+            if (!Array.isArray(g.locales)) continue;
+            const slug = g.path.replace(/^\/|\/$/g, "");
+            for (const loc of allLocales) {
+              if (g.locales.includes(loc)) continue;
+              const prefix = loc === "en" ? "" : `/${loc}`;
+              const target = loc === "en" ? "/" : `/${loc}/`;
+              rules.push(`${prefix}/${slug} ${target} 301`, `${prefix}/${slug}/ ${target} 301`);
+            }
+          }
+        }
+
         fs.writeFileSync(file, existing + rules.join("\n") + "\n");
       },
     },

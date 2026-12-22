@@ -65,6 +65,7 @@
     "h1End": " privat lesen, hören und verstehen.",
     "subtitle": "Eine kostenlose Open-Source-App von AlfaazPlus ohne Werbung oder Tracking – mit {translations} Übersetzungen in {translationLanguages} Sprachen und {recitations} Rezitationen.",
     "play": "Google Play",
+    "fdroid": "F-Droid",
     "izzy": "IzzyOnDroid",
     "apk": "Direkte APK",
     "explore": "Funktionen entdecken",
@@ -546,11 +547,11 @@
   },
   "pages": {
     "download": {
-      "title": "QuranApp herunterladen – Android APK, Google Play & IzzyOnDroid",
-      "description": "QuranApp für Android über Google Play, IzzyOnDroid (F-Droid) oder GitHub APK laden. Kostenlos, Open Source ({license}), werbefrei.",
+      "title": "QuranApp herunterladen – Android APK, Google Play & F-Droid",
+      "description": "Lade QuranApp für Android über Google Play, das offizielle F-Droid-Repo, IzzyOnDroid, Obtainium oder APK herunter. Kostenlos & Open Source ({license}).",
       "breadcrumb": "Download",
       "h1": "QuranApp für Android herunterladen (APK, Play Store & F-Droid)",
-      "intro": "100 % kostenlos, Open Source ({license}) und werbefrei. Wählen Sie Ihre Quelle.",
+      "intro": "QuranApp von AlfaazPlus ist 100 % kostenlos, Open Source ({license}) und werbefrei. Wähle unten deine bevorzugte Quelle – jede Option liefert dieselbe App ohne Tracking.",
       "playDesc": "Empfohlen für automatische Updates auf Android.",
       "playBtn": "Aus Play Store installieren",
       "izzyDesc": "Verifiziertes Open-Source-Build für F-Droid.",
@@ -571,7 +572,58 @@
       "iosDesc": "Derzeit nur Android. Eine iOS-Version ist geplant.",
       "iosDonate": "iOS-Entwicklung unterstützen",
       "sunnahNote": "Auf der Suche nach Hadithen? Sieh dir ",
-      "keywords": "QuranApp herunterladen, Koran APK Android, Google Play Koran, IzzyOnDroid, F-Droid Koran"
+      "keywords": "QuranApp herunterladen, Koran APK Android, Google Play Koran, IzzyOnDroid, F-Droid Koran",
+      "fdroidTitle": "Offizielles F-Droid-Repo",
+      "fdroidDesc": "Füge das offizielle AlfaazPlus-Repository zu F-Droid, Droid-ify oder Neo Store für direkte automatische Updates hinzu.",
+      "fdroidBtn": "F-Droid-Repo hinzufügen",
+      "bestFdroid": "F-Droid-, Droid-ify- & Neo-Store-Nutzer",
+      "fdroidRepoLabel": "Repository-URL",
+      "fdroidFingerprintLabel": "SHA-256-Fingerabdruck",
+      "fdroidGuideLink": "Vollständige F-Droid- & APK-Anleitung",
+      "install": {
+        "tabsLabel": "Installationsmethoden",
+        "copy": "Kopieren",
+        "copied": "Kopiert",
+        "addToFdroid": "Zu F-Droid hinzufügen",
+        "openRepoPage": "Repo-Seite öffnen",
+        "switchNote": "Wechselst du von Google Play? Exportiere zuerst ein Backup, deinstalliere die Play-Store-Version, installiere aus der neuen Quelle und importiere dein Backup. Direkte APK, Obtainium, IzzyOnDroid und das offizielle F-Droid-Repo nutzen denselben Signaturschlüssel und lassen sich ohne Deinstallation wechseln.",
+        "obtainiumTitle": "Obtainium",
+        "obtainiumDesc": "Verfolge offizielle GitHub-Releases direkt und erhalte automatische Updates ganz ohne App Store.",
+        "obtainiumBtn": "GitHub-Repo öffnen",
+        "bestObtainium": "Direkte GitHub-Auto-Updates",
+        "repoUrlLabel": "Repository-URL",
+        "fingerprintLabel": "SHA-256-Fingerabdruck",
+        "stepsHeading": "So installierst du",
+        "steps": {
+          "play": [
+            "Tippe auf Im Play Store installieren, um den offiziellen QuranApp-Eintrag zu öffnen.",
+            "Tippe auf Installieren und warte, bis der Download abgeschlossen ist.",
+            "Updates werden automatisch über Google Play bereitgestellt."
+          ],
+          "fdroid": [
+            "Tippe unter Android auf Zu F-Droid hinzufügen — oder öffne Einstellungen → Repositories → + und füge die obige URL ein.",
+            "Prüfe, ob der SHA-256-Fingerabdruck übereinstimmt, speichere und aktualisiere deine Repositories.",
+            "Suche nach QuranApp von AlfaazPlus und tippe auf Installieren."
+          ],
+          "izzy": [
+            "Stelle sicher, dass das IzzyOnDroid-Repository in F-Droid, Droid-ify oder Neo Store aktiviert ist.",
+            "Tippe auf Bei IzzyOnDroid laden (oder suche in deinem Client nach QuranApp).",
+            "Tippe auf Installieren. Updates werden automatisch von GitHub Releases gespiegelt."
+          ],
+          "obtainium": [
+            "Installiere Obtainium von der offiziellen GitHub-Seite, falls noch nicht vorhanden.",
+            "Tippe auf Add App und füge die obige QuranApp-GitHub-URL ein.",
+            "Behalte die Standardeinstellungen bei und tippe auf Add und dann auf Install."
+          ],
+          "apk": [
+            "Tippe auf Neueste APK herunterladen, um die offiziellen GitHub Releases zu öffnen.",
+            "Lade die .apk-Datei unter Assets herunter und öffne sie.",
+            "Erlaube bei Bedarf Unbekannte Apps installieren für deinen Browser und tippe auf Installieren."
+          ]
+        },
+        "githubRepoLabel": "GitHub-Repository-URL",
+        "openReleases": "Release Notes ansehen"
+      }
     },
     "features": {
       "title": "QuranApp Funktionen – {translations} Übersetzungen, Tafsir & Offline",
@@ -608,7 +660,7 @@
         {
           "href": "/download/",
           "title": "Download & APK →",
-          "desc": "Google Play, IzzyOnDroid (F-Droid) & direkte APK."
+          "desc": "Google Play, offizielles F-Droid-Repo, IzzyOnDroid, Obtainium und direkte APK."
         }
       ],
       "keywords": "QuranApp Funktionen, Koran Übersetzungen, Tafsir, Offline-Koran, Dunkelmodus",
@@ -686,7 +738,7 @@
           },
           "noGooglePlay": {
             "title": "Installation ohne Google Play",
-            "desc": "Verfügbar über IzzyOnDroid (F-Droid-Client) und als direkte APK von GitHub.",
+            "desc": "Verfügbar über unser offizielles F-Droid-Repo, IzzyOnDroid, Obtainium und direkte GitHub-APK.",
             "keywords": "f-droid, apk, manuell installieren, ohne google, huawei"
           },
           "offline": {

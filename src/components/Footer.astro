@@ -6,7 +6,7 @@ import {
   siteStats,
   type LocaleData,
 } from "../data/i18n";
-import { guideKeysByRecency, listGuides } from "../data/guideList";
+import { guideKeysByRecency, isGuideInLocale, listGuides } from "../data/guideList";
 
 interface Props {
   t?: LocaleData;
@@ -20,7 +20,10 @@ const {
 } = Astro.props;
 
 const FOOTER_GUIDES = 4;
-const footerGuides = await listGuides(currentLang, guideKeysByRecency.slice(0, FOOTER_GUIDES));
+const footerGuides = await listGuides(
+  currentLang,
+  guideKeysByRecency.filter((key) => isGuideInLocale(key, currentLang)).slice(0, FOOTER_GUIDES),
+);
 const linkClass = "text-gray-600 dark:text-gray-400 hover:text-quran dark:hover:text-quran-300";
 const homeHref = localePath(currentLang, "/");
 const privacyHref = localePath(currentLang, "/privacy-policy/");
@@ -59,6 +62,12 @@ const supportHref = localePath(currentLang, "/help/");
             class="inline-flex items-center px-3 py-2 rounded-lg border border-gray-200 dark:border-gray-700 text-xs font-medium text-gray-700 dark:text-gray-300 hover:text-quran dark:hover:text-quran-300 hover:border-quran/40"
           >
             {t.hero.play}
+          </a>
+          <a
+            href={localePath(currentLang, "/download/#fdroid")}
+            class="inline-flex items-center px-3 py-2 rounded-lg border border-gray-200 dark:border-gray-700 text-xs font-medium text-gray-700 dark:text-gray-300 hover:text-quran dark:hover:text-quran-300 hover:border-quran/40"
+          >
+            {t.hero.fdroid}
           </a>
         </div>
       </div>

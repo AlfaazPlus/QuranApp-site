@@ -65,6 +65,7 @@
     "h1End": " Secara Privat.",
     "subtitle": "Aplikasi gratis, open source, dan ramah privasi oleh AlfaazPlus tanpa iklan atau pelacakan. Dilengkapi {translations} terjemahan dalam {translationLanguages} bahasa dan {recitations} murottal.",
     "play": "Google Play",
+    "fdroid": "F-Droid",
     "izzy": "IzzyOnDroid",
     "apk": "Unduh APK",
     "explore": "Jelajahi Fitur",
@@ -546,11 +547,11 @@
   },
   "pages": {
     "download": {
-      "title": "Unduh QuranApp – APK Android, Google Play & IzzyOnDroid",
-      "description": "Unduh QuranApp untuk Android melalui Google Play, IzzyOnDroid (F-Droid), atau APK GitHub. Gratis, open source ({license}), dan tanpa iklan.",
+      "title": "Unduh QuranApp – APK Android, Google Play & F-Droid",
+      "description": "Unduh QuranApp untuk Android lewat Google Play, repo F-Droid resmi kami, IzzyOnDroid, Obtainium, atau APK langsung. Gratis & open-source ({license}).",
       "breadcrumb": "Unduh",
       "h1": "Unduh QuranApp untuk Android (APK, Google Play & F-Droid)",
-      "intro": "QuranApp 100% gratis, open source ({license}), dan tanpa iklan. Pilih sumber unduhan pilihan Anda.",
+      "intro": "QuranApp oleh AlfaazPlus 100% gratis, open-source ({license}), dan bebas iklan. Pilih sumber instalasi pilihan Anda di bawah—semua opsi memberikan aplikasi yang sama tanpa pelacakan.",
       "playDesc": "Direkomendasikan untuk pembaruan otomatis di Android.",
       "playBtn": "Pasang dari Play Store",
       "izzyDesc": "Build open source terverifikasi untuk pengguna F-Droid.",
@@ -571,7 +572,58 @@
       "iosDesc": "Saat ini tersedia untuk Android. Versi iOS direncanakan ke depan.",
       "iosDonate": "Dukung Pengembangan iOS",
       "sunnahNote": "Mencari Hadits? Cek aplikasi pendamping kami ",
-      "keywords": "unduh QuranApp, APK Quran Android, Google Play Quran, IzzyOnDroid, F-Droid Quran"
+      "keywords": "unduh QuranApp, APK Quran Android, Google Play Quran, IzzyOnDroid, F-Droid Quran",
+      "fdroidTitle": "Repo F-Droid Resmi",
+      "fdroidDesc": "Tambahkan repositori resmi AlfaazPlus ke F-Droid, Droid-ify, atau Neo Store untuk pembaruan otomatis langsung.",
+      "fdroidBtn": "Tambah Repo F-Droid",
+      "bestFdroid": "Pengguna F-Droid, Droid-ify & Neo Store",
+      "fdroidRepoLabel": "URL Repositori",
+      "fdroidFingerprintLabel": "Sidik Jari SHA-256",
+      "fdroidGuideLink": "Panduan lengkap instalasi F-Droid & APK",
+      "install": {
+        "tabsLabel": "Metode instalasi",
+        "copy": "Salin",
+        "copied": "Disalin",
+        "addToFdroid": "Tambah ke F-Droid",
+        "openRepoPage": "Buka Halaman Repo",
+        "switchNote": "Beralih dari Google Play? Ekspor cadangan terlebih dahulu, hapus versi Play Store, instal dari sumber baru, lalu impor cadangan Anda. APK langsung, Obtainium, IzzyOnDroid, dan repo F-Droid resmi memakai kunci tanda tangan yang sama sehingga bisa berpindah tanpa menghapus aplikasi.",
+        "obtainiumTitle": "Obtainium",
+        "obtainiumDesc": "Pantau rilis resmi GitHub secara langsung dan dapatkan pembaruan otomatis tanpa toko aplikasi.",
+        "obtainiumBtn": "Buka Repo GitHub",
+        "bestObtainium": "Update otomatis langsung dari GitHub",
+        "repoUrlLabel": "URL Repositori",
+        "fingerprintLabel": "Sidik Jari SHA-256",
+        "stepsHeading": "Cara memasang",
+        "steps": {
+          "play": [
+            "Ketuk Pasang dari Play Store untuk membuka halaman resmi QuranApp.",
+            "Ketuk Instal dan tunggu hingga selesai.",
+            "Pembaruan diberikan otomatis melalui Google Play."
+          ],
+          "fdroid": [
+            "Ketuk Tambah ke F-Droid di Android untuk membuka F-Droid, Droid-ify, atau Neo Store — atau buka Pengaturan → Repositori → + lalu tempel URL di atas.",
+            "Pastikan sidik jari SHA-256 cocok dengan yang tertera di atas, simpan, lalu segarkan repositori.",
+            "Cari QuranApp oleh AlfaazPlus lalu ketuk Instal."
+          ],
+          "izzy": [
+            "Pastikan repositori IzzyOnDroid aktif di F-Droid, Droid-ify, atau Neo Store.",
+            "Ketuk Dapatkan di IzzyOnDroid (atau cari QuranApp di aplikasi klien Anda).",
+            "Ketuk Instal. Pembaruan disinkronkan otomatis dari rilis resmi GitHub."
+          ],
+          "obtainium": [
+            "Instal Obtainium dari halaman rilis resminya di GitHub jika belum terpasang.",
+            "Ketuk Add App dan tempel URL repositori GitHub resmi QuranApp di atas.",
+            "Biarkan pengaturan bawaan, ketuk Add lalu Install."
+          ],
+          "apk": [
+            "Ketuk Unduh APK Terbaru untuk membuka halaman GitHub Releases resmi.",
+            "Unduh file .apk pada bagian Assets di rilis terbaru lalu buka.",
+            "Izinkan instalasi aplikasi tidak dikenal jika diminta, lalu ketuk Instal."
+          ]
+        },
+        "githubRepoLabel": "URL Repositori GitHub",
+        "openReleases": "Lihat Catatan Rilis"
+      }
     },
     "features": {
       "title": "Fitur QuranApp – {translations} Terjemahan, Tafsir & Mode Offline",
@@ -608,7 +660,7 @@
         {
           "href": "/download/",
           "title": "Unduh & APK →",
-          "desc": "Google Play, IzzyOnDroid (F-Droid), dan APK langsung."
+          "desc": "Google Play, repo F-Droid resmi, IzzyOnDroid, Obtainium, dan APK langsung."
         }
       ],
       "keywords": "fitur QuranApp, terjemahan Quran, tafsir, Quran offline, mode gelap",
@@ -686,7 +738,7 @@
           },
           "noGooglePlay": {
             "title": "Pasang tanpa Google Play",
-            "desc": "Tersedia di IzzyOnDroid (klien F-Droid) dan sebagai APK langsung dari GitHub.",
+            "desc": "Tersedia lewat repo F-Droid resmi, IzzyOnDroid, Obtainium, dan APK GitHub langsung.",
             "keywords": "f-droid, apk, pasang manual, huawei"
           },
           "offline": {

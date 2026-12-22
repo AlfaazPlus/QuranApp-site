@@ -5,7 +5,7 @@ import { guidePaths, type GuideKey } from "../../data/guideList";
 
 export function getStaticPaths() {
   return localizedPages.flatMap((t) =>
-    guidePaths().map(({ slug, key }) => ({ params: { lang: t.meta.code, guide: slug }, props: { t, key } })),
+    guidePaths(t.meta.code).map(({ slug, key }) => ({ params: { lang: t.meta.code, guide: slug }, props: { t, key } })),
   );
 }
 

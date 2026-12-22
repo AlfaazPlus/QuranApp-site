@@ -53,13 +53,14 @@ for (const lang of locales) {
   }
 }
 
-// Guides: one MDX file per locale, no hardcoded store/repo URLs
+// Guides: one MDX file per configured locale, no hardcoded store/repo URLs
 const guides = JSON.parse(fs.readFileSync(path.join(root, "src/data/guides.json"), "utf8"));
+const guideLocalesOf = (g) => (Array.isArray(g.locales) ? g.locales : locales);
 for (const key of Object.keys(guides)) {
   for (const rel of guides[key].related ?? []) {
     if (rel === key || !guides[rel]) errors.push(`guides.json: "${key}" lists an invalid related guide "${rel}"`);
   }
-  for (const lang of locales) {
+  for (const lang of guideLocalesOf(guides[key])) {
     const file = path.join(root, "src/content/guides", key, `${lang}.mdx`);
     if (!fs.existsSync(file)) {
       errors.push(`Missing guide content src/content/guides/${key}/${lang}.mdx`);
@@ -85,8 +86,10 @@ if (!fs.existsSync(distDir)) {
 } else {
   const notFoundPath = path.join(distDir, "404.html");
   const htmlFiles = walkHtml(distDir).filter((f) => f !== notFoundPath);
-  if (htmlFiles.length !== 84) {
-    errors.push(`Expected 84 built HTML pages, found ${htmlFiles.length}`);
+  const expectedGuidePages = Object.values(guides).reduce((sum, g) => sum + guideLocalesOf(g).length, 0);
+  const expectedTotalPages = 7 * 7 + expectedGuidePages; // 7 core pages × 7 locales + guides
+  if (htmlFiles.length !== expectedTotalPages) {
+    errors.push(`Expected ${expectedTotalPages} built HTML pages, found ${htmlFiles.length}`);
   }
   if (!/"not_found_handling"\s*:\s*"404-page"/.test(fs.readFileSync(path.join(root, "wrangler.jsonc"), "utf8"))) {
     errors.push('wrangler.jsonc must set assets.not_found_handling to "404-page" so unknown URLs get 404.html');
@@ -129,7 +132,7 @@ if (!fs.existsSync(distDir)) {
     const sitemap = fs.readFileSync(sitemapPath, "utf8");
     const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
     for (const g of Object.values(guides)) {
-      for (const lang of locales) {
+      for (const lang of guideLocalesOf(g)) {
         const loc = `${siteUrl}${lang === "en" ? "" : `/${lang}`}${g.path}`;
         const lastmod = sitemap.match(new RegExp(`<loc>${loc}</loc><lastmod>([^<]+)</lastmod>`))?.[1];
         if (!lastmod?.startsWith(g.updated)) errors.push(`Sitemap lastmod for ${loc} should be ${g.updated}, found ${lastmod}`);

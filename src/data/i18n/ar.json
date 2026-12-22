@@ -65,6 +65,7 @@
     "h1End": " بخصوصية تامة.",
     "subtitle": "تطبيق مجاني ومفتوح المصدر من AlfaazPlus بدون إعلانات أو تتبع أو جمع بيانات، مع {translations} ترجمة بـ {translationLanguages} لغة و{recitations} تلاوة.",
     "play": "Google Play",
+    "fdroid": "F-Droid",
     "izzy": "IzzyOnDroid",
     "apk": "تحميل APK مباشر",
     "explore": "استكشف المميزات",
@@ -546,11 +547,11 @@
   },
   "pages": {
     "download": {
-      "title": "تحميل QuranApp – ملف APK مجاني، Google Play و IzzyOnDroid",
-      "description": "حمّل تطبيق QuranApp من AlfaazPlus لأندرويد عبر Google Play أو IzzyOnDroid (F-Droid) أو ملف APK مباشر من GitHub. مجاني ومفتوح المصدر ({license}) وبدون إعلانات.",
+      "title": "تحميل QuranApp – ملف APK مجاني، Google Play و F-Droid",
+      "description": "حمّل QuranApp لنظام Android عبر Google Play أو مستودع F-Droid الرسمي أو IzzyOnDroid أو Obtainium أو ملف APK مباشر. مجاني ومفتوح المصدر ({license}).",
       "breadcrumb": "تحميل",
       "h1": "تحميل QuranApp لأندرويد (APK، Google Play و F-Droid)",
-      "intro": "تطبيق QuranApp مجاني 100% ومفتوح المصدر ({license}) وبدون إعلانات. اختر مصدر التحميل المناسب لك—جميعها تقدم نفس المميزات دون أي تتبع.",
+      "intro": "تطبيق QuranApp من AlfaazPlus مجاني 100% ومفتوح المصدر ({license}) وخالٍ من الإعلانات. اختر مصدر التثبيت المناسب لك أدناه — جميع الخيارات تقدّم نفس التطبيق دون أي تتبّع.",
       "playDesc": "موصى به للتحديثات التلقائية على معظم هواتف وأجهزة أندرويد.",
       "playBtn": "التثبيت من Google Play",
       "izzyDesc": "نسخة مفتوحة المصدر موثقة لمستخدمي F-Droid ومحبي الخصوصية.",
@@ -571,7 +572,58 @@
       "iosDesc": "التطبيق متاح حالياً لأندرويد. نخطط لتطوير نسخة iOS / آيفون مستقبلاً، ويمكنك دعم ذلك عبر التبرع.",
       "iosDonate": "دعم تطوير نسخة iOS",
       "sunnahNote": "تبحث عن تطبيق للحديث؟ جرّب تطبيقنا المرافق ",
-      "keywords": "تحميل QuranApp، ملف APK للقرآن، تطبيق قرآن أندرويد، جوجل بلاي، IzzyOnDroid"
+      "keywords": "تحميل QuranApp، ملف APK للقرآن، تطبيق قرآن أندرويد، جوجل بلاي، IzzyOnDroid",
+      "fdroidTitle": "مستودع F-Droid الرسمي",
+      "fdroidDesc": "أضف مستودع AlfaazPlus الرسمي إلى F-Droid أو Droid-ify أو Neo Store للحصول على تحديثات تلقائية مباشرة.",
+      "fdroidBtn": "إضافة مستودع F-Droid",
+      "bestFdroid": "مستخدمو F-Droid وDroid-ify وNeo Store",
+      "fdroidRepoLabel": "رابط المستودع",
+      "fdroidFingerprintLabel": "بصمة SHA-256",
+      "fdroidGuideLink": "الدليل الكامل لتثبيت F-Droid وAPK",
+      "install": {
+        "tabsLabel": "طرق التثبيت",
+        "copy": "نسخ",
+        "copied": "تم النسخ",
+        "addToFdroid": "إضافة إلى F-Droid",
+        "openRepoPage": "فتح صفحة المستودع",
+        "switchNote": "تنتقل من Google Play؟ صدّر نسخة احتياطية أولًا، ثم احذف نسخة Play Store وثبّت التطبيق من المصدر الجديد واستورد النسخة الاحتياطية. أما ملف APK المباشر وObtainium وIzzyOnDroid ومستودع F-Droid الرسمي فتستخدم نفس مفتاح التوقيع ويمكن التبديل بينها دون حذف التطبيق.",
+        "obtainiumTitle": "Obtainium",
+        "obtainiumDesc": "تابع إصدارات GitHub الرسمية مباشرة واحصل على تحديثات تلقائية بدون متجر تطبيقات.",
+        "obtainiumBtn": "فتح مستودع GitHub",
+        "bestObtainium": "تحديثات تلقائية مباشرة من GitHub",
+        "repoUrlLabel": "رابط المستودع",
+        "fingerprintLabel": "بصمة SHA-256",
+        "stepsHeading": "طريقة التثبيت",
+        "steps": {
+          "play": [
+            "اضغط التثبيت من Play Store لفتح صفحة QuranApp الرسمية.",
+            "اضغط تثبيت وانتظر حتى يكتمل التنزيل.",
+            "تصل التحديثات تلقائيًا عبر Google Play."
+          ],
+          "fdroid": [
+            "اضغط إضافة إلى F-Droid على Android لفتح F-Droid أو Droid-ify أو Neo Store تلقائيًا — أو افتح الإعدادات ← المستودعات ← + والصق الرابط أعلاه.",
+            "تحقق من تطابق بصمة SHA-256 مع البصمة أعلاه ثم احفظ وحدّث المستودعات.",
+            "ابحث عن QuranApp من AlfaazPlus واضغط تثبيت. ستصل التحديثات القادمة تلقائيًا."
+          ],
+          "izzy": [
+            "تأكد من تفعيل مستودع IzzyOnDroid في F-Droid أو Droid-ify أو Neo Store.",
+            "اضغط الحصول من IzzyOnDroid (أو ابحث عن QuranApp داخل التطبيق).",
+            "اضغط تثبيت. تتم مزامنة التحديثات تلقائيًا من إصدارات GitHub الرسمية."
+          ],
+          "obtainium": [
+            "ثبّت Obtainium من صفحته الرسمية على GitHub إذا لم يكن مثبتًا لديك.",
+            "اضغط Add App والصق رابط مستودع QuranApp الرسمي على GitHub أعلاه.",
+            "اترك الإعدادات الافتراضية واضغط Add ثم Install ليتحقق Obtainium من التحديثات مباشرة."
+          ],
+          "apk": [
+            "اضغط تنزيل أحدث APK لفتح صفحة إصدارات GitHub الرسمية.",
+            "نزّل ملف .apk من قسم Assets في أحدث إصدار وافتحه.",
+            "اسمح بتثبيت التطبيقات غير المعروفة لمتصفحك أو مدير الملفات عند الطلب ثم اضغط تثبيت."
+          ]
+        },
+        "githubRepoLabel": "رابط مستودع GitHub",
+        "openReleases": "عرض ملاحظات الإصدار"
+      }
     },
     "features": {
       "title": "مميزات QuranApp – {translations} ترجمة، تفسير، الوضع الليلي وبدون إنترنت",
@@ -608,7 +660,7 @@
         {
           "href": "/download/",
           "title": "التحميل وملف APK ←",
-          "desc": "جوجل بلاي وIzzyOnDroid والتحميل المباشر."
+          "desc": "Google Play ومستودع F-Droid الرسمي وIzzyOnDroid وObtainium وملف APK مباشر."
         }
       ],
       "keywords": "مميزات QuranApp، ترجمات القرآن، التفسير، تلاوة بدون نت، الوضع الداكن",
@@ -686,7 +738,7 @@
           },
           "noGooglePlay": {
             "title": "التثبيت بدون Google Play",
-            "desc": "متاح على IzzyOnDroid (عبر عميل F-Droid) وكملف APK مباشر من GitHub.",
+            "desc": "متوفر عبر مستودع F-Droid الرسمي وIzzyOnDroid وObtainium وملف APK مباشر من GitHub.",
             "keywords": "إف درويد، ملف apk، تثبيت يدوي، هواوي"
           },
           "offline": {

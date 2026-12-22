@@ -8,7 +8,8 @@
     "updated": "2026-12-22",
     "related": [
       "word-by-word",
-      "memorization"
+      "memorization",
+      "audio"
     ]
   },
   "word-by-word": {
@@ -19,8 +20,9 @@
     "published": "2026-12-18",
     "updated": "2026-12-22",
     "related": [
-      "memorization",
-      "offline"
+      "beginners",
+      "tafsir",
+      "memorization"
     ]
   },
   "ad-free": {
@@ -31,8 +33,9 @@
     "published": "2026-12-18",
     "updated": "2026-12-20",
     "related": [
+      "best-android",
       "open-source",
-      "offline"
+      "fdroid"
     ]
   },
   "open-source": {
@@ -41,10 +44,11 @@
     "imageWidth": 720,
     "imageHeight": 1280,
     "published": "2026-12-18",
-    "updated": "2026-12-21",
+    "updated": "2026-12-22",
     "related": [
+      "fdroid",
       "ad-free",
-      "offline"
+      "best-android"
     ]
   },
   "memorization": {
@@ -55,8 +59,146 @@
     "published": "2026-12-18",
     "updated": "2026-12-22",
     "related": [
+      "audio",
+      "scripts",
+      "offline"
+    ]
+  },
+  "best-android": {
+    "path": "/best-quran-app-android/",
+    "image": "/images/screenshots/ss1.webp",
+    "imageWidth": 720,
+    "imageHeight": 1280,
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "related": [
+      "ad-free",
+      "open-source",
+      "offline"
+    ]
+  },
+  "tafsir": {
+    "path": "/quran-tafsir-app/",
+    "image": "/images/help/tafsir.webp",
+    "imageWidth": 788,
+    "imageHeight": 1343,
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "related": [
+      "translations",
       "word-by-word",
       "offline"
+    ]
+  },
+  "translations": {
+    "path": "/quran-translation-app/",
+    "image": "/images/help/translations.webp",
+    "imageWidth": 788,
+    "imageHeight": 1343,
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "related": [
+      "tafsir",
+      "word-by-word",
+      "beginners"
+    ]
+  },
+  "scripts": {
+    "path": "/uthmani-vs-indopak-script/",
+    "image": "/images/help/layout-mushaf.webp",
+    "imageWidth": 788,
+    "imageHeight": 1550,
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "related": [
+      "offline",
+      "memorization",
+      "translations"
+    ]
+  },
+  "audio": {
+    "path": "/quran-audio-app/",
+    "image": "/images/help/recitations.webp",
+    "imageWidth": 788,
+    "imageHeight": 1343,
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "related": [
+      "offline",
+      "memorization",
+      "beginners"
+    ]
+  },
+  "search": {
+    "path": "/quran-search-app/",
+    "image": "/images/screenshots/ss7.webp",
+    "imageWidth": 720,
+    "imageHeight": 1280,
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "related": [
+      "tafsir",
+      "translations",
+      "memorization"
+    ]
+  },
+  "fdroid": {
+    "path": "/fdroid-quran-app/",
+    "image": "/images/screenshots/ss5.webp",
+    "imageWidth": 720,
+    "imageHeight": 1280,
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "related": [
+      "open-source",
+      "ad-free",
+      "offline"
+    ]
+  },
+  "beginners": {
+    "path": "/quran-app-for-beginners/",
+    "image": "/images/help/layout-verse-by-verse.webp",
+    "imageWidth": 788,
+    "imageHeight": 1550,
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "related": [
+      "word-by-word",
+      "translations",
+      "audio"
+    ]
+  },
+  "urdu": {
+    "path": "/urdu-quran-app/",
+    "image": "/images/help/translations.webp",
+    "imageWidth": 788,
+    "imageHeight": 1343,
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "locales": [
+      "en",
+      "ur"
+    ],
+    "related": [
+      "translations",
+      "tafsir",
+      "scripts"
+    ]
+  },
+  "hindi": {
+    "path": "/hindi-quran-app/",
+    "image": "/images/help/word-by-word.webp",
+    "imageWidth": 788,
+    "imageHeight": 1343,
+    "published": "2026-12-22",
+    "updated": "2026-12-22",
+    "locales": [
+      "en"
+    ],
+    "related": [
+      "translations",
+      "word-by-word",
+      "beginners"
     ]
   }
 }

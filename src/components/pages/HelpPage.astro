@@ -96,13 +96,13 @@ const jsonLd = {
   jsonLd={jsonLd}
   t={t}
 >
-  <section class="hero-surface border-b border-gray-200 dark:border-gray-800 py-14 md:py-20">
+  <section class="hero-surface border-b border-gray-200 dark:border-gray-800 py-10 sm:py-14 md:py-20">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <Breadcrumb t={t} currentLabel={p.breadcrumb} />
-      <h1 class="text-3xl sm:text-5xl font-bold mb-4">{p.h1}</h1>
-      <p class="text-lg sm:text-xl text-gray-600 dark:text-gray-300 max-w-2xl mb-8">{p.intro}</p>
+      <h1 class="text-3xl sm:text-5xl font-bold mb-3 sm:mb-4">{p.h1}</h1>
+      <p class="text-base sm:text-xl text-gray-600 dark:text-gray-300 max-w-2xl mb-6 sm:mb-8">{p.intro}</p>
 
-      <div class="max-w-xl mb-5">
+      <div class="max-w-xl mb-4 sm:mb-5">
         <label for="help-search" class="sr-only">{p.searchPlaceholder}</label>
         <div class="relative">
           <svg
@@ -129,12 +129,12 @@ const jsonLd = {
         </div>
       </div>
 
-      <div class="flex flex-wrap gap-2" role="group" aria-label={p.onThisPage}>
+      <div class="flex flex-nowrap overflow-x-auto gap-2 pb-1 sm:flex-wrap sm:overflow-visible sm:pb-0" role="group" aria-label={p.onThisPage}>
         <button
           type="button"
           data-help-filter="all"
           aria-pressed="true"
-          class="help-filter-btn px-3.5 py-1.5 rounded-lg text-sm font-medium border border-quran bg-quran text-white"
+          class="help-filter-btn shrink-0 whitespace-nowrap px-3.5 py-2 sm:py-1.5 rounded-lg text-sm font-medium border border-quran bg-quran text-white"
         >
           {p.allCategories}
         </button>
@@ -144,7 +144,7 @@ const jsonLd = {
               type="button"
               data-help-filter={sec.id}
               aria-pressed="false"
-              class="help-filter-btn px-3.5 py-1.5 rounded-lg text-sm font-medium border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:border-quran/50 hover:text-quran dark:hover:text-quran-200"
+              class="help-filter-btn shrink-0 whitespace-nowrap px-3.5 py-2 sm:py-1.5 rounded-lg text-sm font-medium border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:border-quran/50 hover:text-quran dark:hover:text-quran-200"
             >
               {sec.title}
             </button>
@@ -154,8 +154,93 @@ const jsonLd = {
     </div>
   </section>
 
-  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-    <div class="grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-10 lg:gap-14 items-start">
+  <!-- Sticky mobile "On this page" bar -->
+  <details id="help-mobile-toc" class="group sticky top-16 md:top-20 z-30 lg:hidden border-b border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-900">
+    <summary class="max-w-6xl mx-auto px-4 sm:px-6 flex cursor-pointer list-none items-center justify-between gap-2 py-2.5 text-sm font-semibold text-gray-900 dark:text-white [&::-webkit-details-marker]:hidden">
+      <span class="flex items-center gap-2 min-w-0">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0 text-quran dark:text-quran-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="8" y1="6" x2="21" y2="6"></line>
+          <line x1="8" y1="12" x2="21" y2="12"></line>
+          <line x1="8" y1="18" x2="21" y2="18"></line>
+          <line x1="3" y1="6" x2="3.01" y2="6"></line>
+          <line x1="3" y1="12" x2="3.01" y2="12"></line>
+          <line x1="3" y1="18" x2="3.01" y2="18"></line>
+        </svg>
+        <span class="truncate">{p.onThisPage}</span>
+      </span>
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        class="h-4 w-4 shrink-0 text-gray-400 group-open:rotate-180"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <polyline points="6 9 12 15 18 9"></polyline>
+      </svg>
+    </summary>
+    <nav aria-label={p.onThisPage} class="absolute inset-x-0 top-full z-40 border-b border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-900 max-h-[50vh] overflow-y-auto overscroll-contain">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 space-y-1 text-sm">
+        {
+          sections.map((sec) => (
+            <details class="group/cat rounded-lg">
+              <summary class="flex items-center justify-between gap-2 py-2 px-2 rounded-lg cursor-pointer list-none select-none hover:bg-gray-100 dark:hover:bg-gray-800 [&::-webkit-details-marker]:hidden">
+                <span class="font-medium text-gray-800 dark:text-gray-200">{sec.title}</span>
+                <span class="flex items-center gap-1.5 shrink-0">
+                  <span class="text-xs text-gray-400 dark:text-gray-500">{sec.items.length}</span>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-3.5 w-3.5 text-gray-400 group-open/cat:rotate-180"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </span>
+              </summary>
+              <ul class="mt-0.5 mb-2 ms-3 space-y-0.5 border-s border-gray-200 dark:border-gray-700 ps-3">
+                {
+                  sec.items.map((item) => (
+                    <li>
+                      <a
+                        href={`#${item.slug}`}
+                        data-mobile-toc-link
+                        class="block py-1.5 text-gray-600 dark:text-gray-300 hover:text-quran dark:hover:text-quran-200"
+                      >
+                        {item.entry.title}
+                      </a>
+                    </li>
+                  ))
+                }
+              </ul>
+            </details>
+          ))
+        }
+        <div class="pt-2 mt-2 border-t border-gray-200 dark:border-gray-700 px-2 flex flex-wrap gap-x-4 gap-y-1.5">
+          <a href={`${localePath(lang, "/")}#support`} data-mobile-toc-link class="text-quran dark:text-quran-200 hover:underline py-1">
+            {t.footer.faq}
+          </a>
+          <a href={localePath(lang, "/guides/")} class="text-quran dark:text-quran-200 hover:underline py-1">
+            {t.footer.allGuides}
+          </a>
+          <a href={localePath(lang, "/features/")} class="text-quran dark:text-quran-200 hover:underline py-1">
+            {t.footer.features}
+          </a>
+        </div>
+      </div>
+    </nav>
+  </details>
+
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 md:py-16">
+    <div class="grid grid-cols-1 lg:grid-cols-[240px_1fr] gap-6 lg:gap-14 items-start">
       <!-- Sticky Sidebar -->
       <aside class="hidden lg:block sticky top-24 max-h-[calc(100vh-7rem)] overflow-y-auto overscroll-contain pe-2 space-y-5">
         <nav aria-labelledby="help-nav-heading">
@@ -241,11 +326,11 @@ const jsonLd = {
       </aside>
 
       <!-- Open Readable Help Sections -->
-      <div class="space-y-14 min-w-0 max-w-3xl">
+      <div class="space-y-10 sm:space-y-14 min-w-0 max-w-3xl">
         {
           sections.map((sec) => (
-            <section id={sec.id} data-help-section={sec.id} class="scroll-mt-28">
-              <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white pb-3 border-b border-gray-200 dark:border-gray-800 mb-6">
+            <section id={sec.id} data-help-section={sec.id} class="scroll-mt-[7.5rem] md:scroll-mt-[8.5rem] lg:scroll-mt-28">
+              <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white pb-3 border-b border-gray-200 dark:border-gray-800 mb-4 sm:mb-6">
                 {sec.title}
               </h2>
 
@@ -258,14 +343,14 @@ const jsonLd = {
                         id={slug}
                         data-help-item
                         data-search-text={searchText}
-                        class="scroll-mt-28 py-7 first:pt-1 last:pb-0"
+                        class="scroll-mt-[7.5rem] md:scroll-mt-[8.5rem] lg:scroll-mt-28 py-6 sm:py-7 first:pt-1 last:pb-0"
                       >
-                        <h3 class="group text-xl font-bold text-gray-900 dark:text-white mb-3 flex items-center gap-2">
-                          <span>{entry.title}</span>
+                        <h3 class="group text-lg sm:text-xl font-bold text-gray-900 dark:text-white mb-3 flex items-baseline gap-2 break-words">
+                          <span class="min-w-0">{entry.title}</span>
                           <a
                             href={`#${slug}`}
                             aria-label={entry.title}
-                            class="text-gray-300 dark:text-gray-600 hover:text-quran dark:hover:text-quran-200 text-base font-normal"
+                            class="shrink-0 text-gray-300 dark:text-gray-600 hover:text-quran dark:hover:text-quran-200 text-base font-normal"
                           >
                             #
                           </a>
@@ -433,18 +518,79 @@ const jsonLd = {
 
       if (input) input.addEventListener("input", applyFilters);
 
+      function setFilter(filter) {
+        activeFilter = filter;
+        buttons.forEach(function (b) {
+          var isSelected = b.getAttribute("data-help-filter") === filter;
+          b.setAttribute("aria-pressed", String(isSelected));
+          activeClasses.forEach(function (c) { b.classList.toggle(c, isSelected); });
+          inactiveClasses.forEach(function (c) { b.classList.toggle(c, !isSelected); });
+        });
+        applyFilters();
+      }
+
       buttons.forEach(function (btn) {
         btn.addEventListener("click", function () {
-          activeFilter = btn.getAttribute("data-help-filter") || "all";
-          buttons.forEach(function (b) {
-            var isSelected = b === btn;
-            b.setAttribute("aria-pressed", String(isSelected));
-            activeClasses.forEach(function (c) { b.classList.toggle(c, isSelected); });
-            inactiveClasses.forEach(function (c) { b.classList.toggle(c, !isSelected); });
-          });
-          applyFilters();
+          setFilter(btn.getAttribute("data-help-filter") || "all");
         });
       });
+
+      // Deep links: un-hide the target if a filter/search hides it, then jump to it.
+      function hashTarget() {
+        var id = "";
+        try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) { return null; }
+        return id ? document.getElementById(id) : null;
+      }
+
+      function revealTarget(el) {
+        if (!el || !el.closest("[data-help-section]") || !el.closest(".hidden")) return;
+        if (input) input.value = "";
+        setFilter("all");
+      }
+
+      function jumpToHash() {
+        var el = hashTarget();
+        if (!el) return;
+        revealTarget(el);
+        el.scrollIntoView({ block: "start" });
+      }
+
+      document.addEventListener("click", function (e) {
+        var link = e.target.closest && e.target.closest('a[href^="#"]');
+        if (!link) return;
+        var id = link.getAttribute("href").slice(1);
+        if (id) revealTarget(document.getElementById(id));
+      });
+
+      window.addEventListener("hashchange", jumpToHash);
+
+      if (location.hash) {
+        var userScrolled = false;
+        var markScrolled = function () { userScrolled = true; };
+        ["wheel", "touchmove", "keydown", "mousedown"].forEach(function (type) {
+          window.addEventListener(type, markScrolled, { once: true, passive: true });
+        });
+        var realign = function () { if (!userScrolled) jumpToHash(); };
+        jumpToHash();
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(realign);
+        if (document.readyState === "complete") realign();
+        else window.addEventListener("load", realign, { once: true });
+      }
+
+      // Close mobile TOC after tapping an anchor link or clicking outside
+      var mobileToc = document.getElementById("help-mobile-toc");
+      if (mobileToc) {
+        mobileToc.querySelectorAll("[data-mobile-toc-link]").forEach(function (link) {
+          link.addEventListener("click", function () {
+            mobileToc.open = false;
+          });
+        });
+        document.addEventListener("click", function (e) {
+          if (mobileToc.open && !mobileToc.contains(e.target)) {
+            mobileToc.open = false;
+          }
+        });
+      }
 
       // Scroll-spy for the "On this page" sidebar
       var tocSections = document.querySelectorAll("[data-toc-section]");

@@ -4,7 +4,7 @@ import { defaultLocale } from "../data/i18n";
 import { guidePaths, type GuideKey } from "../data/guideList";
 
 export function getStaticPaths() {
-  return guidePaths().map(({ slug, key }) => ({ params: { guide: slug }, props: { key } }));
+  return guidePaths("en").map(({ slug, key }) => ({ params: { guide: slug }, props: { key } }));
 }
 
 const { key } = Astro.props as { key: GuideKey };

@@ -27,6 +27,7 @@ interface Props {
   articlePublished?: string;
   articleModified?: string;
   noindex?: boolean;
+  alternateLocales?: string[];
 }
 
 const {
@@ -45,13 +46,18 @@ const {
   articlePublished,
   articleModified,
   noindex = false,
+  alternateLocales,
 } = Astro.props;
 
 const baseUrl = siteStats.baseUrl;
 const ogImage = `${baseUrl}/images/og.jpg`;
 const canonicalUrl = `${baseUrl}${canonicalPath}`;
 const subPath = stripLocalePrefix(canonicalPath);
-const xDefaultUrl = `${baseUrl}${localePath("en", subPath)}`;
+const hreflangLocales = alternateLocales
+  ? allLocales.filter((l) => alternateLocales.includes(l.meta.code))
+  : allLocales;
+const hasEnglishAlt = hreflangLocales.some((l) => l.meta.code === "en");
+const xDefaultUrl = hasEnglishAlt ? `${baseUrl}${localePath("en", subPath)}` : null;
 ---
 
 <!DOCTYPE html>
@@ -78,7 +84,7 @@ const xDefaultUrl = `${baseUrl}${localePath("en", subPath)}`;
     <meta property="og:site_name" content="QuranApp" />
     <meta property="og:locale" content={ogLocale} />
     {
-      allLocales
+      hreflangLocales
         .filter((l) => l.meta.ogLocale !== ogLocale)
         .map((l) => <meta property="og:locale:alternate" content={l.meta.ogLocale} />)
     }
@@ -97,11 +103,11 @@ const xDefaultUrl = `${baseUrl}${localePath("en", subPath)}`;
     <meta name="twitter:image:alt" content={t.meta.ogImageAlt} />
     {
       !noindex &&
-        allLocales.map((l) => (
+        hreflangLocales.map((l) => (
           <link rel="alternate" hreflang={l.meta.code} href={`${baseUrl}${localePath(l.meta.code, subPath)}`} />
         ))
     }
-    {!noindex && <link rel="alternate" hreflang="x-default" href={xDefaultUrl} />}
+    {!noindex && xDefaultUrl && <link rel="alternate" hreflang="x-default" href={xDefaultUrl} />}
     <meta name="theme-color" content="#008B5B" />
     <meta name="apple-mobile-web-app-title" content="QuranApp" />
     {preloadHeroImage && <link rel="preload" as="image" href="/images/screenshots/ss1.webp" type="image/webp" />}
@@ -149,7 +155,7 @@ const xDefaultUrl = `${baseUrl}${localePath("en", subPath)}`;
     >
       {t.ui.skipToContent}
     </a>
-    <Header isHome={isHome} activePath={canonicalPath} markActive={!noindex} t={t} />
+    <Header isHome={isHome} activePath={canonicalPath} markActive={!noindex} t={t} alternateLocales={alternateLocales} />
     <main id="main-content" tabindex="-1">
       <slot />
     </main>
@@ -224,7 +230,7 @@ const xDefaultUrl = `${baseUrl}${localePath("en", subPath)}`;
         if (exploreBtn) {
           exploreBtn.addEventListener("click", function () {
             var feat = document.getElementById("features");
-            if (feat) feat.scrollIntoView({ behavior: "smooth" });
+            if (feat) feat.scrollIntoView();
           });
         }
 

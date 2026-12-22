@@ -48,7 +48,7 @@ const jsonLd = {
       screenshot: [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `${baseUrl}/images/screenshots/ss${n}.webp`),
       downloadUrl: siteStats.links.playStore,
       installUrl: siteStats.links.playStore,
-      sameAs: [siteStats.links.github, siteStats.links.izzyOnDroid],
+      sameAs: [siteStats.links.github, siteStats.links.fdroidSite, siteStats.links.izzyOnDroid],
       author: { "@id": siteStats.links.alfaazplus },
       isAccessibleForFree: true,
       aggregateRating: {
@@ -110,20 +110,8 @@ const jsonLd = {
               </svg>
               <span>{t.hero.play}</span>
             </a>
-            <a target="_blank" rel="noopener"
-              href={siteStats.links.izzyOnDroid}
-              class="btn-secondary">
-              <span>{t.hero.izzy}</span>
-            </a>
-            <a target="_blank" rel="noopener"
-              href={siteStats.links.githubReleases}
-              class="btn-secondary">
-              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                <polyline points="7 10 12 15 17 10"></polyline>
-                <line x1="12" y1="15" x2="12" y2="3"></line>
-              </svg>
-              <span>{t.hero.apk}</span>
+            <a href={localePath(t.meta.code, "/download/")} class="btn-secondary">
+              {t.ui.allDownloadOptions}
             </a>
           </div>
 

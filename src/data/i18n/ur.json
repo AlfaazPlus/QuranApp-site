@@ -65,6 +65,7 @@
     "h1End": " پڑھیں، سنیں اور سمجھیں۔",
     "subtitle": "AlfaazPlus کی مفت اور اوپن سورس ایپ جو بغیر کسی اشتہار یا ڈیٹا ٹریکنگ کے {translationLanguages} زبانوں میں {translations} تراجم اور {recitations} تلاوتیں فراہم کرتی ہے۔",
     "play": "گوگل پلے",
+    "fdroid": "F-Droid",
     "izzy": "IzzyOnDroid",
     "apk": "ڈائریکٹ APK",
     "explore": "خصوصیات دیکھیں",
@@ -546,11 +547,11 @@
   },
   "pages": {
     "download": {
-      "title": "QuranApp ڈاؤن لوڈ – اینڈرائیڈ APK، Google Play اور IzzyOnDroid",
-      "description": "AlfaazPlus کی QuranApp گوگل پلے، IzzyOnDroid (F-Droid) یا براہ راست GitHub APK سے ڈاؤن لوڈ کریں۔ مفت، اوپن سورس ({license}) اور بغیر اشتہارات۔",
+      "title": "QuranApp ڈاؤن لوڈ – اینڈرائیڈ APK، Google Play اور F-Droid",
+      "description": "Android کے لیے QuranApp ڈاؤن لوڈ کریں: Google Play، آفیشل F-Droid ریپو، IzzyOnDroid، Obtainium یا براہ راست APK۔ مفت اور اوپن سورس ({license})۔",
       "breadcrumb": "ڈاؤن لوڈ",
       "h1": "اینڈرائیڈ کے لیے QuranApp ڈاؤن لوڈ کریں (APK، Play Store اور F-Droid)",
-      "intro": "QuranApp مکمل طور پر مفت، اوپن سورس ({license}) اور بغیر اشتہارات ہے۔ اپنا پسندیدہ ذریعہ منتخب کریں۔",
+      "intro": "AlfaazPlus کی جانب سے QuranApp مکمل طور پر مفت، اوپن سورس ({license}) اور اشتہارات سے پاک ہے۔ نیچے اپنی پسند کا ذریعہ منتخب کریں — ہر آپشن وہی ایپ بغیر کسی ٹریکنگ کے فراہم کرتا ہے۔",
       "playDesc": "زیادہ تر اینڈرائیڈ فونز پر خودکار اپڈیٹس کے لیے بہترین۔",
       "playBtn": "گوگل پلے سے انسٹال کریں",
       "izzyDesc": "F-Droid اور پرائیویسی پسند صارفین کے لیے مصدقہ اوپن سورس بلڈ۔",
@@ -571,7 +572,58 @@
       "iosDesc": "فی الحال صرف اینڈرائیڈ کے لیے دستیاب ہے۔ iOS ورژن آئندہ منصوبے میں شامل ہے۔",
       "iosDonate": "iOS ڈیولپمنٹ میں تعاون",
       "sunnahNote": "احادیث کی ایپ چاہیے؟ ہماری ساتھی ایپ دیکھیں: ",
-      "keywords": "QuranApp ڈاؤن لوڈ، قرآن APK، اینڈرائیڈ قرآن ایپ، گوگل پلے، IzzyOnDroid"
+      "keywords": "QuranApp ڈاؤن لوڈ، قرآن APK، اینڈرائیڈ قرآن ایپ، گوگل پلے، IzzyOnDroid",
+      "fdroidTitle": "آفیشل F-Droid ریپوزٹری",
+      "fdroidDesc": "براہ راست خودکار اپ ڈیٹس کے لیے F-Droid، Droid-ify یا Neo Store میں AlfaazPlus کی آفیشل ریپوزٹری شامل کریں۔",
+      "fdroidBtn": "F-Droid ریپو شامل کریں",
+      "bestFdroid": "F-Droid، Droid-ify اور Neo Store صارفین",
+      "fdroidRepoLabel": "ریپوزٹری URL",
+      "fdroidFingerprintLabel": "SHA-256 فنگر پرنٹ",
+      "fdroidGuideLink": "F-Droid اور APK انسٹال کرنے کی مکمل رہنمائی",
+      "install": {
+        "tabsLabel": "انسٹالیشن کے طریقے",
+        "copy": "کاپی کریں",
+        "copied": "کاپی ہو گیا",
+        "addToFdroid": "F-Droid میں شامل کریں",
+        "openRepoPage": "ریپو صفحہ کھولیں",
+        "switchNote": "Google Play سے منتقل ہو رہے ہیں؟ پہلے بیک اپ ایکسپورٹ کریں، Play Store ورژن اَن انسٹال کریں، نئے ذریعے سے انسٹال کریں اور بیک اپ امپورٹ کر لیں۔ براہ راست APK، Obtainium، IzzyOnDroid اور آفیشل F-Droid ریپو ایک ہی سائننگ کی استعمال کرتے ہیں اس لیے ان میں آپس میں اَن انسٹال کیے بغیر سوئچ ہو سکتا ہے۔",
+        "obtainiumTitle": "Obtainium",
+        "obtainiumDesc": "کسی ایپ اسٹور کے بغیر براہ راست GitHub ریلیز سے خودکار اپ ڈیٹس حاصل کریں۔",
+        "obtainiumBtn": "GitHub ریپو کھولیں",
+        "bestObtainium": "براہ راست GitHub آٹو اپ ڈیٹس",
+        "repoUrlLabel": "ریپوزٹری URL",
+        "fingerprintLabel": "SHA-256 فنگر پرنٹ",
+        "stepsHeading": "انسٹال کرنے کا طریقہ",
+        "steps": {
+          "play": [
+            "آفیشل QuranApp صفحہ کھولنے کے لیے Play Store سے انسٹال کریں پر ٹیپ کریں۔",
+            "Install پر ٹیپ کریں اور ڈاؤن لوڈ مکمل ہونے کا انتظار کریں۔",
+            "اپ ڈیٹس خود بخود Google Play سے ملتی رہیں گی۔"
+          ],
+          "fdroid": [
+            "Android پر F-Droid میں شامل کریں پر ٹیپ کریں — یا Settings → Repositories → + میں جا کر اوپر والا URL پیسٹ کریں۔",
+            "تصدیق کریں کہ SHA-256 فنگر پرنٹ اوپر دیے گئے فنگر پرنٹ سے ملتا ہے، پھر محفوظ کر کے ریفریش کریں۔",
+            "AlfaazPlus کی جانب سے QuranApp تلاش کریں اور Install پر ٹیپ کریں۔"
+          ],
+          "izzy": [
+            "یقینی بنائیں کہ F-Droid، Droid-ify یا Neo Store میں IzzyOnDroid ریپوزٹری فعال ہے۔",
+            "IzzyOnDroid پر حاصل کریں پر ٹیپ کریں (یا اپنے کلائنٹ میں QuranApp تلاش کریں)۔",
+            "Install پر ٹیپ کریں۔ اپ ڈیٹس GitHub ریلیز سے خودکار آتی ہیں۔"
+          ],
+          "obtainium": [
+            "اگر Obtainium موجود نہیں ہے تو اس کے آفیشل GitHub صفحے سے انسٹال کریں۔",
+            "Add App پر ٹیپ کریں اور اوپر دیا گیا QuranApp GitHub ریپوزٹری URL پیسٹ کریں۔",
+            "ڈیفالٹ سیٹنگز کے ساتھ Add اور پھر Install پر ٹیپ کریں۔"
+          ],
+          "apk": [
+            "آفیشل GitHub Releases صفحہ کھولنے کے لیے تازہ ترین APK ڈاؤن لوڈ کریں پر ٹیپ کریں۔",
+            "تازہ ترین ریلیز کے Assets حصے سے .apk فائل ڈاؤن لوڈ کر کے کھولیں۔",
+            "ضرورت پڑنے پر Install unknown apps کی اجازت دیں اور Install پر ٹیپ کریں۔"
+          ]
+        },
+        "githubRepoLabel": "GitHub ریپوزٹری URL",
+        "openReleases": "ریلیز نوٹس دیکھیں"
+      }
     },
     "features": {
       "title": "QuranApp خصوصیات – {translations} تراجم، تفسیر، ڈارک موڈ اور آف لائن",
@@ -608,7 +660,7 @@
         {
           "href": "/download/",
           "title": "ڈاؤن لوڈ اور APK ←",
-          "desc": "گوگل پلے، IzzyOnDroid اور براہِ راست APK۔"
+          "desc": "Google Play، آفیشل F-Droid ریپو، IzzyOnDroid، Obtainium اور براہ راست APK۔"
         }
       ],
       "keywords": "QuranApp خصوصیات، قرآن تراجم، تفسیر، آف لائن قرآن، ڈارک موڈ",
@@ -686,7 +738,7 @@
           },
           "noGooglePlay": {
             "title": "گوگل پلے کے بغیر انسٹالیشن",
-            "desc": "IzzyOnDroid (F-Droid کلائنٹ) پر اور GitHub سے براہِ راست APK کی صورت میں دستیاب۔",
+            "desc": "آفیشل F-Droid ریپو، IzzyOnDroid، Obtainium اور براہ راست GitHub APK کے ذریعے دستیاب۔",
             "keywords": "ایف ڈروئڈ، apk، دستی انسٹال، ہواوے"
           },
           "offline": {

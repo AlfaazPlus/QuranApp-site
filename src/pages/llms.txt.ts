@@ -19,7 +19,7 @@ export const GET: APIRoute = async () => {
 - Features: Tafsir, word-by-word translation & transliteration, audio pronunciation, Uthmani & IndoPak scripts, spotlight mode, custom & dynamic themes, global search, bookmarks, notes, collections, local file backups
 - Privacy: Zero ads, zero analytics/tracking, zero accounts, no GPS/camera/contacts permissions
 - License: ${siteStats.license} (open-source since ${siteStats.openSourceSinceIso})
-- Platform: Android (Google Play, IzzyOnDroid / F-Droid, direct GitHub APK). iOS planned.
+- Platform: Android (Google Play, official AlfaazPlus F-Droid repo, IzzyOnDroid, direct GitHub APK). iOS planned.
 
 ## Pages
 - Home: ${baseUrl}/
@@ -35,6 +35,7 @@ ${guideLines}
 
 ## External Links
 - Google Play: ${siteStats.links.playStore}
+- Official F-Droid Repo: ${siteStats.links.fdroidSite} (repo URL: ${siteStats.fdroidRepoUrl})
 - IzzyOnDroid (F-Droid): ${siteStats.links.izzyOnDroid}
 - GitHub: ${siteStats.links.github}
 - Companion app (Hadith): ${siteStats.links.sunnahapp}

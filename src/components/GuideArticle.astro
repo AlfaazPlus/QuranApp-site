@@ -7,7 +7,7 @@ import Breadcrumb from "./Breadcrumb.astro";
 import StoreButtons from "./StoreButtons.astro";
 import { guideComponents } from "./guide";
 import guides from "../data/guides.json";
-import { guideKeysByRecency, listGuides, readMinutesFor, type GuideKey } from "../data/guideList";
+import { guideKeysByRecency, guideLocales, isGuideInLocale, listGuides, readMinutesFor, type GuideKey } from "../data/guideList";
 import { interpolate, localePath, siteStats, type LocaleData } from "../data/i18n";
 
 interface Props {
@@ -39,9 +39,10 @@ const toc = [
 ];
 
 // Hand-picked related guides first, then the most recently updated ones.
+const availableLocales = guideLocales(guide);
 const RELATED_LIMIT = 3;
 const relatedKeys = [...new Set([...((meta as { related?: GuideKey[] }).related ?? []), ...guideKeysByRecency])]
-  .filter((key) => key !== guide)
+  .filter((key) => key !== guide && isGuideInLocale(key, lang))
   .slice(0, RELATED_LIMIT);
 const related = await listGuides(lang, relatedKeys);
 const hub = t.pages.guides;
@@ -118,6 +119,7 @@ const jsonLd = {
   ogType="article"
   articlePublished={meta.published}
   articleModified={meta.updated}
+  alternateLocales={availableLocales}
 >
   <div class="hero-surface py-12 md:py-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -157,16 +159,26 @@ const jsonLd = {
             )
           }
 
-          <details class="group lg:hidden mb-12 rounded-2xl border border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-800">
-            <summary class="flex cursor-pointer list-none items-center justify-between px-5 py-4 font-semibold [&::-webkit-details-marker]:hidden">
-              {g.onThisPage}
-              <svg class="h-5 w-5 text-gray-400 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <details data-guide-mobile-toc class="group sticky top-16 md:top-20 z-30 lg:hidden -mx-4 sm:-mx-6 mb-8 border-y border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-900">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-2 px-4 sm:px-6 py-2.5 text-sm font-semibold text-gray-900 dark:text-white [&::-webkit-details-marker]:hidden">
+              <span class="flex items-center gap-2 min-w-0">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 shrink-0 text-quran dark:text-quran-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="8" y1="6" x2="21" y2="6"></line>
+                  <line x1="8" y1="12" x2="21" y2="12"></line>
+                  <line x1="8" y1="18" x2="21" y2="18"></line>
+                  <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                  <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                  <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                </svg>
+                <span class="truncate">{g.onThisPage}</span>
+              </span>
+              <svg class="h-4 w-4 shrink-0 text-gray-400 group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
               </svg>
             </summary>
-            <nav aria-label={g.onThisPage} class="border-t border-gray-200 px-5 py-4 dark:border-gray-700">
-              <ol class="list-decimal ps-5 space-y-1.5 text-quran dark:text-quran-200">
-                {toc.map((item) => <li><a href={`#${item.id}`} class="hover:underline">{item.title}</a></li>)}
+            <nav aria-label={g.onThisPage} class="absolute inset-x-0 top-full z-40 border-b border-gray-200 bg-white px-4 sm:px-6 py-3 dark:border-gray-800 dark:bg-gray-900 max-h-[50vh] overflow-y-auto overscroll-contain">
+              <ol class="list-decimal ps-5 space-y-1.5 text-sm text-quran dark:text-quran-200">
+                {toc.map((item) => <li><a href={`#${item.id}`} data-guide-mobile-toc-link class="block py-0.5 hover:underline">{item.title}</a></li>)}
               </ol>
             </nav>
           </details>
@@ -237,11 +249,28 @@ const jsonLd = {
             <div class="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-800">
               <p class="font-bold mb-1">{g.ctaTitle}</p>
               <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">{g.ctaDesc}</p>
-              <StoreButtons t={t} compact />
+              <StoreButtons t={t} />
             </div>
           </div>
         </aside>
       </div>
     </div>
   </div>
+
+  <script is:inline>
+    (function () {
+      var toc = document.querySelector("[data-guide-mobile-toc]");
+      if (!toc) return;
+      toc.querySelectorAll("[data-guide-mobile-toc-link]").forEach(function (link) {
+        link.addEventListener("click", function () {
+          toc.open = false;
+        });
+      });
+      document.addEventListener("click", function (e) {
+        if (toc.open && !toc.contains(e.target)) {
+          toc.open = false;
+        }
+      });
+    })();
+  </script>
 </BaseLayout>

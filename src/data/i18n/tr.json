@@ -65,6 +65,7 @@
     "h1End": "'i Gizlilikle Okuyun, Dinleyin ve Anlayın.",
     "subtitle": "AlfaazPlus tarafından geliştirilen ücretsiz, açık kaynaklı ve reklamsız uygulama; {translationLanguages} dilde {translations} meal ve {recitations} tilavet sunar.",
     "play": "Google Play",
+    "fdroid": "F-Droid",
     "izzy": "IzzyOnDroid",
     "apk": "Doğrudan APK",
     "explore": "Özellikleri Keşfet",
@@ -546,11 +547,11 @@
   },
   "pages": {
     "download": {
-      "title": "QuranApp İndir – Android APK, Google Play & IzzyOnDroid",
-      "description": "QuranApp'i Google Play, IzzyOnDroid (F-Droid) veya GitHub APK üzerinden indirin. Ücretsiz, açık kaynak ({license}) ve reklamsız.",
+      "title": "QuranApp İndir – Android APK, Google Play & F-Droid",
+      "description": "Android için QuranApp’i Google Play, resmî F-Droid depomuz, IzzyOnDroid, Obtainium veya doğrudan APK ile indirin. Ücretsiz ve açık kaynak ({license}).",
       "breadcrumb": "İndir",
       "h1": "Android için QuranApp İndir (APK, Play Store & F-Droid)",
-      "intro": "%100 ücretsiz, açık kaynak ({license}) ve reklamsız. İstediğiniz kaynağı seçin.",
+      "intro": "AlfaazPlus tarafından geliştirilen QuranApp %100 ücretsiz, açık kaynak ({license}) ve reklamsızdır. Aşağıdan tercih ettiğiniz kaynağı seçin; her seçenek aynı uygulamayı sıfır takip ile sunar.",
       "playDesc": "Otomatik güncellemeler için önerilir.",
       "playBtn": "Play Store'dan Yükle",
       "izzyDesc": "F-Droid kullanıcıları için doğrulanmış açık kaynak sürüm.",
@@ -571,7 +572,58 @@
       "iosDesc": "Şu an yalnızca Android içindir; iOS planlanmaktadır.",
       "iosDonate": "iOS Geliştirmeyi Destekle",
       "sunnahNote": "Hadis uygulaması mı arıyorsunuz? ",
-      "keywords": "QuranApp indir, Kuran APK Android, Google Play Kuran, IzzyOnDroid, F-Droid Kuran"
+      "keywords": "QuranApp indir, Kuran APK Android, Google Play Kuran, IzzyOnDroid, F-Droid Kuran",
+      "fdroidTitle": "Resmî F-Droid Deposu",
+      "fdroidDesc": "Doğrudan otomatik güncellemeler için F-Droid, Droid-ify veya Neo Store uygulamasına resmî AlfaazPlus deposunu ekleyin.",
+      "fdroidBtn": "F-Droid Deposunu Ekle",
+      "bestFdroid": "F-Droid, Droid-ify ve Neo Store kullanıcıları",
+      "fdroidRepoLabel": "Depo URL",
+      "fdroidFingerprintLabel": "SHA-256 Parmak İzi",
+      "fdroidGuideLink": "Eksiksiz F-Droid ve APK kurulum rehberi",
+      "install": {
+        "tabsLabel": "Kurulum yöntemleri",
+        "copy": "Kopyala",
+        "copied": "Kopyalandı",
+        "addToFdroid": "F-Droid’e Ekle",
+        "openRepoPage": "Depo Sayfasını Aç",
+        "switchNote": "Google Play’den mi geçiyorsunuz? Önce yedeğinizi dışa aktarın, Play Store sürümünü kaldırın, yeni kaynaktan kurun ve yedeğinizi içe aktarın. Doğrudan APK, Obtainium, IzzyOnDroid ve resmî F-Droid deposu aynı imza anahtarını paylaşır; bu dördü arasında kaldırmadan geçiş yapabilirsiniz.",
+        "obtainiumTitle": "Obtainium",
+        "obtainiumDesc": "Herhangi bir uygulama mağazası olmadan resmî GitHub sürümlerini takip edin ve otomatik güncelleme alın.",
+        "obtainiumBtn": "GitHub Deposunu Aç",
+        "bestObtainium": "Doğrudan GitHub otomatik güncelleme",
+        "repoUrlLabel": "Depo URL",
+        "fingerprintLabel": "SHA-256 Parmak İzi",
+        "stepsHeading": "Nasıl kurulur",
+        "steps": {
+          "play": [
+            "Resmî QuranApp sayfasını açmak için Play Store’dan Yükle’ye dokunun.",
+            "Yükle’ye dokunun ve indirme tamamlanana kadar bekleyin.",
+            "Güncellemeler Google Play üzerinden otomatik gelir."
+          ],
+          "fdroid": [
+            "Android’de F-Droid’e Ekle’ye dokunun — veya Ayarlar → Depolar → + bölümüne gidip yukarıdaki URL’yi yapıştırın.",
+            "SHA-256 parmak izinin eşleştiğini doğrulayın, kaydedin ve depolarınızı yenileyin.",
+            "AlfaazPlus tarafından yayımlanan QuranApp’i arayın ve Yükle’ye dokunun."
+          ],
+          "izzy": [
+            "F-Droid, Droid-ify veya Neo Store’da IzzyOnDroid deposunun etkin olduğundan emin olun.",
+            "IzzyOnDroid’den Al’a dokunun (veya istemcinizde QuranApp arayın).",
+            "Yükle’ye dokunun. Güncellemeler resmî GitHub sürümlerinden otomatik yansıtılır."
+          ],
+          "obtainium": [
+            "Henüz kurulu değilse Obtainium’u resmî GitHub sayfasından yükleyin.",
+            "Add App’e dokunun ve yukarıdaki resmî QuranApp GitHub depo adresini yapıştırın.",
+            "Varsayılan ayarlarla Add ve ardından Install’a dokunun."
+          ],
+          "apk": [
+            "Resmî GitHub Releases sayfasını açmak için Son APK’yı İndir’e dokunun.",
+            "Son sürümün Assets bölümündeki .apk dosyasını indirip açın.",
+            "İstenirse bilinmeyen uygulamaları yükleme iznini verin ve Yükle’ye dokunun."
+          ]
+        },
+        "githubRepoLabel": "GitHub Depo URL",
+        "openReleases": "Sürüm Notlarını Gör"
+      }
     },
     "features": {
       "title": "QuranApp Özellikleri – {translations} Meal, Tefsir & Çevrimdışı",
@@ -608,7 +660,7 @@
         {
           "href": "/download/",
           "title": "İndir & APK →",
-          "desc": "Google Play, IzzyOnDroid (F-Droid) ve doğrudan APK."
+          "desc": "Google Play, resmî F-Droid deposu, IzzyOnDroid, Obtainium ve doğrudan APK."
         }
       ],
       "keywords": "QuranApp özellikleri, Kuran mealleri, tefsir, çevrimdışı Kuran, karanlık mod",
@@ -686,7 +738,7 @@
           },
           "noGooglePlay": {
             "title": "Google Play olmadan kurulum",
-            "desc": "IzzyOnDroid'de (F-Droid istemcisi) ve GitHub'dan doğrudan APK olarak mevcuttur.",
+            "desc": "Resmî F-Droid depomuz, IzzyOnDroid, Obtainium ve doğrudan GitHub APK üzerinden kullanılabilir.",
             "keywords": "f-droid, apk, elle kurulum, huawei"
           },
           "offline": {

@@ -65,6 +65,7 @@
     "h1End": " Privately.",
     "subtitle": "A free, open-source, privacy-focused app by AlfaazPlus with no ads, tracking, or data collection. Featuring {translations} translations in {translationLanguages} languages and {recitations} recitations.",
     "play": "Google Play",
+    "fdroid": "F-Droid",
     "izzy": "IzzyOnDroid",
     "apk": "Direct APK",
     "explore": "Explore Features",
@@ -546,11 +547,11 @@
   },
   "pages": {
     "download": {
-      "title": "Download QuranApp – Free Android APK, Google Play & IzzyOnDroid",
-      "description": "Download QuranApp by AlfaazPlus for Android via Google Play, IzzyOnDroid (F-Droid), or direct GitHub APK. Free, open-source ({license}), and ad-free.",
+      "title": "Download QuranApp – Free Android APK, Google Play & F-Droid",
+      "description": "Download QuranApp for Android via Google Play, our official F-Droid repo, IzzyOnDroid, Obtainium, or direct APK. Free, open-source ({license}), and ad-free.",
       "breadcrumb": "Download",
       "h1": "Download QuranApp for Android (APK, Google Play & F-Droid)",
-      "intro": "QuranApp by AlfaazPlus is 100% free, open-source ({license}), and ad-free. Choose your preferred installation source below—all three deliver the exact same feature set with zero tracking.",
+      "intro": "QuranApp by AlfaazPlus is 100% free, open-source ({license}), and ad-free. Choose your preferred install source below—every option delivers the same app with zero tracking.",
       "playDesc": "Recommended for automatic updates on standard Android phones and tablets.",
       "playBtn": "Install from Play Store",
       "izzyDesc": "Verified open-source build for privacy-focused F-Droid & de-Googled Android users.",
@@ -571,7 +572,58 @@
       "iosDesc": "QuranApp is currently available for Android. An iOS / iPhone version is planned for future development—you can support it via donations.",
       "iosDonate": "Support iOS Development",
       "sunnahNote": "Looking for Hadith? Check out our companion app ",
-      "keywords": "download QuranApp, QuranApp APK, Quran app Google Play, IzzyOnDroid Quran, F-Droid Quran app"
+      "keywords": "download QuranApp, QuranApp APK, Quran app Google Play, IzzyOnDroid Quran, F-Droid Quran app",
+      "fdroidTitle": "Official F-Droid Repo",
+      "fdroidDesc": "Add the official AlfaazPlus repository to F-Droid, Droid-ify, or Neo Store for direct automatic updates.",
+      "fdroidBtn": "Add F-Droid Repo",
+      "bestFdroid": "F-Droid, Droid-ify & Neo Store",
+      "fdroidRepoLabel": "Repository URL",
+      "fdroidFingerprintLabel": "SHA-256 Fingerprint",
+      "fdroidGuideLink": "Full F-Droid & APK install guide",
+      "install": {
+        "tabsLabel": "Installation methods",
+        "copy": "Copy",
+        "copied": "Copied",
+        "addToFdroid": "Add to F-Droid",
+        "openRepoPage": "Open Repo Page",
+        "switchNote": "Switching from Google Play? Export a backup first, uninstall the Play Store copy, install from the new source, then import your backup. Direct APK, Obtainium, IzzyOnDroid, and the official F-Droid repo all share the same signing key so you can switch between those four without uninstalling.",
+        "obtainiumTitle": "Obtainium",
+        "obtainiumDesc": "Track official GitHub Releases directly and get automatic updates without any app store.",
+        "obtainiumBtn": "Open GitHub Repo",
+        "bestObtainium": "Direct GitHub auto-updates",
+        "repoUrlLabel": "Repository URL",
+        "fingerprintLabel": "SHA-256 Fingerprint",
+        "stepsHeading": "How to install",
+        "steps": {
+          "play": [
+            "Tap Install from Play Store to open the official QuranApp listing.",
+            "Tap Install and wait for the download to finish.",
+            "Updates are delivered automatically through Google Play."
+          ],
+          "fdroid": [
+            "Tap Add to F-Droid on Android to open F-Droid, Droid-ify, or Neo Store automatically — or open Settings → Repositories → + and paste the URL above.",
+            "Confirm the SHA-256 fingerprint matches the one shown above, then save and refresh your repositories.",
+            "Search for QuranApp by AlfaazPlus and tap Install. Future updates arrive automatically."
+          ],
+          "izzy": [
+            "Ensure the IzzyOnDroid repository is enabled in F-Droid, Droid-ify, or Neo Store.",
+            "Tap Get on IzzyOnDroid (or search for QuranApp in your client) to open the listing.",
+            "Tap Install. Updates are mirrored automatically from official GitHub Releases."
+          ],
+          "obtainium": [
+            "Install Obtainium from its official GitHub releases page if you do not already have it.",
+            "Tap Add App and paste the official QuranApp GitHub repository URL shown above.",
+            "Keep the default settings and tap Add, then Install. Obtainium checks GitHub directly for updates."
+          ],
+          "apk": [
+            "Tap Download Latest APK to open the official AlfaazPlus/QuranApp GitHub Releases page.",
+            "Download the .apk file under the latest release Assets section and open it.",
+            "Allow Install unknown apps for your browser or file manager if prompted, then tap Install."
+          ]
+        },
+        "githubRepoLabel": "GitHub Repository URL",
+        "openReleases": "View Release Notes"
+      }
     },
     "features": {
       "title": "QuranApp Features – Translations, Tafsir & Offline Mode",
@@ -608,7 +660,7 @@
         {
           "href": "/download/",
           "title": "Download & APK →",
-          "desc": "Google Play, IzzyOnDroid (F-Droid), and direct APK."
+          "desc": "Google Play, official F-Droid repo, IzzyOnDroid, Obtainium, and direct APK."
         }
       ],
       "keywords": "QuranApp features, offline Quran, Quran translations, tafsir app, word by word Quran, dark mode Quran",
@@ -686,7 +738,7 @@
           },
           "noGooglePlay": {
             "title": "Install without Google Play",
-            "desc": "Available on IzzyOnDroid (F-Droid client) and as a direct APK from GitHub.",
+            "desc": "Available via our official F-Droid repo, IzzyOnDroid, Obtainium, and direct GitHub APK.",
             "keywords": "f-droid, fdroid, izzyondroid, apk, sideload, degoogled, huawei"
           },
           "offline": {

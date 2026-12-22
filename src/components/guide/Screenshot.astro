@@ -1,4 +1,6 @@
 ---
+import { webpSize } from "../../data/imageSize";
+
 interface Props {
   src: string;
   alt: string;
@@ -7,7 +9,12 @@ interface Props {
   height?: number;
 }
 
-const { src, alt, caption, width = 720, height = 1280 } = Astro.props;
+const { src, alt, caption } = Astro.props;
+const natural = webpSize(src);
+const width = Astro.props.width ?? natural?.width ?? 720;
+const height = Astro.props.height ?? natural?.height ?? 1280;
+// Definite width + aspect-ratio reserve the box before the lazy image loads, so anchors above/below it don't shift.
+const maxWidth = `min(100%, ${width}px, ${+((28 * width) / height).toFixed(3)}rem)`;
 ---
 
 <figure class="my-8 rounded-2xl border border-gray-200 bg-gray-50 p-4 sm:p-6 dark:border-gray-700 dark:bg-gray-800/60">
@@ -18,7 +25,8 @@ const { src, alt, caption, width = 720, height = 1280 } = Astro.props;
     alt={alt}
     loading="lazy"
     decoding="async"
-    class="mx-auto h-auto max-h-[28rem] w-auto max-w-full rounded-xl border border-gray-200 dark:border-gray-700"
+    style={`aspect-ratio: ${width} / ${height}; max-width: ${maxWidth}`}
+    class="mx-auto block h-auto w-full rounded-xl border border-gray-200 dark:border-gray-700"
   />
   {caption && <figcaption class="mt-4 text-center text-sm text-gray-500 dark:text-gray-400">{caption}</figcaption>}
 </figure>

@@ -14,18 +14,23 @@ interface Props {
   activePath?: string;
   markActive?: boolean;
   t?: LocaleData;
+  alternateLocales?: string[];
 }
 
-const { isHome = false, activePath = "/", markActive = true, t = defaultLocale } = Astro.props;
+const { isHome = false, activePath = "/", markActive = true, t = defaultLocale, alternateLocales } = Astro.props;
 const lang = t.meta.code;
 const subPath = stripLocalePrefix(activePath);
+const switchHref = (targetLang: string) =>
+  !alternateLocales || alternateLocales.includes(targetLang)
+    ? localePath(targetLang, subPath)
+    : localePath(targetLang, "/");
 
 const navItems = [
   { href: localePath(lang, "/"), label: t.nav.home },
-  { href: localePath(lang, "/features/"), label: t.nav.features },
-  { href: localePath(lang, "/guides/"), label: t.nav.guides },
   { href: localePath(lang, "/screenshots/"), label: t.nav.screenshots },
+  { href: localePath(lang, "/features/"), label: t.nav.features },
   { href: localePath(lang, "/download/"), label: t.nav.download },
+  { href: localePath(lang, "/guides/"), label: t.nav.guides },
   { href: localePath(lang, "/help/"), label: t.pages.help.breadcrumb },
 ];
 
@@ -105,7 +110,7 @@ const isActive = (href: string) => markActive && (href === activePath || (href =
               {
                 allLocales.map((l) => (
                   <a
-                    href={localePath(l.meta.code, subPath)}
+                    href={switchHref(l.meta.code)}
                     hreflang={l.meta.code}
                     lang={l.meta.code === lang ? undefined : l.meta.code}
                     role="menuitem"
@@ -236,7 +241,7 @@ const isActive = (href: string) => markActive && (href === activePath || (href =
           {
             allLocales.map((l) => (
               <a
-                href={localePath(l.meta.code, subPath)}
+                href={switchHref(l.meta.code)}
                 hreflang={l.meta.code}
                 lang={l.meta.code === lang ? undefined : l.meta.code}
                 dir={l.meta.dir === "rtl" ? "rtl" : undefined}
